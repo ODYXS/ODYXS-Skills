@@ -1,0 +1,14 @@
+{
+  "name": "odyxs-skills",
+  "owner": {
+    "name": "odyxs-skills"
+  },
+  "description": "A pack of Claude Code skills.",
+  "plugins": [
+    {
+      "name": "skills-pack",
+      "source": "./skills-pack",
+      "description": "27 Claude Code skills: coding protocols, language experts, video sound design and more."
+    }
+  ]
+}
