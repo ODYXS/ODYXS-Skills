@@ -9,6 +9,11 @@
       "name": "skills-pack",
       "source": "./skills-pack",
       "description": "27 Claude Code skills: coding protocols, language experts, video sound design and more."
+    },
+    {
+      "name": "prompt-refiner",
+      "source": "./prompt-refiner",
+      "description": "Rewrites each rough prompt (casual French, franglais, typos) into a precise English prompt with Haiku or Sonnet before the chat sees it. Chip above the prompt, /refiner on|off|last, /refine."
     }
   ]
 }

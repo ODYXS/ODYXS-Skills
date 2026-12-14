@@ -60,3 +60,14 @@ These five are protocols (reproduce then fix, test before and after a refactor, 
 ## Licenses
 
 See `NOTICE.md`. Skills that state no license are included as found; their authors keep their rights.
+
+## Prompt refiner (separate plugin)
+
+Rewrites each rough prompt (casual French, franglais, typos) into a precise English prompt before the chat sees it, so the conversation only holds the refined text. Haiku for short prompts, Sonnet for long or design prompts. A chip above the prompt shows when it works.
+
+```
+claude plugin marketplace add ODYXS/ODYXS-Skills
+claude plugin install prompt-refiner@odyxs-skills --scope user
+```
+
+Commands: `/refiner on|off|last`, `/refine <prompt>` for a manual rewrite. Prefix a prompt with `raw:` to skip it. Details in `prompt-refiner/README.md`.
