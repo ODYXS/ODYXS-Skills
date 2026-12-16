@@ -23,7 +23,7 @@ const wheel = (color: string) =>
   `<path d="M8 2A6 6 0 0 1 14 8" fill="none" stroke="${color}" stroke-width="2" stroke-linecap="round">` +
   `<animateTransform attributeName="transform" type="rotate" from="0 8 8" to="360 8 8" dur=".8s" repeatCount="indefinite"/></path></svg>`
 
-const LIMIT_MS = 8000
+const LIMIT_MS = 60000
 const MIN_LENGTH = 25
 const HISTORY = 20
 // How much of Claude's last reply the refiner may read to tell what a follow-up points at (its tail holds the question or the options).

@@ -17,7 +17,7 @@ A mod runs the refiner on every prompt you send.
 - It rewrites each prompt; the chat keeps only the refined text.
 - Haiku handles short or plain prompts, Sonnet handles long or design prompts.
 - Bypass: start with `raw:`, send a slash command, or send a prompt under 25 characters.
-- On failure, or if it takes more than 8 s, your original prompt goes through unchanged.
+- On failure, or if it takes more than 60 s, your original prompt goes through unchanged.
 - Control it with `/refiner on`, `/refiner off`, `/refiner last` (show the last refinement).
 
 ## Manual: /refine
