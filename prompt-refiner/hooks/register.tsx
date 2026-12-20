@@ -76,7 +76,8 @@ const withFrozen = (original: string, refined: string) => {
 
   return lost.length === 0 ? refined : `${refined}\n\nKeep exactly as I wrote them: ${lost.join(', ')}.`
 }
-const pickModel = (text: string) => (text.length > 400 || isDesign(text) ? 'sonnet' : 'haiku')
+// A prompt that follows a reply is a continuation or a correction: reading it right needs the stronger model.
+const pickModel = (text: string, hasReply: boolean) => (text.length > 400 || isDesign(text) || hasReply ? 'sonnet' : 'haiku')
 // a model sometimes wraps its answer in a code fence
 const unfence = (text: string) => text.replace(/^```[\w-]*\r?\n([\s\S]*?)\r?\n```$/, '$1').trim()
 const chipDetail = (s: Refine) =>
@@ -196,7 +197,8 @@ type Outcome = { refined?: string; model: string; seconds: number; at: number; m
 const count = (v: unknown) => (typeof v === 'number' && Number.isFinite(v) ? v : 0)
 // One refine attempt. Never throws: every failure comes back as a reason.
 const refine = async ($: EngineInterface, text: string): Promise<Outcome> => {
-  const model = pickModel(text)
+  const reply = await lastReply($)
+  const model = pickModel(text, reply !== '')
   let started = 0
   let ms = 0
   let usage: Usage = { input: 0, cacheRead: 0, cacheWrite: 0 }
@@ -208,7 +210,6 @@ const refine = async ($: EngineInterface, text: string): Promise<Outcome> => {
     const sys = await loadSystem($)
     const style = isDesign(text) ? await styleBlock($) : ''
     const print = await fingerprint($)
-    const reply = await lastReply($)
     const sections = [
       style === '' ? 'MODE: AUTO' : `MODE: AUTO\nSTYLE BLOCK:\n${style}`,
       ...(print === '' ? [] : [`PROJECT FINGERPRINT (use these names only when my prompt refers to something in this project; never add work on libraries I did not mention):\n${print}`]),

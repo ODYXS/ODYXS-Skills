@@ -263,3 +263,47 @@ ajoute un champ email au formulaire d'inscription
 ```
 Goal: Add an email field to the signup form.
 ```
+
+## 17. Complaint, not a check request (fix, never read-only)
+
+The previous assistant reply said the popup now sits above the Review & Contact button, clear of it.
+
+**Before**
+```
+Look in both form factor it doesn't overlaps the "Review & Contact" Button
+```
+
+**After**
+```
+Goal: Make the popup overlap the "Review & Contact" button on both phone and desktop. It does not overlap it now (a bare "it doesn't X" means: make it X).
+```
+
+## 18. Correction keeps the author's own reason
+
+The previous assistant reply said the popup covers the Review & Contact button.
+
+**Before**
+```
+Reduce slighty the size because it's under the update / cookies button
+```
+
+**After**
+```
+Goal: Reduce the popup's size slightly, because it sits under the Updates and Cookies buttons.
+```
+
+## 19. Image given without saying what it is (no description, one TODO)
+
+**Before**
+```
+sur telephone la taille de review & contact doit etre differente je sais pas, regarde (Image 1) c'est pas la meme taille
+```
+
+**After**
+```
+Goal: On phone, change the size of the "Review & Contact" button. It is not the same size as in (Image 1).
+
+Visual references: see (Image 1) for the size difference. Open the attached image and treat it as the source of truth.
+
+[TODO: which size should the phone button have, or which element should it match?]
+```
