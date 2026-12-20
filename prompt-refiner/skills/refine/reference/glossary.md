@@ -261,6 +261,267 @@ If a casual phrase could map to several terms, pick the closest one, or keep the
 | la sécurité des mots de passe | authentication (auth) | Verifying who the user is |
 | les droits d'accès | authorization (permissions) | Deciding what an authenticated user may do |
 
+## Backend and APIs
+
+| French / casual phrasing | Professional English term | One-line meaning |
+|---|---|---|
+| le truc qui envoie les données au serveur | POST request | HTTP method that sends data to the server to create something |
+| le truc qui récupère les données | GET request | HTTP method that reads data without changing it |
+| le truc qui modifie une donnée existante | PUT / PATCH request | HTTP method that replaces or partially updates a resource |
+| le truc qui supprime une donnée | DELETE request | HTTP method that removes a resource |
+| l'API qui suit les règles classiques | REST API | API that exposes resources through URLs and standard HTTP methods |
+| l'API où on demande exactement ce qu'on veut | GraphQL | Query language where the client specifies the exact fields it needs |
+| le code de réponse (200, 404, 500) | HTTP status code | Number that tells whether a request succeeded or failed and why |
+| le format des données échangées | JSON payload | Structured body of data sent in a request or response |
+| l'intermédiaire entre le front et la base | middleware | Code that runs between the request and the final handler |
+| le truc qui limite le nombre d'appels | rate limiting | Capping how many requests a client can make in a time window |
+| le truc qui prévient quand un événement arrive | webhook | HTTP callback the server sends to a URL when an event happens |
+| le serveur qui envoie en direct | WebSockets (server-sent events) | Persistent connection for real-time server-to-client updates |
+| l'ancienne version de l'API | API versioning | Keeping old and new API contracts side by side with a version tag |
+| les règles autorisées pour appeler l'API depuis un autre site | CORS | Browser policy that controls cross-origin requests |
+| la file d'attente des tâches | job queue (message queue) | Buffer that lets work be processed asynchronously by workers |
+| le truc qui tourne tout seul à heure fixe | cron job (scheduled task) | Task that runs automatically on a recurring schedule |
+| le serveur sans serveur | serverless function | Code run on demand by a cloud provider, with no server to manage |
+
+## Databases and data
+
+| French / casual phrasing | Professional English term | One-line meaning |
+|---|---|---|
+| la base de données avec des tableaux | relational database (SQL) | Data stored in tables with rows, columns and relations |
+| la base sans tableaux | NoSQL database | Non-relational store, such as documents or key-value pairs |
+| la structure de la base | schema | Definition of tables, fields and their types |
+| changer la structure de la base | migration | Versioned script that evolves the database schema |
+| la clé unique d'une ligne | primary key | Column that uniquely identifies each row |
+| le lien entre deux tables | foreign key | Column that references a row in another table |
+| relier deux tables dans une requête | join | Query that combines rows from several tables |
+| accélérer les recherches | index | Structure that speeds up lookups on a column |
+| plein de requêtes pour rien | N+1 query problem | One query per item instead of a single batched query |
+| faire plusieurs modifs d'un coup ou rien du tout | transaction | Group of operations that all succeed or all roll back |
+| les règles pour que la base reste cohérente | constraints (unique, not null) | Rules the database enforces on stored data |
+| remplir la base avec des données de départ | seeding | Loading initial or sample data into a database |
+| faire une copie de la base | backup / dump | Saved copy of the database to restore later |
+| supprimer sans vraiment supprimer | soft delete | Marking a row as deleted instead of removing it |
+| l'outil qui parle à la base à ma place | ORM | Library that maps database tables to code objects |
+| charger les données par morceaux | batching (bulk insert) | Processing many records in one operation |
+| nettoyer les données | data cleaning (normalization) | Fixing inconsistencies and standardizing values |
+| le fichier tableur de données | CSV file | Plain-text table with values separated by commas |
+
+## DevOps, CI/CD and cloud
+
+| French / casual phrasing | Professional English term | One-line meaning |
+|---|---|---|
+| le truc qui teste et déploie automatiquement | CI/CD pipeline | Automated flow that builds, tests and releases code |
+| les tests qui tournent à chaque push | continuous integration (CI) | Automatically building and testing every change |
+| le deploy automatique | continuous deployment (CD) | Automatically releasing every validated change |
+| le conteneur | Docker container | Packaged app with its dependencies, isolated from the host |
+| le fichier qui décrit le conteneur | Dockerfile | Recipe of instructions used to build a container image |
+| lancer plusieurs conteneurs ensemble | Docker Compose | Tool that defines and runs multi-container setups |
+| le truc qui gère plein de conteneurs | Kubernetes (orchestration) | System that schedules and scales containers across machines |
+| décrire l'infra en code | infrastructure as code (IaC) | Managing servers and cloud resources through versioned files |
+| le serveur dans le cloud | cloud instance (VM) | Virtual machine rented from a cloud provider |
+| le stockage de fichiers dans le cloud | object storage (S3 bucket) | Cloud storage for files addressed by key |
+| le nom de domaine | domain name (DNS) | Readable address mapped to a server by the DNS system |
+| le cadenas https | SSL/TLS certificate | Certificate that enables encrypted HTTPS connections |
+| le truc qui répartit le trafic | load balancer | Distributes incoming requests across several servers |
+| agrandir automatiquement le serveur | autoscaling | Adding or removing capacity based on load |
+| le déploiement sans coupure | zero-downtime deployment | Releasing a new version without interrupting service |
+| activer une fonction pour certains users seulement | feature flag | Switch that turns a feature on or off without redeploying |
+| surveiller que le site tourne | monitoring (uptime check) | Continuously checking health and availability |
+| l'alerte quand ça plante | alerting | Automatic notification when a metric crosses a threshold |
+
+## Security and authentication
+
+| French / casual phrasing | Professional English term | One-line meaning |
+|---|---|---|
+| se connecter avec Google | OAuth / social login | Delegated sign-in through a third-party identity provider |
+| le jeton de connexion | JWT (access token) | Signed token proving the identity of a logged-in user |
+| rester connecté | session / refresh token | Mechanism that keeps a user signed in over time |
+| chiffrer les mots de passe | password hashing (bcrypt) | One-way transformation so real passwords are never stored |
+| le code reçu par SMS | two-factor authentication (2FA) | Second proof of identity beyond the password |
+| les rôles admin et user | role-based access control (RBAC) | Permissions assigned according to a user's role |
+| la faille où on injecte du code dans le champ | SQL injection | Attack that slips malicious SQL into an input |
+| la faille où on injecte du script dans la page | XSS (cross-site scripting) | Attack that runs malicious JavaScript in other users' browsers |
+| la faille où un site fait agir l'utilisateur à son insu | CSRF | Attack that tricks a logged-in user into sending unwanted requests |
+| nettoyer ce que l'utilisateur écrit | sanitization (escaping) | Neutralizing dangerous characters in user input |
+| chiffrer les données | encryption (at rest / in transit) | Encoding data so only authorized parties can read it |
+| la clé API qui ne doit pas fuiter | secret management | Storing credentials securely, never in the repository |
+| bloquer après trop d'essais de mot de passe | brute-force protection | Limiting repeated login attempts to stop guessing attacks |
+| les en-têtes de sécurité | security headers (CSP, HSTS) | HTTP headers that harden the browser against attacks |
+| la règle de sécurité sur les lignes de la base | row-level security (RLS) | Database policy that limits which rows each user can access |
+| vérifier les failles des librairies | dependency audit (vulnerability scan) | Checking packages for known security issues |
+| donner le minimum de droits | principle of least privilege | Granting only the permissions strictly needed |
+| garder une trace de qui a fait quoi | audit log | Tamper-resistant record of sensitive actions |
+
+## Testing and quality
+
+| French / casual phrasing | Professional English term | One-line meaning |
+|---|---|---|
+| faire semblant d'appeler le serveur | mock | Fake stand-in for a dependency used during a test |
+| les fausses données pour les tests | fixture (test data) | Fixed data set that gives tests a known starting state |
+| le test qui vérifie que rien n'a cassé | regression test | Test that guards against a previously fixed bug returning |
+| le test rapide pour voir si ça démarre | smoke test | Minimal check that the main features work at all |
+| combien de code est testé | code coverage | Percentage of code executed by the test suite |
+| écrire le test avant le code | test-driven development (TDD) | Writing a failing test first, then the code that passes it |
+| le test qui compare à une capture | snapshot test | Test that compares output to a stored reference |
+| le test qui regarde si l'écran a changé | visual regression test | Comparing screenshots to detect unwanted UI changes |
+| le test qui clique comme un humain | browser automation (Playwright) | Scripted control of a real browser for UI tests |
+| le test qui échoue parfois sans raison | flaky test | Test that passes and fails inconsistently on the same code |
+| les cas de test | test case | One scenario with inputs and an expected result |
+| ce qu'on attend comme résultat | assertion | Statement a test checks to be true |
+| tester avec des valeurs au hasard | fuzzing (property-based testing) | Testing with generated inputs to find unexpected failures |
+| la relecture du code par un collègue | code review | Peer inspection of a change before it is merged |
+| tester la charge | load test | Simulating many users to measure behavior under stress |
+| les critères pour dire que c'est fini | acceptance criteria | Conditions a feature must meet to be considered done |
+| un faux serveur pour tester | stub (test double) | Simplified replacement returning canned responses |
+
+## Performance and reliability
+
+| French / casual phrasing | Professional English term | One-line meaning |
+|---|---|---|
+| le temps que ça met à répondre | latency | Delay between a request and its response |
+| combien de requêtes ça supporte | throughput | Number of requests handled per unit of time |
+| le site qui met du temps à s'afficher | page load time (Core Web Vitals) | User-centered metrics such as LCP, CLS and INP |
+| le truc qui met les fichiers près des users | CDN | Network that serves static files from locations near users |
+| réduire la taille des fichiers | minification / compression | Shrinking assets to cut transfer size |
+| compresser les images | image optimization (WebP, AVIF) | Serving smaller modern image formats |
+| charger plus tard ce qui sert pas tout de suite | code splitting | Splitting the bundle so code loads on demand |
+| éviter de refaire les mêmes appels | memoization | Caching a function result for identical inputs |
+| ne pas appeler à chaque frappe | debounce | Delaying an action until input has paused |
+| limiter la fréquence d'un événement | throttle | Capping how often a handler may run |
+| la fuite de mémoire | memory leak | Memory that is never released and keeps growing |
+| le goulot d'étranglement | bottleneck | The slowest part that limits overall speed |
+| mesurer où ça rame | profiling | Measuring where time and memory are spent |
+| ça doit tenir si beaucoup d'utilisateurs | scalability | Ability to handle growth in load |
+| le site doit rester en ligne | high availability | Design that keeps service running despite failures |
+| réessayer si ça échoue | retry with backoff | Repeating a failed call with growing delays |
+| l'appel qui attend trop longtemps | timeout | Limit after which a pending operation is abandoned |
+| l'appli qui continue en mode dégradé | graceful degradation | Keeping core features working when parts fail |
+
+## Git and version control
+
+| French / casual phrasing | Professional English term | One-line meaning |
+|---|---|---|
+| sauvegarder mes changements | commit | Snapshot of changes recorded in the history |
+| le message du commit | commit message | Short description of what a commit changes |
+| récupérer les changements des autres | git pull (fetch) | Downloading remote changes, pull also merges them |
+| cloner le projet | git clone | Copying a remote repository to the local machine |
+| mettre de côté mes modifs | git stash | Temporarily shelving uncommitted changes |
+| annuler le dernier commit | git revert / reset | Undoing a commit, revert adds a new one and reset rewinds |
+| refaire l'historique proprement | git rebase | Replaying commits on top of another base for a linear history |
+| écraser plusieurs commits en un | squash | Combining several commits into one |
+| piocher un commit d'une autre branche | cherry-pick | Applying one specific commit onto the current branch |
+| le dépôt | repository (repo) | Project storage holding the files and full history |
+| le dépôt principal sur GitHub | remote (origin) | The shared copy of the repository on a server |
+| la branche principale | main branch (trunk) | Default branch that holds the stable code |
+| les fichiers qu'on ne veut pas suivre | .gitignore | File listing paths git should not track |
+| le point de version | tag (release) | Named marker on a commit, such as v1.2.0 |
+| voir qui a modifié une ligne | git blame | Showing the last author of each line |
+| voir ce qui a changé | git diff | Comparing two versions of the code |
+| l'historique des changements | commit history (git log) | Chronological list of past commits |
+| les petites branches de fonctionnalité | feature branch | Short-lived branch for one piece of work |
+| le fork du projet de quelqu'un d'autre | fork | Personal copy of another repository on the hosting platform |
+
+## False friends and register
+
+| French / casual phrasing | Professional English term | One-line meaning |
+|---|---|---|
+| actuellement | currently | At this moment; not "actually", which means "in fact" |
+| eventuellement | possibly / if needed | Optionally; not "eventually", which means "in the end" |
+| demander | ask / request | To ask for something; not "demand", which is forceful |
+| la librairie | library | Reusable code package; "librairie" in French is a bookshop |
+| le delai | deadline / time limit | Allowed time for something; not "delay", which is lateness |
+| le controle | check / validation (or UI control) | Verification of a value, or a widget such as a slider |
+| une donnee sensible | sensitive data | Private or confidential data; not "sensible" (reasonable) |
+| un champ unique | single field / unique field | One field only, or a field whose values must not repeat, by context |
+| ca ne supporte pas | does not support / cannot handle | Fails to handle a case; not "tolerate" |
+| definir une valeur | define / set a value | Declare or assign a value |
+| fais-moi un bouton | Add a button | Plain imperative for a build request, not "Could you please make me..." |
+| vire le truc | Remove it | Imperative for delete, with the target named |
+| regarde pourquoi ca plante | Investigate why it crashes | Imperative for a read-only diagnosis |
+
+## Mobile apps
+
+| French / casual phrasing | Professional English term | One-line meaning |
+|---|---|---|
+| l'appli sur telephone | mobile app (iOS and Android) | Application installed on a phone |
+| le menu en bas | bottom tab bar | Primary navigation fixed at the bottom of the screen |
+| glisser pour rafraichir | pull-to-refresh | Dragging a list down to reload it |
+| glisser sur le cote | swipe gesture | Horizontal finger movement that triggers an action |
+| la vibration au clic | haptic feedback | Small vibration confirming a touch |
+| la notif | push notification | Message sent to the device by the server |
+| l'ecran de lancement | splash screen | Screen shown while the app starts |
+| ca marche sans internet | offline mode | App stays usable without a network connection |
+| l'autorisation de la camera | runtime permission | Access the user grants the app while it runs |
+| ouvrir l'appli depuis un lien | deep link | Link that opens a specific screen inside the app |
+| la zone sous l'encoche | safe area insets | Screen margins that avoid the notch and system bars |
+| mettre sur le store | app store release | Publishing a build on the App Store or Google Play |
+| connexion avec l'empreinte | biometric authentication | Sign-in with fingerprint or face recognition |
+| garder l'ecran allume | keep-awake (screen wake lock) | Preventing the screen from sleeping |
+| ca rame sur telephone | janky scrolling (dropped frames) | Choppy rendering below 60 frames per second |
+
+## AI and LLM apps
+
+| French / casual phrasing | Professional English term | One-line meaning |
+|---|---|---|
+| le prompt de depart | system prompt | Fixed instructions that set the model's behaviour |
+| la memoire de la conversation | context window | Maximum text the model can read at once |
+| il invente des trucs | hallucination | Model output that is fluent but false |
+| la reponse qui s'affiche petit a petit | streaming response | Output sent token by token as it is generated |
+| le niveau de creativite | temperature | Parameter controlling randomness of the output |
+| chercher dans mes documents | retrieval-augmented generation (RAG) | Fetching relevant documents and giving them to the model |
+| decouper les documents | chunking | Splitting documents into pieces before indexing |
+| la base de vecteurs | vector database | Store that finds items by embedding similarity |
+| transformer le texte en nombres | embeddings | Numeric vectors that capture the meaning of text |
+| entrainer le modele sur mes donnees | fine-tuning | Further training a model on custom examples |
+| faire appel a un outil | tool use (function calling) | Model asks the app to run a defined function |
+| le format de reponse force | structured output (JSON schema) | Reply constrained to a fixed machine-readable shape |
+| les garde-fous | guardrails | Checks that block unsafe or off-topic inputs and outputs |
+| tester la qualite des reponses | evals (evaluation suite) | Repeatable tests that score model answers |
+| le cout par message | token usage and cost | Number of tokens billed per request |
+| quelques exemples dans le prompt | few-shot prompting | Giving example input and output pairs in the prompt |
+
+## SEO and content
+
+| French / casual phrasing | Professional English term | One-line meaning |
+|---|---|---|
+| le titre dans Google | title tag | HTML title shown as the search result headline |
+| la description sous le lien | meta description | Summary shown under the title in search results |
+| l'apercu quand on partage | Open Graph tags | Metadata controlling the link preview on social networks |
+| le plan du site pour Google | XML sitemap | File listing the URLs for search engines to crawl |
+| bloquer Google sur une page | robots.txt / noindex | Rules that stop crawling or indexing |
+| l'adresse propre de la page | clean URL slug | Short readable end of a page address |
+| eviter les doublons | canonical tag | Declares the preferred URL among duplicates |
+| les donnees pour les etoiles dans Google | structured data (JSON-LD) | Machine-readable markup enabling rich results |
+| le mot cle principal | target keyword | Main search term a page aims to rank for |
+| les liens qui pointent vers mon site | backlinks | Inbound links from other sites |
+| les titres h1 h2 | heading hierarchy | Ordered h1 to h6 structure of a page |
+| les liens entre mes pages | internal linking | Links between pages of the same site |
+| la vitesse pour Google | Core Web Vitals | Google's loading, interactivity and stability metrics |
+| le texte qui s'affiche avant de cliquer | snippet | Excerpt shown for a page in search results |
+| la version pour chaque langue | hreflang tags | Markup mapping page versions to languages and regions |
+| le texte de la page | body copy | Main written content of a page |
+
+## Data visualization
+
+| French / casual phrasing | Professional English term | One-line meaning |
+|---|---|---|
+| le graphique en barres | bar chart | Compares values across categories with bars |
+| la courbe | line chart | Shows a value changing over time |
+| le camembert | pie chart (donut chart) | Shows shares of a whole |
+| le nuage de points | scatter plot | Plots two variables as points to show correlation |
+| la carte de chaleur | heatmap | Colour-coded grid showing intensity of values |
+| les axes | axes (x-axis, y-axis) | Reference lines carrying the scales |
+| la legende | legend | Key that maps colours or symbols to series |
+| la petite bulle au survol | chart tooltip on hover | Popup with the exact value of a data point |
+| le tableau de bord | dashboard | Screen that gathers key metrics and charts |
+| le chiffre cle | KPI card | Card showing one headline metric |
+| la mini courbe dans une cellule | sparkline | Tiny inline chart without axes |
+| zoomer sur une periode | brush and zoom (range selector) | Selecting a time range to magnify |
+| la couleur selon la valeur | color scale (sequential palette) | Mapping value magnitude to a colour gradient |
+| cacher une serie | series toggle | Clicking a legend item to show or hide a series |
+| les donnees qui se mettent a jour | live data refresh | Chart that updates as new data arrives |
+| une palette lisible pour les daltoniens | colorblind-safe palette | Colours distinguishable with colour vision deficiency |
+
 ## Common typos and franglais
 
 | As typed | Means |

@@ -28,9 +28,10 @@ const MIN_LENGTH = 25
 const HISTORY = 20
 // How much of Claude's last reply the refiner may read to tell what a follow-up points at (its tail holds the question or the options).
 const CONTEXT_CHARS = 1500
-const DESIGN = /(design|\bui\b|\bux\b|animation|motion|scroll|layout|architecture|refactor|\bsite\b|\bpage\b|css|glass|responsive|accessib|parallax|transition|landing|dashboard)/i
+const DESIGN = /(design|\bui\b|\bux\b|animation|motion|scroll|layout|css|glass|responsive|accessib|parallax|transition|landing|dashboard|\bhero\b|hover|tailwind|figma|typograph|dark mode|\bjoli\b|couleur)/i
 const ACK = /^(yes|no|ok|go|continue|oui|non|vas-y)[\s.!]*$/i
-const USAGE = 'Usage: /refiner on | off | last. Prefix a prompt with raw: to skip refining once (the prefix is removed) or skip: to send it as is.'
+const HOLD = 200
+const USAGE = 'Usage: /refiner on | off | last | original | copy | stats. Prefix a prompt with raw: to skip refining once (the prefix is removed) or skip: to send it as is.'
 
 const isDesign = (text: string) => DESIGN.test(text)
 // "(Image 2)" and "(Video 1)" mark a part of a request as pointing at an attachment; the refined prompt must keep them all.
@@ -54,6 +55,26 @@ const withMarkers = (original: string, refined: string) => {
   return lost.length === 0
     ? refined
     : `${refined}\n\nVisual references: ${lost.join(', ')} mark parts of my original request that point to attached images or videos. Open them and use them as the reference for those parts.`
+}
+// Tokens the refined prompt must keep verbatim: code spans, URLs, file paths and CLI flags.
+const trimEnd = (t: string) => t.replace(/[.,;:!?)\]'"]+$/, '')
+const frozen = (text: string) => {
+  const found: string[] = []
+  for (const m of text.matchAll(/`([^`\n]+)`/g)) found.push(m[1]!)
+  for (const m of text.matchAll(/https?:\/\/\S+/g)) found.push(trimEnd(m[0]))
+  for (const raw of text.split(/\s+/)) {
+    const t = trimEnd(raw.replace(/^[('"`]+/, ''))
+    if (/^https?:/i.test(t)) continue
+    if (/^(\.{1,2}\/|~\/)/.test(t) || (/[\\/]/.test(t) && /\.[a-z]\w{0,7}$/i.test(t))) found.push(t)
+  }
+  for (const m of text.matchAll(/(?<![\w-])--[a-z][\w-]*/g)) found.push(m[0])
+
+  return [...new Set(found.filter(t => t.length >= 3))]
+}
+const withFrozen = (original: string, refined: string) => {
+  const lost = frozen(original).filter(t => !refined.includes(t))
+
+  return lost.length === 0 ? refined : `${refined}\n\nKeep exactly as I wrote them: ${lost.join(', ')}.`
 }
 const pickModel = (text: string) => (text.length > 400 || isDesign(text) ? 'sonnet' : 'haiku')
 // a model sometimes wraps its answer in a code fence
@@ -79,7 +100,7 @@ const history = async ($: EngineInterface): Promise<RefineEntry[]> => {
   }
 }
 
-// The skill body (frontmatter stripped) plus the glossary, read once per load.
+// The static half of the prompt (cached): the skill body (frontmatter stripped) plus the glossary, read once per load.
 let system: string | undefined
 const loadSystem = async ($: EngineInterface) => {
   if (system) return system
@@ -103,62 +124,160 @@ const lastReply = async ($: EngineInterface) => {
   }
 }
 
-// The ODYXS identity rules, for design prompts. A missing file means no block, never an error.
-const styleBlock = async ($: EngineInterface) => {
+const cwdOf = async ($: EngineInterface) => {
   try {
-    const home = (await $.env.get('USERPROFILE')) ?? (await $.env.get('HOME'))
-    const file: string = await $.fs.read(`${home}/.claude/skills/ODYXS-Architecture/SKILL.md`)
-    const start = file.search(/^## Identity in five rules/m)
-    if (start < 0) return ''
-    const rest = file.slice(start)
-    const end = rest.slice(3).search(/^## /m)
-
-    return `ODYXS STYLE BLOCK:\n${(end < 0 ? rest : rest.slice(0, end + 3)).trim()}\n\n`
+    return await $.session.cwd()
   } catch {
     return ''
   }
 }
 
-type Outcome = { refined?: string; model: string; seconds: number; at: number; reason?: string; isFailure: boolean }
+// One "## " section starting at `start`, up to the next "## " heading.
+const section = (file: string, start: RegExp) => {
+  const from = file.search(start)
+  if (from < 0) return ''
+  const rest = file.slice(from)
+  const end = rest.slice(3).search(/^## /m)
 
+  return (end < 0 ? rest : rest.slice(0, end + 3)).trim()
+}
+
+// The style profile: the project's design-system file, else the ODYXS skill. A missing file means no block, never an error.
+const styleBlock = async ($: EngineInterface) => {
+  try {
+    const home = (await $.env.get('USERPROFILE')) ?? (await $.env.get('HOME'))
+    const cwd = await cwdOf($)
+    const candidates = [...(cwd ? [{ path: `${cwd}/.claude/design-system.md`, isOdyxs: false }] : []), { path: `${home}/.claude/skills/ODYXS-Architecture/SKILL.md`, isOdyxs: true }]
+    for (const { path, isOdyxs } of candidates) {
+      let file: string
+      try {
+        file = await $.fs.read(path)
+      } catch {
+        continue
+      }
+      const marked = file.match(/<!-- refiner:style-start -->([\s\S]*?)<!-- refiner:style-end -->/)
+      if (marked) return marked[1]!.trim()
+
+      return isOdyxs ? section(file, /^## Identity in five rules/m) : section(file, /^## /m).slice(0, 1500)
+    }
+
+    return ''
+  } catch {
+    return ''
+  }
+}
+
+// One line naming the project and its dependencies, from package.json only. Cached per folder once found.
+const prints = new Map<string, string>()
+const fingerprint = async ($: EngineInterface) => {
+  try {
+    const cwd = await cwdOf($)
+    if (!cwd) return ''
+    const known = prints.get(cwd)
+    if (known !== undefined) return known
+    const pkg = JSON.parse(await $.fs.read(`${cwd}/package.json`))
+    const names = [...new Set([...Object.keys(pkg.dependencies ?? {}), ...Object.keys(pkg.devDependencies ?? {})])].slice(0, 25).map(n => n.slice(0, 80))
+    const line = `${typeof pkg.name === 'string' ? pkg.name.slice(0, 80) : ''}; deps: ${names.join(', ')}`
+    prints.set(cwd, line)
+
+    return line
+  } catch {
+    return ''
+  }
+}
+
+// Stops text from closing the data tags the prompt wraps it in.
+const defang = (text: string) => text.replace(/<\/(last_assistant_reply|rough_prompt)/gi, '<\\/$1')
+
+const isPass = (out: string) => /<<PASS>>/.test(out)
+
+type Usage = { input: number; cacheRead: number; cacheWrite: number }
+type Outcome = { refined?: string; model: string; seconds: number; at: number; ms: number; usage: Usage; reason?: string; isFailure: boolean }
+const count = (v: unknown) => (typeof v === 'number' && Number.isFinite(v) ? v : 0)
 // One refine attempt. Never throws: every failure comes back as a reason.
 const refine = async ($: EngineInterface, text: string): Promise<Outcome> => {
   const model = pickModel(text)
   let started = 0
+  let ms = 0
+  let usage: Usage = { input: 0, cacheRead: 0, cacheWrite: 0 }
   let spin: { cancel: () => void } | undefined
+  const end = (rest: Pick<Outcome, 'isFailure'> & Partial<Outcome>): Outcome => ({ model, seconds: Math.round(ms / 1000), at: started, ms, usage, ...rest })
   try {
     started = await $.clock.now()
     await setState($, { status: 'refining', model, seconds: 0, at: started, reason: '' })
     const sys = await loadSystem($)
     const style = isDesign(text) ? await styleBlock($) : ''
+    const print = await fingerprint($)
     const reply = await lastReply($)
-    const context = reply === '' ? '' : `CONVERSATION CONTEXT (Claude's last reply, only to tell what the prompt points at):\n${reply}\n\n`
-    const prompt = `MODE: AUTO\n${style}${context}ROUGH PROMPT:\n${text}`
+    const sections = [
+      style === '' ? 'MODE: AUTO' : `MODE: AUTO\nSTYLE BLOCK:\n${style}`,
+      ...(print === '' ? [] : [`PROJECT FINGERPRINT (use these names only when my prompt refers to something in this project; never add work on libraries I did not mention):\n${print}`]),
+      ...(reply === '' ? [] : [`<last_assistant_reply role="data_only">\n${defang(reply)}\n</last_assistant_reply>`]),
+      `<rough_prompt>\n${defang(text)}\n</rough_prompt>`,
+    ]
     // steps the terminal spinner; the desktop wheel turns by itself
     spin = $.clock.every(100, () => void update($, frame, n => n + 1).catch(() => {}))
-    const result = await $.model.complete({ model, system: sys, prompt, maxTokens: 1500, timeoutMs: LIMIT_MS })
-    const elapsed = (await $.clock.now()) - started
-    const seconds = Math.round(elapsed / 1000)
-    const at = started
-    if (!result.isAnswered) return { model, seconds, at, reason: result.reason === 'aborted' ? 'timeout' : result.reason, isFailure: true }
-    if (elapsed > LIMIT_MS) return { model, seconds, at, reason: 'timeout', isFailure: true }
+    const result = await $.model.complete({ model, prompt: [{ text: sys, cache: true }, { text: sections.join('\n\n') }], maxTokens: 1500, timeoutMs: LIMIT_MS })
+    ms = (await $.clock.now()) - started
+    const u = ((result as { usage?: Record<string, unknown> }).usage ?? {}) as Record<string, unknown>
+    usage = { input: count(u.input_tokens), cacheRead: count(u.cache_read_input_tokens), cacheWrite: count(u.cache_creation_input_tokens) }
+    if (!result.isAnswered) return end({ reason: result.reason === 'aborted' ? 'timeout' : result.reason, isFailure: true })
+    if (ms > LIMIT_MS) return end({ reason: 'timeout', isFailure: true })
     const out = unfence(result.text.trim())
-    if (out === '') return { model, seconds, at, reason: 'empty reply', isFailure: true }
-    if (out === '<<PASS>>') return { model, seconds, at, reason: 'already clear', isFailure: false }
+    if (out === '') return end({ reason: 'empty reply', isFailure: true })
+    if (isPass(out)) return end({ reason: 'already clear', isFailure: false })
 
-    return { refined: out, model, seconds, at, isFailure: false }
+    return end({ refined: out, isFailure: false })
   } catch (error) {
-    return { model, seconds: 0, at: started, reason: error instanceof Error ? error.message.slice(0, 60) : 'error', isFailure: true }
+    ms = 0
+
+    return end({ seconds: 0, reason: error instanceof Error ? error.message.slice(0, 60) : 'error', isFailure: true })
   } finally {
     spin?.cancel()
   }
+}
+
+type Stat = { outcome: 'refined' | 'passed' | 'bypassed' | 'failed'; model: string; ms: number; input: number; cacheRead: number; cacheWrite: number }
+const stats = async ($: EngineInterface): Promise<Stat[]> => {
+  try {
+    const list = await $.store.get('stats')
+
+    return Array.isArray(list) ? (list as Stat[]) : []
+  } catch {
+    return []
+  }
+}
+const record = async ($: EngineInterface, outcome: Stat['outcome'], o?: Outcome) => {
+  try {
+    const entry: Stat = { outcome, model: o?.model ?? '', ms: o?.ms ?? 0, input: o?.usage.input ?? 0, cacheRead: o?.usage.cacheRead ?? 0, cacheWrite: o?.usage.cacheWrite ?? 0 }
+    await $.store.set('stats', [...(await stats($)), entry].slice(-HOLD))
+  } catch {}
+}
+const percentile = (sorted: number[], p: number) => (sorted.length === 0 ? 0 : sorted[Math.max(0, Math.ceil(p * sorted.length) - 1)]!)
+const statsText = (list: Stat[]) => {
+  if (list.length === 0) return 'No refiner stats yet.'
+  const by = (key: 'outcome' | 'model', names: string[]) => names.map(n => `${n || 'none'} ${list.filter(s => s[key] === n).length}`).join(', ')
+  const timed = list.filter(s => s.outcome !== 'bypassed').map(s => s.ms).sort((a, b) => a - b)
+  const mid = Math.floor(timed.length / 2)
+  const median = timed.length === 0 ? 0 : timed.length % 2 ? timed[mid]! : (timed[mid - 1]! + timed[mid]!) / 2
+  const sum = (key: 'input' | 'cacheRead' | 'cacheWrite') => list.reduce((n, s) => n + count(s[key]), 0)
+  const total = sum('input') + sum('cacheRead') + sum('cacheWrite')
+  const models = [...new Set(list.filter(s => s.model !== '').map(s => s.model))]
+
+  return [
+    `Prompt refiner stats (last ${list.length}, up to ${HOLD})`,
+    `Outcomes: ${by('outcome', ['refined', 'passed', 'bypassed', 'failed'])}`,
+    `Models: ${models.length === 0 ? 'none' : by('model', models)}`,
+    `Latency: median ${Math.round(median)} ms, p95 ${Math.round(percentile(timed, 0.95))} ms`,
+    `Cache hit rate: ${total === 0 ? 'n/a' : `${((sum('cacheRead') / total) * 100).toFixed(1)}%`}`,
+  ].join('\n')
 }
 
 export const register: Register = on => {
   on('session.start', async ($, e, next) => {
     await $.command.register({
       name: 'refiner',
-      description: 'Prompt refiner: /refiner on, off, last, or alone for status',
+      description: 'Prompt refiner: /refiner on, off, last, original, copy, stats, or alone for status',
     })
 
     return next(e)
@@ -179,6 +298,20 @@ export const register: Register = on => {
       return { text: last ? `Original:\n${last.original}\n\nRefined (${last.model}):\n${last.refined}` : 'No refined prompt yet.' }
     }
 
+    if (arg === 'original' || arg === 'copy') {
+      const last = (await history($)).slice(-1)[0]
+      if (!last) return { text: 'No refined prompt yet.' }
+      if (arg === 'original') {
+        const { isFilled } = await $.prompt.fill({ text: last.original })
+
+        return { text: isFilled ? 'Original put back in the prompt box.' : `Could not fill the prompt box. Original:\n${last.original}` }
+      }
+      const { isCopied } = await $.ui.copy({ text: last.refined })
+
+      return { text: isCopied ? 'Refined prompt copied.' : 'Could not copy the refined prompt.' }
+    }
+    if (arg === 'stats') return { text: statsText(await stats($)) }
+
     return { text: `Prompt refiner is ${(await isOn($)) ? 'on' : 'off'}. ${USAGE}` }
   })
 
@@ -186,11 +319,21 @@ export const register: Register = on => {
     const isUserTyped = e.origin.kind === 'composer' || e.origin.kind === 'bridge'
     if (e.command || e.isMeta || !isUserTyped || !(await isOn($))) return next(e)
     const text = e.text.trim()
-    if (/^raw:/i.test(text)) return next({ ...e, text: text.replace(/^raw:\s?/i, '') })
-    if (text.length < MIN_LENGTH || ACK.test(text) || /^skip:/i.test(text)) return next(e)
+    if (/^raw:/i.test(text)) {
+      await record($, 'bypassed')
+
+      return next({ ...e, text: text.replace(/^raw:\s?/i, '') })
+    }
+    if (/^skip:/i.test(text)) {
+      await record($, 'bypassed')
+
+      return next(e)
+    }
+    if (text.length < MIN_LENGTH || ACK.test(text)) return next(e)
 
     const outcome = await refine($, text)
     const at = outcome.at
+    await record($, outcome.isFailure ? 'failed' : outcome.refined ? 'refined' : 'passed', outcome)
     if (!outcome.refined) {
       await setState($, { status: 'skipped', model: outcome.model, seconds: outcome.seconds, at, reason: outcome.reason ?? '' })
       if (outcome.isFailure) {
@@ -202,7 +345,7 @@ export const register: Register = on => {
       return next(e)
     }
     await setState($, { status: 'refined', model: outcome.model, seconds: outcome.seconds, at, reason: '' })
-    const refined = withMarkers(text, outcome.refined)
+    const refined = withMarkers(text, withFrozen(text, outcome.refined))
     try {
       const entry: RefineEntry = { original: text, refined, model: outcome.model, at }
       await $.store.set('history', [...(await history($)), entry].slice(-HISTORY))

@@ -1,5 +1,7 @@
 # ODYXS-Architecture pointer
 
+This file is used only when the ODYXS-Architecture skill is installed.
+
 Not a copy. The Design style section of a refined prompt must send the agent to the ODYXS-Architecture skill (`~/.claude/skills/ODYXS-Architecture/SKILL.md`). Use the points below to name the right file.
 
 ## Visual identity
@@ -33,7 +35,7 @@ Point the agent to `COMPONENT-LIBRARY-LIST.md` and `COMPONENTS.md` for pills, do
 
 Point the agent to the "Don't" list in `SKILL.md`:
 - Do not edit the kit files (`design.css`, `design.js`, `flute.js`) or build output.
-- Do not reuse the E1 logo or the Revision Hub name for another project.
+- Do not reuse another project's logo or name for a new project.
 - Do not put the rainbow rim (`.irid`) on every control; it is for the main action.
 - Do not fade a container that holds glass (the blur inside is lost).
 - Do not run animation at rest or skip `prefers-reduced-motion`.
