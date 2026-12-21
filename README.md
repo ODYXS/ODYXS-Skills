@@ -1,6 +1,6 @@
 # Skills pack
 
-27 skills for Claude Code, packaged as one plugin. Claude loads a skill by itself when its description matches the task.
+28 skills for Claude Code, packaged as one plugin. Claude loads a skill by itself when its description matches the task.
 
 ## Install
 
@@ -56,6 +56,7 @@ These five are protocols (reproduce then fix, test before and after a refactor, 
 | `real-sound` | not stated | Build premium, realistic soundtracks for code-made videos and animations from real licensed recordings - la... |
 | `revision-hub-design` | not stated | Rebuild a website in the Revision Hub design (liquid glass, Night / Day, Geist only). |
 | `unslop-writing` | not stated | Cut AI tells from any writing. |
+| `ui-craft` | not stated | Numeric, code-checkable UI craft rules for alignment, spacing, radii, CSS patterns and hit targets, plus an AI-slop reject... |
 
 ## Licenses
 
