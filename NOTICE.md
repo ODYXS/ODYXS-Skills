@@ -4,6 +4,8 @@ This repository bundles skills from different sources. Each skill keeps its own 
 
 ## MIT-licensed skills by Jeffallan (https://github.com/Jeffallan)
 
+Located in `odyxs-extras/skills/`, `odyxs-core/skills/prompt-engineer` and `archive/`.
+
 `code-reviewer`, `debugging-wizard`, `javascript-pro`, `legacy-modernizer`, `mcp-developer`, `nextjs-developer`, `playwright-expert`, `prompt-engineer`, `python-pro`, `react-expert`, `security-reviewer`, `spec-miner`, `test-master`, `typescript-pro`, `vue-expert`
 
 Their `SKILL.md` files declare `license: MIT` and name the author above. The MIT License applies to them:
@@ -31,10 +33,8 @@ Copyright remains with the respective authors.
 - `ponytail`: MIT
 - `real-sfx`: not stated
 - `real-sound`: not stated
-- `revision-hub-design`: not stated
 - `unslop-writing`: not stated
 
-`real-sfx` ships the `uisfx` sound pack, whose audio is released under CC0 1.0 (see
-`skills-pack/skills/real-sfx/vendor/node_modules/uisfx/LICENSE-AUDIO`).
+## Work by ODYXS (MIT, see `LICENSE`)
 
-The five skills listed as written for one workflow were written for this repository's owner.
+The `prompt-refiner` plugin and these skills: `code-style`, `debugging`, `refactor-safety`, `security-review`, `testing`, `asset-diet`, `cf-supabase-stack`, `dataviz-polish`, `i18n-fr-en`, `immersive-landing`, `overlay-guard`, `patch-notes`, `pwa-push`, `revision-hub-design`, `seo-launch-check`, `study-content-pipeline`, `ui-craft`, `viewport-qa`, `brag-video-brief`.

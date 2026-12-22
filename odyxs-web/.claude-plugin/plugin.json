@@ -1,0 +1,9 @@
+{
+  "name": "odyxs-web",
+  "version": "0.1.0",
+  "description": "13 skills. UI craft, design, viewport QA, overlays, FR/EN, Cloudflare and Supabase, PWA, SEO, charts, assets, course content, patch notes.",
+  "author": {
+    "name": "ODYXS"
+  },
+  "license": "MIT"
+}

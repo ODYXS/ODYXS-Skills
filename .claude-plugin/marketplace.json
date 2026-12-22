@@ -3,12 +3,27 @@
   "owner": {
     "name": "odyxs-skills"
   },
-  "description": "A pack of Claude Code skills.",
+  "description": "Claude Code skills in small packs.",
   "plugins": [
     {
-      "name": "skills-pack",
-      "source": "./skills-pack",
-      "description": "27 Claude Code skills: coding protocols, language experts, video sound design and more."
+      "name": "odyxs-core",
+      "source": "./odyxs-core",
+      "description": "7 skills. Coding, debugging, refactor, security, testing, writing and prompt protocols."
+    },
+    {
+      "name": "odyxs-web",
+      "source": "./odyxs-web",
+      "description": "13 skills. UI craft, design, viewport QA, overlays, FR/EN, Cloudflare and Supabase, PWA, SEO, charts, assets, course content, patch notes."
+    },
+    {
+      "name": "odyxs-media",
+      "source": "./odyxs-media",
+      "description": "4 skills. Video briefs and sound design."
+    },
+    {
+      "name": "odyxs-extras",
+      "source": "./odyxs-extras",
+      "description": "13 skills. Language and framework experts, spec mining, graphify and ponytail."
     },
     {
       "name": "prompt-refiner",
