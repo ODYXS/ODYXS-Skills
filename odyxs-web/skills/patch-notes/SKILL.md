@@ -1,26 +1,38 @@
 ---
 name: patch-notes
 description: >
-  Turns git diffs and commit history into user-facing release notes in French
-  and English, grouped New, Improved, Fixed. Use when releasing, writing a
-  changelog or updating an Updates / patch notes dialog.
+  Writes Revision Hub release notes in English and French in the site's patch-notes tree: big
+  updates x.y and small patches x.y.z, from git history and diffs. Use when releasing, writing a
+  changelog, updating patch notes, and for "patch notes", "notes de version", "mise à jour",
+  "Updates".
 metadata:
   author: ODYXS
-  version: "1.0"
+  version: "2.0"
 license: MIT
 ---
 
 # Patch notes
 
+Boundaries: French lines follow `i18n-fr-en`.
+
+## Where things live (Revision Hub)
+- The card `#patchNotes` is in `hub_template.html` between `<!--PN-START-->` and `<!--PN-END-->`; view `#patches`; course pages show the same card in a dialog built from `patches.html`. Styles `.pn*` in `hub/hub.css`.
+- Structure: each **big update** (x.y, `.pn.big`: version pill, "Big update" tag, title, bullets) is a box; its **small patches** (x.y.z, `.pn.small`: one short line) hang under it in `ol.pn-kids`, all inside one `li.pn-g`. A new big update is a new `li.pn-g`.
+- Dates come from the `datetime` attribute, written by `hub.js`.
+- French lines go in `i18n/fr/10_core.txt`.
+- Latest known: 2.1 (23 Dec 2026, study tools: the dock and Say it All). Read the card for the current latest.
+
 ## Workflow
-1. Find the existing notes (dialog markup, CHANGELOG) and copy their format and version scheme.
-2. Read `git log <last release>..HEAD` and the diff. Verify each claim in the diff, not only in the commit message.
-3. Write; show the draft; insert only on request.
+1. Read the current card and copy its markup exactly.
+2. Read `git log` since the last noted release and the diff. Verify each claim in the diff, not only in commit messages.
+3. Propose the version: x.y for a big update, x.y.z for a small patch. Never invent it silently.
+4. Write the draft in EN and FR; insert only on request.
 
 ## Rules
-- [ ] **MUST** Groups **New**, **Improved**, **Fixed**, unless the existing format differs: then keep it.
-- [ ] **MUST** Plain user language: no file names, variables, hashes or internal tools.
-- [ ] **MUST** Only shipped, visible changes. Skip refactors and tests. Describe security fixes without exploit detail.
-- [ ] **MUST** English and French, same items (`i18n-fr-en`).
-- [ ] **MUST** Version: follow the scheme (for example x.y for a big update, x.y.z for a patch). Do not invent a number: propose it and say why.
-- [ ] **NEVER** Trigger a push notification or publish.
+- [ ] **MUST** Short, plain user language: no file names, variables, hashes, build or provider details.
+- [ ] **MUST** Only shipped, visible changes. Skip refactors and tests. Describe security fixes without detail.
+- [ ] **MUST** Same items in English and French, register "tu".
+- [ ] **NEVER** Trigger a push notification, publish, commit or push.
+
+## Check
+`python build_site.py`, open `/#patches` and the Updates dialog on a course page, EN and FR, 390 and 1280, Night and Day; `python tests/run_all.py`.

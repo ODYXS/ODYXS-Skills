@@ -17,6 +17,7 @@ claude plugin install prompt-refiner@odyxs-skills --scope user
 
 A mod runs the refiner on every prompt you send.
 - It rewrites each prompt; the chat keeps only the refined text.
+- The refiner adds a `Skills:` line naming the ODYXS skills that fit the request.
 - Haiku handles short or plain prompts, Sonnet handles long or design prompts.
 - Bypass: start with `raw:` (the prefix is removed, the rest is sent as is), or with `skip:` (sent as is, the prefix is kept on purpose so a project rule that reads `skip:` still works). Slash commands and prompts under 25 characters also bypass it.
 - On failure, or if it takes more than 60 s, your original prompt goes through unchanged.

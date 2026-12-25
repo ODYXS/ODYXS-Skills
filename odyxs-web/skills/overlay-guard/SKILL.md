@@ -1,35 +1,66 @@
 ---
 name: overlay-guard
 description: >
-  Rules against floating UI collisions, trapped popups and hidden CTAs: one
-  z-index scale, one prompt queue, safe auto-trigger moments, scroll clearance,
-  viewport-centered modals. Use when adding or editing modals, toasts, cookie
-  banners, notification or review prompts, sticky headers or floating buttons.
+  Rules for floating UI that must never collide, trap focus or hide content: the ODYXS z-index
+  tokens, one prompt queue, safe auto-trigger moments, viewport-centred dialogs, bottom clearance,
+  a dock that never pushes page content. Use when adding or editing modals, dialogs, toasts, the
+  cookie banner, notification or review prompts, the study dock (mallette), Find bar, Ask AI button,
+  sticky bars, or when something covers, overlaps or shifts another element ("ça passe derrière",
+  "ça décale", "ça cache", "superposé").
 metadata:
   author: ODYXS
-  version: "1.0"
+  version: "2.0"
 license: MIT
 ---
 
 # Overlay guard
 
+Boundaries: `viewport-qa` detects collisions across viewports; this skill decides the fix. Visual styling of glass surfaces follows ODYXS-Architecture.
+
+## The real z-index scale (use it, do not invent one)
+From ODYXS-Architecture `assets/kit/tokens.css`:
+~~~css
+--z-under:-1; --z-low:1; --z-rim:2; --z-content:3;   /* layers inside one glass piece */
+--z-lifted:20; --z-shell:29; --z-bar:30;             /* top bar, title blob */
+--z-dialog:60;                                      /* dialogs and phone menu sheet */
+--z-skip:70;                                        /* skip link */
+~~~
+Revision Hub dock (`dock/dock.css`): `--z-dock:45`, `--z-dock-panel:62`, `--z-modal:66`.
+Order that must hold: page < top bar (30) < dock (45) < dialog (60) < dock panels (62) < dock modal (66) < skip link (70). A full-screen transition veil may sit above everything.
+
+## Where things live (Revision Hub)
+- Cookie consent: `base/cookies.js`, `base/cookies.css`; choice in `rh-cookies-v1`.
+- Study dock, Find bar: `dock/dock.js`, `dock/dock.css`, `dock/find.js`; state in `rh-dock-v1`.
+- Ask AI button and panel: `ask/`, positioned with the dock.
+- Review card, push opt-in pop-up, Updates bubble `#notifyBubble`: `hub/hub.js`.
+- Course footer `.rh-foot` (`dock/dock.css`), hub view footer `.vfoot` (`hub/hub.css`).
+
 ## Rules
-- [ ] **MUST** One z-index scale in custom properties. Reuse the host's names if it has them:
-  `--z-sticky: 10; --z-fab: 20; --z-drawer: 30; --z-modal: 40; --z-toast: 50;`
-- [ ] **NEVER** A literal `z-index` such as `9999` outside that scale.
-- [ ] **MUST** One prompt queue for non-critical popups (cookies, notifications, reviews, install). Show one; queue the next until it is dismissed.
-- [ ] **NEVER** Auto-open a notification or review prompt on a login or account screen, during a quiz or exam, or right after a failing score.
-- [ ] **MUST** At widths <= 1024px with a fixed bottom-corner button, the main container has `padding-bottom` >= 90px (plus `env(safe-area-inset-bottom)`).
-- [ ] **MUST** Confirmation modals are `position: fixed` and centered in the viewport. A native `<dialog>` with `showModal()` does both and traps focus.
-- [ ] **MUST** No ancestor of a fixed overlay sets `transform`, `filter`, `perspective` or `backdrop-filter`: each makes `fixed` relative to that ancestor. Mount overlays on `body`.
+- [ ] **MUST** Every stacking value is a token from the scale above. **NEVER** add a new literal such as `9999` or `2147483000`. Existing literals of that kind (`html:is(.rh-lang-out,.rh-lang-in)::after`, `.rh-pn-ov`, `#introOv`) are known debt: report them, change them only if asked.
+- [ ] **MUST** One prompt queue for non-critical popups (cookies, push opt-in, review card, install). Show one; the next waits until it is dismissed. The push pop-up already waits for the cookie choice and for no review card or dialog.
+- [ ] **MUST** While any dock tool, Find or Ask AI is open, the undecided cookie question hides, so only one floating surface sits above the dock.
+- [ ] **NEVER** Auto-open a notification or review prompt on the account/login view, during a quiz or exam, or right after a failing score. The dock hides during exams and stays closed on Overview.
+- [ ] **MUST** A floating dock or button never pushes page content. The course footer stays centred on the page when the dock opens or closes; where the open dock would reach past the middle (about 900-1120px), the footer moves **above** it (`.dk-up`), never sideways.
+- [ ] **MUST** At widths <= 1024px with fixed bottom controls, content has bottom clearance at least the control height + its offset + a gap (`--dk-clear`), plus `env(safe-area-inset-bottom)`. The last row of a page ends on the line of the bottom corner buttons, between them.
+- [ ] **MUST** Expanded dock on phones is one capsule: Ask AI becomes an item inside it (`seat()` in `dock.js`), with no second circle overhanging.
+- [ ] **MUST** Dialogs are `position: fixed`, centred in the viewport, mounted on `body`. No ancestor sets `transform`, `filter`, `perspective`, `backdrop-filter` or `contain`, each of which makes `fixed` relative to that ancestor.
 - [ ] **MUST** Escape and a visible close control dismiss every non-blocking overlay; focus returns to the opener.
-- [ ] **MUST** Sticky or floating nav covers no heading or filter: `scroll-margin-top` on anchor targets, top padding on the container.
+- [ ] **MUST** Sticky or floating bars cover no heading or anchor target: `scroll-margin-top` on targets.
+
+## Known failure modes (check each when touching overlays)
+1. First visit on mobile: cookie banner over "Leave a review" or "Review & Contact".
+2. Mobile Learn with Find open: cookie banner over lesson text.
+3. Exercises on mobile: expanded dock over MCQ options or the "Submit" bar.
+4. Desktop/tablet Learn: footer jumps left when the dock opens.
+5. Mobile dock expanded: Ask AI circle sticking out of the capsule.
 
 ## Check
-1. Search: `rg -n "z-index:\s*\d{2,}|position:\s*fixed"`.
-2. At 390x844 and 1440x900, scroll to the bottom: every footer link passes `elementFromPoint` at its centre.
-3. Open each modal after scrolling far down: its rect lies inside the viewport.
-4. Clear storage and reload: count popups visible at once (must be <= 1).
+1. `rg -n "z-index:\s*[0-9]{2,}" --glob '*.css'` and list every literal outside the tokens.
+2. `python build_site.py`, serve with `node dev/devserver.mjs`, then run `viewport-qa` including the open states.
+3. At 360, 390, 820 and 1440 wide, in each state: occlusion check with `elementFromPoint`; compare footer centre before and after opening the dock (difference must be 0, unless `.dk-up`).
+4. Fresh context reload: count non-critical popups visible at once (must be <= 1).
+5. Open each dialog after scrolling far down: its rect lies inside the viewport.
+6. `python tests/run_all.py`.
 
 ## Report
-`Overlay | Rule broken | File:line | Fix`.
+`Overlay | State | Viewport | Rule broken | File:line | Fix`.

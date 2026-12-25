@@ -37,7 +37,7 @@ const results = examples.map(({ title, before, after }) => {
     const inOrder = !pass && mb.every(m => (at = ma.indexOf(m, at) + 1) > 0);
     if (!pass && !inOrder) v.push(`media markers lost or reordered: before [${mb}] after [${ma}]`);
     if (pass && after !== '<<PASS>>') v.push('<<PASS>> After must be exactly "<<PASS>>"');
-    if (!pass && words(before) <= 40 && words(after) > 130) v.push(`short Before but After has ${words(after)} words (max 130)`);
+    if (!pass && words(before) <= 40 && words(after.replace(/^Skills: .*$/m, '')) > 130) v.push(`short Before but After has ${words(after)} words (max 130)`);
     if (!pass) for (const t of new Set(frozen(before))) if (!after.includes(t)) v.push(`frozen token missing in After: ${t}`);
     if (/\bthe (author|user)\b/i.test(after)) v.push('After uses "the author" or "the user"');
     if (/do not add dependencies|do not add libraries|no new dependencies/i.test(after) && !/dependenc|librar/i.test(before)) v.push('invented dependency constraint');

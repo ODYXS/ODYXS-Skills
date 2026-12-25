@@ -1,37 +1,49 @@
 ---
 name: pwa-push
 description: >
-  Reliable service workers, manifests and safe Web Push: cache versioning,
-  permission timing, confirm before broadcast, maskable icons. Use when editing
-  sw.js, manifest.webmanifest, install prompts or push notification sending.
+  Service worker, installable app manifest and safe Web Push for the author's sites. Use when
+  editing sw.js, manifest.webmanifest, icons, install prompts, notification permission, push
+  subscriptions or broadcasts, and for "notifications", "installer l'app", "hors ligne".
 metadata:
   author: ODYXS
-  version: "1.0"
+  version: "2.0"
 license: MIT
 ---
 
 # PWA and push
 
+Boundaries: prompt timing and collisions follow `overlay-guard` too; when both apply, load this one first for push logic, then `overlay-guard` for placement.
+
+## Where things live (Revision Hub)
+- `hub/sw.js` is copied to `/sw.js`. **It is push-only: no caching, no offline mode, by design.** Do not add caching unless asked.
+- `hub/manifest.webmanifest` and `hub/icons/` copied to `/manifest.webmanifest` and `/icons/`: 192, 512, maskable 512 with the mark in the central 70%, 180 Apple icon. `start_url` and `scope` stay `/`.
+- `acct/push.mjs` (`/api/push`, wrapped by `host/cloudflare/api/push.mjs`), D1 tables `push` and `pushmsg`. VAPID: public key `VAPID_PUBLIC` in `build_site.py`, private JWK secret `VAPID_PRIVATE`; sending also needs `STATS_ADMIN_EMAIL`.
+- The push payload is empty: the worker fetches the text from `GET /api/push?latest`.
+- Opt-in pop-up on the hub main screen, 6 s in, only after the cookie choice and while no review card or dialog is up, once; answer in `rh-push-v1`.
+
 ## Service worker
-Keep it as small as the need. A push-only worker with no caching is valid; do not add offline caching unasked.
-When it does cache:
-- [ ] **MUST** Version every cache name; delete old caches in `activate`.
-- [ ] **MUST** Network-first for navigations, stale-while-revalidate for static assets.
-- [ ] **NEVER** Cache-first HTML, or cache API responses holding user data.
-- [ ] **MUST** `event.waitUntil` around all async work in `install`, `activate`, `push`, `notificationclick`.
-- [ ] **MUST** `notificationclick` opens only same-origin paths.
+- [ ] **MUST** Keep `event.waitUntil` around all async work in `push` and `notificationclick`.
+- [ ] **MUST** `notificationclick` opens only same-origin paths (reject `//host` and absolute URLs), focuses an open tab or opens one.
+- [ ] **MUST** If the text fetch fails, show the default message, never nothing.
+- If caching is ever requested: version every cache name, delete old caches in `activate`, network-first for navigations, stale-while-revalidate for static assets, never cache HTML cache-first or API responses with user data. Warn that installed users can be stuck on stale pages.
 
 ## Permission
-- [ ] **NEVER** Call `Notification.requestPermission()` on page load. Only from a click, after the user has seen value.
-- [ ] **MUST** Handle `denied` and unsupported browsers with a plain message. On iOS, push needs the site added to the Home Screen.
+- [ ] **NEVER** Call `Notification.requestPermission()` on page load. Only from a click or the decided opt-in moment.
+- [ ] **MUST** Handle `denied` and unsupported browsers with a plain message. On iOS/iPadOS, push works only when the site is added to the Home Screen.
 
 ## Broadcast
-- [ ] **MUST** Every send button opens a confirmation showing exact subscriber count, title and body. Send only on confirm.
-- [ ] **MUST** The send route checks the admin server-side, limits title and body length, drops subscriptions answering 404 or 410.
-- [ ] **NEVER** Send a real broadcast while testing. Use a local store or a test subscription.
+- [ ] **MUST** Every send action opens a confirmation showing the exact subscriber count, title and body. Send only on confirm.
+- [ ] **MUST** The send route checks the admin server-side, limits title and body length, and deletes subscriptions answering 404 or 410.
+- [ ] **NEVER** Send a real broadcast while testing. Use the dev server's local store or a test subscription.
 
 ## Manifest
-- [ ] **MUST** `name`, `start_url`, `scope`, `display: standalone`, `theme_color`, `background_color`, icons 192, 512 and a 512 `maskable`; every icon URL answers 200.
+- [ ] **MUST** `name`, `start_url`, `scope`, `display: standalone`, `theme_color`, `background_color`, icons 192, 512 and maskable 512; every icon URL answers 200.
+
+## Check
+1. `python build_site.py`; confirm `public/sw.js` and `public/manifest.webmanifest` match the sources.
+2. In Chromium DevTools > Application: manifest has no errors, worker is activated.
+3. Trigger a test push locally; click the notification; check the opened URL is same-origin.
+4. `python tests/run_all.py`.
 
 ## Report
-`Check | Status | Fix`.
+`Check | Status | File:line | Fix`.

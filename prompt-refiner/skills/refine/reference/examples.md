@@ -307,3 +307,73 @@ Visual references: see (Image 1) for the size difference. Open the attached imag
 
 [TODO: which size should the phone button have, or which element should it match?]
 ```
+
+## 20. Routing: overlay bug on mobile
+
+**Before**
+```
+la bannière cookies passe sur le bouton review sur mobile, corrige
+```
+
+**After**
+```
+Goal: Fix the cookie banner covering the review button on mobile.
+
+Skills: before starting, load these skills with the Skill tool, in this order: odyxs-web:overlay-guard, odyxs-web:viewport-qa. Follow their rules and checks. If one is not installed, continue without it.
+```
+
+## 21. Routing: new course chapter
+
+**Before**
+```
+ajoute un chapitre 9 en macro à partir de ce PDF
+```
+
+**After**
+```
+Goal: Add a chapter 9 to the Macroeconomics course from this PDF.
+
+Skills: before starting, load these skills with the Skill tool, in this order: odyxs-web:study-content-pipeline, odyxs-web:i18n-fr-en. Follow their rules and checks. If one is not installed, continue without it.
+```
+
+## 22. Routing: login bug
+
+**Before**
+```
+le login google bug
+```
+
+**After**
+```
+Goal: Fix the Google login bug.
+
+[TODO: what happens when you try to log in with Google?]
+
+Skills: before starting, load these skills with the Skill tool, in this order: odyxs-core:debugging, odyxs-web:cf-supabase-stack. Follow their rules and checks. If one is not installed, continue without it.
+```
+
+## 23. Routing: release notes
+
+**Before**
+```
+écris les patch notes de la 2.2
+```
+
+**After**
+```
+Goal: Write the patch notes for version 2.2.
+
+Skills: before starting, load these skills with the Skill tool, in this order: odyxs-web:patch-notes, odyxs-web:i18n-fr-en. Follow their rules and checks. If one is not installed, continue without it.
+```
+
+## 24. Short continuation: no routing
+
+**Before**
+```
+oui vas-y
+```
+
+**After**
+```
+<<PASS>>
+```
