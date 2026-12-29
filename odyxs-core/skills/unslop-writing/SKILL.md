@@ -1,7 +1,9 @@
 ---
 name: unslop-writing
-description: Cut AI tells from any writing.
-disable-model-invocation: true
+description: >
+  Cuts AI tells from text that people will read. Use when writing or editing user-visible text only:
+  UI copy, web pages, posts and emails, and for "unslop", "sounds like AI", "rewrite this email",
+  "microcopy", "texte du site". Not for code, comments, commit messages, technical docs or chat replies.
 ---
 
 # Unslop

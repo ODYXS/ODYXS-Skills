@@ -11,7 +11,7 @@ metadata:
   role: specialist
   scope: implementation
   output-format: code
-  related-skills: typescript-pro, fullstack-guardian
+  related-skills: typescript-pro
 ---
 
 # Vue Expert

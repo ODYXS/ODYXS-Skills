@@ -1,10 +1,11 @@
 ---
 name: patch-notes
 description: >
-  Writes Revision Hub release notes in English and French in the site's patch-notes tree: big
-  updates x.y and small patches x.y.z, from git history and diffs. Use when releasing, writing a
-  changelog, updating patch notes, and for "patch notes", "notes de version", "mise à jour",
-  "Updates".
+  Writes release notes from git history and diffs in the project's own format: the Revision Hub
+  patch-notes tree in English and French, or the ODYXS "What's new" page (/updates). Big updates
+  x.y or N.0 and small patches x.y.z or N.x. Use when releasing, writing a changelog, updating
+  patch notes or the Updates page, and for "patch notes", "notes de version", "mise à jour",
+  "Updates", "What's new".
 metadata:
   author: ODYXS
   version: "2.0"
@@ -13,7 +14,14 @@ license: MIT
 
 # Patch notes
 
-Boundaries: French lines follow `i18n-fr-en`.
+Boundaries: Revision Hub French lines follow `i18n-fr-en`.
+
+## Which project
+| Revision Hub | Financial Hub (`ODYXS/ODYXS`) |
+|---|---|
+| Patch-notes card, English and French | `/updates` page, English only |
+
+Everything below up to the last section is Revision Hub; the Financial Hub has its own section at the end (the version-proposal and plain-language rules apply to both).
 
 ## Where things live (Revision Hub)
 - The card `#patchNotes` is in `hub_template.html` between `<!--PN-START-->` and `<!--PN-END-->`; view `#patches`; course pages show the same card in a dialog built from `patches.html`. Styles `.pn*` in `hub/hub.css`.
@@ -36,3 +44,11 @@ Boundaries: French lines follow `i18n-fr-en`.
 
 ## Check
 `python build_site.py`, open `/#patches` and the Updates dialog on a course page, EN and FR, 390 and 1280, Night and Day; `python tests/run_all.py`.
+
+## Financial Hub (`ODYXS/ODYXS`)
+- Data: `src/features/updates/updatesData.ts`, `RELEASES: Release[]`, newest first. A `Release` has `version` (N.0), `date`, `title`, `notes[]` (2 to 4) and `patches[]` of `{ version: N.x, date, text }`, also newest first.
+- Page `src/features/updates/UpdatesPage.tsx`, styles `src/theme/updates.css`, test `tests/updates.test.ts`.
+- [ ] **MUST** English only. Plain language: no file names, hashes or provider details. Only shipped, visible changes.
+- [ ] **MUST** There are no version tags: propose the version to the author, never choose it silently. Latest at the time of writing: 6.0 (28 Dec 2026); read the data file for the current one.
+- [ ] **MUST** A date is a day with commits. The test keeps a `COMMIT_DAYS` list: add a new day there. No em dashes in the data.
+- Check: `npm run check`, open `/updates` at 390 and 1440, Day and Night; the major card header (version, tag, date) stays on one line on phone.

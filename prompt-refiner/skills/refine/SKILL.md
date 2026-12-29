@@ -106,19 +106,21 @@ Use the namespaced names exactly as written in the catalog (`odyxs-web:viewport-
 **odyxs-web**
 | Skill | Route when the request is about |
 |---|---|
-| `odyxs-web:ui-craft` | spacing, alignment, radii, polish, "make it cleaner", CSS layout, hit targets, AI-looking UI |
-| `odyxs-web:revision-hub-design` | Revision Hub look and components specifically |
-| `odyxs-web:viewport-qa` | checking a page on mobile/tablet/desktop, responsive bugs, Night/Day or FR/EN display, before deploy, "vérifie", "teste sur mobile", overflow, clipped text |
-| `odyxs-web:overlay-guard` | modals, dialogs, cookie banner, notification/review prompts, study dock (mallette), Find bar, Ask AI button, sticky bars, overlap, covering, shifting ("ça cache", "ça décale", "derrière") |
+| `odyxs-web:ui-craft` | spacing, alignment, radii, polish, "make it cleaner", CSS layout, hit targets, AI-looking UI, animations, transitions, motion, 60 FPS, jank ("lag", "animation pas fluide") |
+| `odyxs-web:review-loop` | checking that review or spec fixes landed, keeping them from coming back, "did the fixes land", "check the new build", "est-ce que les fixes sont passés", "vérifie les corrections" |
+| `odyxs-web:viewport-qa` | checking a page on mobile/tablet/desktop, phone vs PC comparison ("compare PC and phone", "version mobile", "sur téléphone"), responsive bugs, Night/Day or FR/EN display, before deploy, "vérifie", "teste sur mobile", overflow, clipped text |
+| `odyxs-web:overlay-guard` | modals, dialogs, cookie banner, notification/review prompts, study dock (mallette), ODYXS bottom dock (Ask AI, nav pill, Tools), drawers, sheets, stock or market panels, Find bar, sticky bars, overlap, covering, shifting, clicks that do nothing ("can't click", "row doesn't open", "behind the dock", "ça cache", "ça décale", "derrière") |
 | `odyxs-web:i18n-fr-en` | translation, French text, language switch, untranslated words ("traduis", "en français", "langue") |
 | `odyxs-web:cf-supabase-stack` | API routes, Cloudflare functions/Workers, Supabase, login, accounts, auth, database, D1, progress sync ("connexion", "compte", "base de données") |
+| `odyxs-web:data-integrity` | external APIs, feeds, crons, caches, imports, AI extraction, data that is old, wrong or missing ("stale", "the brief is old", "pas à jour", "données obsolètes", "not available") |
+| `odyxs-web:claims-and-disclaimers` | disclaimers, estimates and projections, advice or promise wording, help (i) bubbles ("not financial advice", "estimation", "prévision", "bulles (i)") |
 | `odyxs-web:pwa-push` | service worker, install app, manifest, notifications, push ("notifications", "hors ligne") |
 | `odyxs-web:seo-launch-check` | SEO, meta tags, link previews, sitemap, robots, accessibility labels, launch ("référencement", "partage") |
 | `odyxs-web:immersive-landing` | brand, restaurant, portfolio or storytelling landing pages not in the ODYXS glass style ("page vitrine", "site immersif") |
 | `odyxs-web:dataviz-polish` | charts, graphs, dashboard, stats, progress curves ("graphique", "tableau de bord") |
 | `odyxs-web:asset-diet` | heavy pages, slow loading, image/font weight ("trop lourd", "lent", "optimise") |
 | `odyxs-web:study-content-pipeline` | adding or updating a course, chapter, session, MCQs, cheat sheets from notes or PDFs ("chapitre", "QCM", "fiche") |
-| `odyxs-web:patch-notes` | release notes, changelog, Updates ("patch notes", "notes de version") |
+| `odyxs-web:patch-notes` | release notes, changelog, Updates page, `/updates`, "What's new" ("patch notes", "notes de version", "mise à jour") |
 
 **odyxs-core**
 | Skill | Route when the request is about |
@@ -128,7 +130,7 @@ Use the namespaced names exactly as written in the catalog (`odyxs-web:viewport-
 | `odyxs-core:refactor-safety` | refactor, rename, move, split, cleanup without behaviour change |
 | `odyxs-core:security-review` | security, secrets, exposed data, vulnerabilities |
 | `odyxs-core:code-style` | project conventions, naming, file layout (only when asked about style) |
-| `odyxs-core:unslop-writing` | only when the author asks to remove AI-sounding writing (manual invocation) |
+| `odyxs-core:unslop-writing` | writing or editing user-visible text (UI copy, pages, posts, emails), "sounds like AI"; not code, commits, technical docs or chat replies |
 | `odyxs-core:prompt-engineer` | designing prompts or system prompts for an LLM feature (Ask AI, grading), not for refining the author's own prompt |
 
 **odyxs-media**
@@ -142,7 +144,7 @@ Use the namespaced names exactly as written in the catalog (`odyxs-web:viewport-
 **odyxs-extras** (only when the project or request uses that technology)
 `odyxs-extras:code-reviewer`, `odyxs-extras:javascript-pro`, `odyxs-extras:typescript-pro`, `odyxs-extras:python-pro`, `odyxs-extras:react-expert`, `odyxs-extras:nextjs-developer`, `odyxs-extras:vue-expert`, `odyxs-extras:playwright-expert`, `odyxs-extras:mcp-developer`, `odyxs-extras:spec-miner`, `odyxs-extras:legacy-modernizer`, `odyxs-extras:graphify`, `odyxs-extras:ponytail`.
 
-**Outside the packs:** `ODYXS-Architecture` (installed separately) for "in the ODYXS style", "with my design", logos the ODYXS way. The Design style line already points to it; you may also list it first in `Skills:` for a UI build in that style.
+**Outside the packs:** `ODYXS-Architecture` (installed separately) for "in the ODYXS style", "with my design", Revision Hub look and components, logos the ODYXS way. The Design style line already points to it; you may also list it first in `Skills:` for a UI build in that style.
 
 ### Routing examples
 | Rough prompt | Skills line |
@@ -151,6 +153,10 @@ Use the namespaced names exactly as written in the catalog (`odyxs-web:viewport-
 | "ajoute un chapitre 9 en macro à partir de ce PDF" | `Skills: ... odyxs-web:study-content-pipeline, odyxs-web:i18n-fr-en.` |
 | "le login google bug" | `Skills: ... odyxs-core:debugging, odyxs-web:cf-supabase-stack.` |
 | "écris les patch notes de la 2.2" | `Skills: ... odyxs-web:patch-notes, odyxs-web:i18n-fr-en.` |
+| "compare PC et téléphone sur le dashboard" | `Skills: ... odyxs-web:viewport-qa.` |
+| "est-ce que les fixes sont passés ?" | `Skills: ... odyxs-web:review-loop.` |
+| "le brief est vieux" | `Skills: ... odyxs-web:data-integrity.` |
+| "vérifie les disclaimers" | `Skills: ... odyxs-web:claims-and-disclaimers.` |
 | "oui vas-y" | no routing (`<<PASS>>` or short continuation) |
 
 ## Conversation context

@@ -1,6 +1,6 @@
 ---
 name: code-reviewer
-description: Analyzes code diffs and files to identify bugs, security vulnerabilities (SQL injection, XSS, insecure deserialization), code smells, N+1 queries, naming issues, and architectural concerns, then produces a structured review report with prioritized, actionable feedback. Use when reviewing pull requests, conducting code quality audits, identifying refactoring opportunities, or checking for security issues. Invoke for PR reviews, code quality checks, refactoring suggestions, review code, code quality. Complements specialized skills (security-reviewer, test-master) by providing broad-scope review across correctness, performance, maintainability, and test coverage in a single pass.
+description: Use only when asked to review a pull request or a diff. Finds bugs, security vulnerabilities (SQL injection, XSS, insecure deserialization), code smells, N+1 queries, naming issues and architectural concerns, then gives a prioritized review report. Security findings follow `security-review`.
 license: MIT
 allowed-tools: Read Grep Glob
 metadata:
@@ -8,11 +8,11 @@ metadata:
   company: https://synergetic.solutions
   version: "1.1.0"
   domain: quality
-  triggers: code review, PR review, pull request, review code, code quality
+  triggers: code review, PR review, pull request, review diff
   role: specialist
   scope: review
   output-format: report
-  related-skills: security-reviewer, test-master, architecture-designer
+  related-skills: security-review, testing
 ---
 
 # Code Reviewer

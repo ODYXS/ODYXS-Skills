@@ -6,7 +6,8 @@ description: >
   CSS subgrid, tabular-nums, text-wrap, 45-75ch measure and hit-target sizes
   (24px WCAG AA, 44px Apple, 48dp Material). Use whenever you build or style UI,
   write CSS, fix layout or alignment, review or audit frontend code, or when the
-  task mentions spacing, radius, polish, craft or AI-generated look.
+  task mentions spacing, radius, polish, craft or AI-generated look. Also for
+  animations, transitions, motion, 60 FPS, jank, lag or "animation pas fluide".
 metadata:
   author: ODYXS
   version: "1.0"
@@ -90,7 +91,7 @@ Tags: **MUST** fails the audit. **SHOULD** is reported when skipped. **NEVER** f
 - [ ] **SHOULD** `text-wrap: balance` on headings and short titles. `text-wrap: pretty` on body copy.
 - [ ] **SHOULD** Reading columns `max-width` 45-75ch, starting at `66ch`. Never on tables, nav or dashboards.
 - [ ] **SHOULD** `align-items: baseline` when one row mixes font sizes. Never baseline-align an icon.
-- [ ] **NEVER** `transition: all`. Honour `prefers-reduced-motion`. NEVER `user-scalable=no` or `maximum-scale=1`.
+- [ ] **NEVER** `user-scalable=no` or `maximum-scale=1`.
 
 ### 6. Hit targets (`references/hit-targets.md`)
 Three standards, never conflated: **24x24 CSS px** WCAG 2.2 AA minimum, **44x44 pt** Apple HIG (and WCAG AAA), **48x48 dp** Material 3.
@@ -106,6 +107,17 @@ Three standards, never conflated: **24x24 CSS px** WCAG 2.2 AA minimum, **44x44 
 - [ ] **NEVER** Any item on the reject list in `references/anti-slop.md`. Read it before finishing a visual task. The usual hits: purple-indigo gradient hero, three equal icon cards, dual centred CTAs, glow shadows, emoji icons, nested cards, one radius everywhere, bounce on every hover.
 - [ ] **SHOULD** Replace a reject with one of the listed positive alternatives. Do not swap into the second-order default (oatmeal canvas, oversized serif, terracotta or sage, mono eyebrows).
 
+### 8. Motion (`references/motion.md`)
+Run `python scripts/motion_scan.py <src>` (path from this skill's folder) before finishing motion work.
+- [ ] **MUST** Animate only `transform` and `opacity` (and `visibility` switched at the end).
+- [ ] **SHOULD** Colour changes are allowed only on small elements, and are reported.
+- [ ] **NEVER** Transition `width`, `height`, `top`, `left`, `margin`, `padding`, `box-shadow`, `filter` or `backdrop-filter`. Fade a pseudo-element's `opacity` instead of animating a shadow; keep glass `filter` static.
+- [ ] **NEVER** `transition: all`.
+- [ ] **MUST** Every animation and transition stops or becomes instant under `prefers-reduced-motion: reduce`.
+- [ ] **MUST** Nothing animates at rest (ODYXS-Architecture rule 5).
+- [ ] **SHOULD** Tab or view switches cross-fade with opacity plus a small translate, with no jump in container height.
+- [ ] **SHOULD** Durations and easings come from the host tokens (`--dur-*`, `--ease`).
+
 ## Key CSS
 
 The patterns used in nearly every task. Full versions and variants are in the references.
@@ -114,7 +126,7 @@ The patterns used in nearly every task. Full versions and variants are in the re
 :focus-visible { outline: 2px solid currentColor; outline-offset: 2px; }
 
 @media (prefers-reduced-motion: reduce) {
-  * { animation: none !important; transition: none !important; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 
 button, a, [role="button"] { touch-action: manipulation; }
@@ -136,5 +148,6 @@ h1, h2, h3, figcaption { text-wrap: balance; }
 | Scale, density tiers, heading spacing, radii, rings, double borders | `references/rhythm-radius.md` |
 | Subgrid, numerals, baseline, text-wrap, measure | `references/css-patterns.md` |
 | Target sizes, hitbox expansion, tests | `references/hit-targets.md` |
+| Transitions, keyframes, reduced motion, motion scan | `references/motion.md` |
 | Reject list, positive alternatives, craft voices | `references/anti-slop.md` |
 | Verified URLs | `references/sources.md` |

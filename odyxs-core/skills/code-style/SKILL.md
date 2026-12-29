@@ -8,6 +8,15 @@ license: MIT
 
 Order of authority: project CLAUDE.md > surrounding code > this skill. Read the file you edit first and copy its local style.
 
+## Which project
+| | Revision Hub and static pages | Financial Hub (`ODYXS/ODYXS`) |
+|---|---|---|
+| Stack | Plain HTML, CSS, vanilla JS, no bundler | React 18 + Vite + TypeScript |
+| Source | `base/`, `hub/`, `bs/site/`, `fa/`, `macro/`, `i18n/` | Feature folders in `src/features/`, CSS in `src/theme/`, Worker in `functions/` |
+| Check | `python build_site.py` | `npm run check` |
+
+The project's own conventions win. The stack, JavaScript, CSS and static-page rules below describe Revision Hub and momentum; do not apply the vanilla-JS ones (no framework, IIFE, `window.RH`, French lines) to the Financial Hub.
+
 ## Stack defaults
 - [ ] Plain HTML, CSS and vanilla JS. No framework, no bundler, no new dependency. Each page ships as one self-contained HTML file.
 - [ ] Never load a library from a CDN when the project vendors it (Univer is served from `public/vendor/`). Google Fonts Geist is the one allowed external font.

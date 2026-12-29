@@ -14,6 +14,20 @@ license: MIT
 
 Boundaries: prompt timing and collisions follow `overlay-guard` too; when both apply, load this one first for push logic, then `overlay-guard` for placement.
 
+## Which project
+| | Revision Hub | Financial Hub (`ODYXS/ODYXS`) |
+|---|---|---|
+| Worker | `hub/sw.js`, push only, no caching | `public/sw.js`, **caches** the shell and static files; no push |
+| Manifest and icons | `hub/manifest.webmanifest`, `hub/icons/` | `public/manifest.webmanifest`; `public/icon-192.png`, `icon-512.png`, `icon-512-maskable.png`, `apple-touch-icon.png` |
+| Registration | | `src/app/pwa.ts` (production builds only; theme colour, offline line) |
+| Check | `python build_site.py`, `python tests/run_all.py` | `tests/pwa.test.ts`, `npm run check` |
+
+## Financial Hub worker
+- [ ] **MUST** Keep it away from `/api/*`, other origins, non-GET requests and requests with an `Authorization` header.
+- [ ] **MUST** Pages stay network-first (saved shell only offline), `/assets/` cache-first, other static files stale-while-revalidate.
+- [ ] **MUST** Change `VERSION` when the caching rules change, so old caches are deleted.
+- The push, permission and broadcast rules below apply only if push is asked for there.
+
 ## Where things live (Revision Hub)
 - `hub/sw.js` is copied to `/sw.js`. **It is push-only: no caching, no offline mode, by design.** Do not add caching unless asked.
 - `hub/manifest.webmanifest` and `hub/icons/` copied to `/manifest.webmanifest` and `/icons/`: 192, 512, maskable 512 with the mark in the central 70%, 180 Apple icon. `start_url` and `scope` stay `/`.
@@ -39,7 +53,7 @@ Boundaries: prompt timing and collisions follow `overlay-guard` too; when both a
 ## Manifest
 - [ ] **MUST** `name`, `start_url`, `scope`, `display: standalone`, `theme_color`, `background_color`, icons 192, 512 and maskable 512; every icon URL answers 200.
 
-## Check
+## Check (Revision Hub)
 1. `python build_site.py`; confirm `public/sw.js` and `public/manifest.webmanifest` match the sources.
 2. In Chromium DevTools > Application: manifest has no errors, worker is activated.
 3. Trigger a test push locally; click the notification; check the opened URL is same-origin.

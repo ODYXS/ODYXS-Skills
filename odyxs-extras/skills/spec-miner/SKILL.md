@@ -12,7 +12,6 @@ metadata:
   role: specialist
   scope: review
   output-format: document
-  related-skills: feature-forge, fullstack-guardian, architecture-designer
 ---
 
 # Spec Miner

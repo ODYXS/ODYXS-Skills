@@ -11,6 +11,15 @@ license: MIT
 - [ ] No documented runner and no tests: say so, do a manual check (open the page, widths 360, 390, 1280) and report it as a manual check, not a test.
 - [ ] Never claim "tests pass" without running them in this turn.
 
+## Which project
+| | Revision Hub | Financial Hub (`ODYXS/ODYXS`) |
+|---|---|---|
+| Check before "done" | `python build_site.py`, then `python tests/run_all.py` | `npm run check` (typecheck, Vitest, build; prints `ALL GREEN`) |
+| One suite | `python tests/run_all.py <word>` | `npx vitest run tests/<name>.test.ts` |
+| Tests | `tests/*_test.py`, `tests/*_test.js` | `tests/*.test.ts`, `tests/*.test.tsx` (Vitest) |
+
+The sections on running, placing and writing tests below, and the French-line rule, are Revision Hub. In the Financial Hub, copy the style of the neighbouring Vitest file.
+
 ## revision-hub-source: how to run
 Build first, always, since tests run against `website/revision-hub/`.
 ```

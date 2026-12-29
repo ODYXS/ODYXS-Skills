@@ -1,6 +1,6 @@
 # ODYXS-Skills
 
-37 skills for Claude Code in four packs. Claude loads a skill by itself when its description matches the task.
+39 skills for Claude Code in four packs. Claude loads a skill by itself when its description matches the task. With `refine` (in the `prompt-refiner` plugin) and `ODYXS-Architecture` (installed separately), that makes 41 usable skills. 4 more are archived.
 
 ## Install
 
@@ -21,7 +21,7 @@ Restart Claude Code or run `/reload-plugins`. Skills carry the pack's name, for 
 
 **Coming from `skills-pack`:** it was split. Run `claude plugin uninstall skills-pack@odyxs-skills`, then install the packs above.
 
-`debugging-wizard`, `security-reviewer` and `test-master` overlapped `debugging`, `security-review` and `testing`. They are kept in `archive/` and no pack loads them.
+`debugging-wizard`, `security-reviewer` and `test-master` overlapped `debugging`, `security-review` and `testing`, and `revision-hub-design` duplicated `ODYXS-Architecture`. All four are kept in `archive/` and no pack loads them.
 
 Some protocols (`code-style`, `debugging`, `refactor-safety`, `security-review`, `testing`) name conventions from one project; adapt them to yours.
 
@@ -35,25 +35,27 @@ Some protocols (`code-style`, `debugging`, `refactor-safety`, `security-review`,
 | `refactor-safety` | MIT | Use for any refactor, rename, move, extract, split or cleanup that must not change behavior. |
 | `security-review` | MIT | Use when a task touches authentication, login, accounts, user input, forms, API endpoints, serverless functions, secrets, API keys,... |
 | `testing` | MIT | Use when adding or changing behavior, fixing a bug, or before saying a task is done. |
-| `unslop-writing` | not stated | Cut AI tells from any writing. |
+| `unslop-writing` | not stated | Cuts AI tells from text that people will read. |
 
-## Web: `odyxs-web` (13)
+## Web: `odyxs-web` (15)
 
 | Skill | License | What it is for |
 |---|---|---|
 | `asset-diet` | MIT | Page weight budget: no large inline base64, WebP/AVIF with dimensions and lazy loading, HTML size budget, unused fonts and scripts. |
 | `cf-supabase-stack` | MIT | Conventions for a Cloudflare Workers or Pages Functions backend with Supabase Auth: token checks, keys, RLS, real 404s, robots and... |
+| `claims-and-disclaimers` | MIT | Checks disclaimers, estimate labels, promise or advice wording and help bubbles. Not legal advice. |
+| `data-integrity` | MIT | Outside data kept correct and current: fallback order, timeouts, cache lifetimes, stale feeds, missing values, AI extraction accuracy. |
 | `dataviz-polish` | MIT | Resilient charts and dashboards: one-point and empty data, several entries on one date, orphan grid cells, empty carousels. |
 | `i18n-fr-en` | MIT | Keeps bilingual French/English sites consistent: untranslated leaks, tu/vous register, key parity, protected version numbers and code,... |
 | `immersive-landing` | MIT | Design playbook for expressive, sensory showcase sites: full-viewport world, two fonts, rhythm of dark, warm and light bands, restrained... |
-| `overlay-guard` | MIT | Rules against floating UI collisions, trapped popups and hidden CTAs: one z-index scale, one prompt queue, safe auto-trigger moments,... |
-| `patch-notes` | MIT | Turns git diffs and commit history into user-facing release notes in French and English, grouped New, Improved, Fixed. |
+| `overlay-guard` | MIT | Rules against floating UI collisions, trapped popups, hidden CTAs and dead clicks: one z-index scale, one prompt queue, safe auto-trigger moments,... |
+| `patch-notes` | MIT | Release notes from git history and diffs, in the project's own format: patch notes in French and English, or a "What's new" page. |
 | `pwa-push` | MIT | Reliable service workers, manifests and safe Web Push: cache versioning, permission timing, confirm before broadcast, maskable icons. |
-| `revision-hub-design` | MIT | Rebuild a website in the Revision Hub design (liquid glass, Night / Day, Geist only). |
+| `review-loop` | MIT | Checks each item of a review or fix spec on the current build, then locks every fix with a regression check and a ledger entry. |
 | `seo-launch-check` | MIT | Pre-launch gate for SEO, social previews and basic accessibility: one h1, unique title and description, canonical, Open Graph, hreflang,... |
 | `study-content-pipeline` | MIT | Turns course notes or PDFs into structured revision content: chapters, sections, MCQs with explanations, French and English, cheat sheets. |
-| `ui-craft` | MIT | Numeric, code-checkable UI craft rules for alignment rails, optical vs geometric centering, 4/8px spacing rhythm, concentric radii,... |
-| `viewport-qa` | MIT | Pre-deploy Playwright QA across desktop 1440x900, tablet 768x1024 and phone 390x844, Day and Night, each locale: horizontal overflow,... |
+| `ui-craft` | MIT | Numeric, code-checkable UI craft rules for alignment rails, optical vs geometric centering, 4/8px spacing rhythm, concentric radii, motion,... |
+| `viewport-qa` | MIT | Pre-deploy Playwright QA across real viewports, Day and Night, each locale: overflow, clipped controls, contrast, occlusion, phone vs PC parity,... |
 
 ## Media: `odyxs-media` (4)
 
@@ -68,8 +70,8 @@ Some protocols (`code-style`, `debugging`, `refactor-safety`, `security-review`,
 
 | Skill | License | What it is for |
 |---|---|---|
-| `code-reviewer` | MIT | Analyzes code diffs and files to identify bugs, security vulnerabilities (SQL injection, XSS, insecure deserialization), code smells,... |
-| `graphify` | not stated | Use for any question about a codebase, its architecture, file relationships, or project content — especially when graphify-out/ exists,... |
+| `code-reviewer` | MIT | Use only when asked to review a pull request or a diff. |
+| `graphify` | not stated | Use when asked to map, graph or explore a codebase, or when graphify-out/ exists and the question is about structure. |
 | `javascript-pro` | MIT | Writes, debugs, and refactors JavaScript code using modern ES2023+ features, async/await patterns, ESM module systems, and Node.js APIs. |
 | `legacy-modernizer` | MIT | Designs incremental migration strategies, identifies service boundaries, produces dependency maps and migration roadmaps, and generates... |
 | `mcp-developer` | MIT | Use when building, debugging, or extending MCP servers or clients that connect AI systems with external tools and data sources. |
