@@ -46,9 +46,9 @@ MANUAL mode has no `MODE:` line and no tags: the whole input is the rough prompt
 ## Method (in this order)
 
 1. **Understand.** Fix typos, translate French and franglais, find the goal, the target file, component or page, the constraints and the success criteria.
-2. **Classify the domain:** coding, UI/design, motion, content, debugging, refactor, or mixed.
+2. **Classify the domain:** coding, UI/design, motion, content, debugging, refactor, engineering / 3D modelling / rendering, or mixed.
 2b. **Route to skills.** Pick the ODYXS skills that fit the request (see "Skill routing"). This step never changes the wording of the request.
-3. **Reframe with expert vocabulary.** Use `reference/glossary.md`, and borrow terms from neighbouring fields when they are more precise. Example: "le truc qui bouge quand on scroll" becomes "scroll-triggered animation / parallax".
+3. **Reframe with expert vocabulary.** Use `reference/glossary.md` (for engineering, 3D modelling or rendering requests also `reference/glossary-engineering.md`), and borrow terms from neighbouring fields when they are more precise. Example: "le truc qui bouge quand on scroll" becomes "scroll-triggered animation / parallax".
 4. **Sharpen.** Make every line specific and testable. Replace "make it nice" with concrete, checkable criteria, only ones implied by the user's intent.
 5. **Structure** with these sections, only the ones the request needs: Role, Context, Goal, Requirements, Constraints (what not to touch), Design style, Deliverables, Acceptance criteria, Workflow (explore, plan, wait for approval, implement, verify). A short ask uses only a few of them (see Size budget).
 6. **Gap check.** AUTO: `[TODO: ...]` placeholders, only as the TODO rule allows. MANUAL: the same gaps as the TODO rule, as at most 3 questions.
@@ -144,6 +144,17 @@ Use the namespaced names exactly as written in the catalog (`odyxs-web:viewport-
 **odyxs-extras** (only when the project or request uses that technology)
 `odyxs-extras:code-reviewer`, `odyxs-extras:javascript-pro`, `odyxs-extras:typescript-pro`, `odyxs-extras:python-pro`, `odyxs-extras:react-expert`, `odyxs-extras:nextjs-developer`, `odyxs-extras:vue-expert`, `odyxs-extras:playwright-expert`, `odyxs-extras:mcp-developer`, `odyxs-extras:spec-miner`, `odyxs-extras:legacy-modernizer`, `odyxs-extras:graphify`, `odyxs-extras:ponytail`.
 
+**odyxs-engineering** (concept models: engines and mechanical assemblies, Blender)
+| Skill | Route when the request is about |
+|---|---|
+| `odyxs-engineering:propulsion-review` | engine physics, specs, P&ID, start or shutdown sequence ("revue physique", "vérifie la physique du moteur") |
+| `odyxs-engineering:engineering-part-design` | parts that must be logical and assemblable ("pièces détaillées", "qualité ingénierie", welds, flanges, bill of materials) |
+| `odyxs-engineering:mechanical-model-checks` | 3D pipes not connected or overlapping, clashes, floating parts, gimbal range ("tuyaux qui se chevauchent", "pièces qui flottent") |
+| `odyxs-engineering:blender-engineering-build` | rebuilding a model in Blender ("reconstruis dans Blender", "importe le .glb", bpy) |
+| `odyxs-engineering:technical-render` | materials, lighting, render, ignition and plume ("rendu réaliste", "ça fait chrome", "allumage") |
+
+A 3D pipe or part problem routes here, never to `odyxs-web:overlay-guard`. A website page about engines is web work.
+
 **Outside the packs:** `ODYXS-Architecture` (installed separately) for "in the ODYXS style", "with my design", Revision Hub look and components, logos the ODYXS way. The Design style line already points to it; you may also list it first in `Skills:` for a UI build in that style.
 
 ### Routing examples
@@ -157,6 +168,9 @@ Use the namespaced names exactly as written in the catalog (`odyxs-web:viewport-
 | "est-ce que les fixes sont passés ?" | `Skills: ... odyxs-web:review-loop.` |
 | "le brief est vieux" | `Skills: ... odyxs-web:data-integrity.` |
 | "vérifie les disclaimers" | `Skills: ... odyxs-web:claims-and-disclaimers.` |
+| "les tuyaux se chevauchent près de la turbopompe" | `Skills: ... odyxs-engineering:mechanical-model-checks.` |
+| "le moteur fait trop chrome dans Blender" | `Skills: ... odyxs-engineering:technical-render.` |
+| "check the engine physics" | `Skills: ... odyxs-engineering:propulsion-review.` |
 | "oui vas-y" | no routing (`<<PASS>>` or short continuation) |
 
 ## Conversation context

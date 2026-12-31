@@ -1,6 +1,6 @@
 # ODYXS-Skills
 
-39 skills for Claude Code in four packs. Claude loads a skill by itself when its description matches the task. With `refine` (in the `prompt-refiner` plugin) and `ODYXS-Architecture` (installed separately), that makes 41 usable skills. 4 more are archived.
+44 skills for Claude Code in five packs. Claude loads a skill by itself when its description matches the task. With `refine` (in the `prompt-refiner` plugin) and `ODYXS-Architecture` (installed separately), that makes 46 usable skills. 4 more are archived.
 
 ## Install
 
@@ -15,6 +15,7 @@ claude plugin install odyxs-core@odyxs-skills --scope user
 claude plugin install odyxs-web@odyxs-skills --scope user
 claude plugin install odyxs-media@odyxs-skills --scope user
 claude plugin install odyxs-extras@odyxs-skills --scope user
+claude plugin install odyxs-engineering@odyxs-skills --scope user
 ```
 
 Restart Claude Code or run `/reload-plugins`. Skills carry the pack's name, for example `odyxs-web:viewport-qa`. Every installed skill adds its description to each session's context, so install only what a machine needs.
@@ -83,6 +84,18 @@ Some protocols (`code-style`, `debugging`, `refactor-safety`, `security-review`,
 | `spec-miner` | MIT | Reverse-engineering specialist that extracts specifications from existing codebases. |
 | `typescript-pro` | MIT | Implements advanced TypeScript type systems, creates custom type guards, utility types, and branded types, and configures tRPC for... |
 | `vue-expert` | MIT | Builds Vue 3 components with Composition API patterns, configures Nuxt 3 SSR/SSG projects, sets up Pinia stores, scaffolds... |
+
+## Engineering: `odyxs-engineering` (5)
+
+For concept models built for visualisation (engines, mechanical assemblies). Nothing here is a design to build or fire. Install it only where you model.
+
+| Skill | License | What it is for |
+|---|---|---|
+| `propulsion-review` | MIT | Specs from the built model, physics checks with calculations shown, P&ID and sequences. |
+| `engineering-part-design` | MIT | Every part has a function, a plausible method, joints that could exist, a spec card. |
+| `mechanical-model-checks` | MIT | Scripts: pipes on ports, connection graph, clashes, clearance, gimbal range, floating parts. |
+| `blender-engineering-build` | MIT | Gated parametric rebuild of an existing model in Blender. |
+| `technical-render` | MIT | Hardware materials, lighting, methalox ignition and proof shots. |
 
 ## Licenses
 

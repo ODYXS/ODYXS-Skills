@@ -44,7 +44,7 @@ Unchanged. Returns the refined prompt in one code block and asks at most 3 quest
 
 ## Customize
 
-- Vocabulary: edit `skills/refine/reference/glossary.md` (term mappings from casual wording to expert terms).
+- Vocabulary: edit `skills/refine/reference/glossary.md` (term mappings from casual wording to expert terms). Engineering, 3D and render terms live in `glossary-engineering.md`, sent only when the prompt names that kind of work.
 - Design rule: `skills/refine/reference/odyxs-architecture.md` is a pointer to the ODYXS-Architecture skill, not a copy. Edit it to change which files and rules the refiner names.
 - Behavior: `skills/refine/SKILL.md`. The mod uses it as the system prompt.
 

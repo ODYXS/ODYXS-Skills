@@ -112,6 +112,20 @@ const loadSystem = async ($: EngineInterface) => {
   return system
 }
 
+// The engineering glossary is long, so it is sent only when the prompt names engineering, CAD or render work.
+const ENGINEERING = /\b(m[eé]thalox|metalox|rocket engine|moteur[- ]fus[eé]e|turbopump\w*|turbo ?pompe|gimbal|cardan|nozzle|tuy[eè]re|injector|injecteur|gas generator|blender|bpy|3d model|mod[eè]le 3d|mod[eé]lisation|CAD|CAO|bellows|soufflet|tuyaux?|tuyauterie|P&ID|clash\w*|plume|allumage|engine_specs)\b/i
+let engineering: string | undefined
+const engineeringGlossary = async ($: EngineInterface, text: string) => {
+  if (!ENGINEERING.test(text)) return ''
+  try {
+    engineering ??= (await $.fs.read(`${$.plugin.root}/skills/refine/reference/glossary-engineering.md`)).trim()
+
+    return engineering
+  } catch {
+    return ''
+  }
+}
+
 // The end of Claude's last reply, so a follow-up like "do the first one" can be read in context. Empty when there is none.
 const lastReply = async ($: EngineInterface) => {
   try {
@@ -208,6 +222,7 @@ const refine = async ($: EngineInterface, text: string): Promise<Outcome> => {
     started = await $.clock.now()
     await setState($, { status: 'refining', model, seconds: 0, at: started, reason: '' })
     const sys = await loadSystem($)
+    const extra = await engineeringGlossary($, text)
     const style = isDesign(text) ? await styleBlock($) : ''
     const print = await fingerprint($)
     const sections = [
@@ -218,7 +233,7 @@ const refine = async ($: EngineInterface, text: string): Promise<Outcome> => {
     ]
     // steps the terminal spinner; the desktop wheel turns by itself
     spin = $.clock.every(100, () => void update($, frame, n => n + 1).catch(() => {}))
-    const result = await $.model.complete({ model, prompt: [{ text: sys, cache: true }, { text: sections.join('\n\n') }], maxTokens: 1500, timeoutMs: LIMIT_MS })
+    const result = await $.model.complete({ model, prompt: [{ text: sys, cache: true }, ...(extra === '' ? [] : [{ text: extra, cache: true }]), { text: sections.join('\n\n') }], maxTokens: 1500, timeoutMs: LIMIT_MS })
     ms = (await $.clock.now()) - started
     const u = ((result as { usage?: Record<string, unknown> }).usage ?? {}) as Record<string, unknown>
     usage = { input: count(u.input_tokens), cacheRead: count(u.cache_read_input_tokens), cacheWrite: count(u.cache_creation_input_tokens) }

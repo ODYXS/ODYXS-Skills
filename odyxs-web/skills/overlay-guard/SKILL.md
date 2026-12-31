@@ -8,7 +8,7 @@ description: >
   dock (mallette), the ODYXS bottom dock (Ask AI circle, nav pill, Tools circle), drawers, sheets,
   stock or market panels, Find bar, Ask AI button, sticky bars, or when something covers, overlaps,
   shifts or blocks another element ("can't click", "row doesn't open", "behind the dock", "ça passe
-  derrière", "ça décale", "ça cache", "superposé").
+  derrière", "ça décale", "ça cache", "superposé"). Not for 3D model geometry.
 metadata:
   author: ODYXS
   version: "3.0"

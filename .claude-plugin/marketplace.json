@@ -26,6 +26,11 @@
       "description": "13 skills. Language and framework experts, spec mining, graphify and ponytail."
     },
     {
+      "name": "odyxs-engineering",
+      "source": "./odyxs-engineering",
+      "description": "5 skills. Concept-model engineering: propulsion review, part design, pipe and clash checks, Blender build, technical render."
+    },
+    {
       "name": "prompt-refiner",
       "source": "./prompt-refiner",
       "description": "Rewrites each rough prompt (casual French, franglais, typos) into a precise English prompt with Haiku or Sonnet before the chat sees it. Chip above the prompt, /refiner on|off|last, /refine."

@@ -21,6 +21,11 @@ Do the steps in order. Do not edit code before step 1 produces a repro.
 - [ ] State one hypothesis, then test it with a log or an assert. Remove temporary logging after.
 - [ ] For deep traces, read every frame and correlate logs by timestamp before guessing.
 
+## Geometry and 3D model bugs
+- [ ] Reproduce the defect as a script check (measured gap, overlap, clearance), not a screenshot alone.
+- [ ] Inspect geometry before materials or textures.
+- [ ] Mechanical checks belong to `odyxs-engineering:mechanical-model-checks` when installed.
+
 ## 3. Fix
 - [ ] Fix the root cause once, in the shared code, not each symptom.
 - [ ] Smallest diff that fixes it (ponytail). No drive-by refactors.

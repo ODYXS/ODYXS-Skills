@@ -37,4 +37,4 @@ Copyright remains with the respective authors.
 
 ## Work by ODYXS (MIT, see `LICENSE`)
 
-The `prompt-refiner` plugin and these skills: `code-style`, `debugging`, `refactor-safety`, `security-review`, `testing`, `asset-diet`, `cf-supabase-stack`, `claims-and-disclaimers`, `data-integrity`, `dataviz-polish`, `i18n-fr-en`, `immersive-landing`, `overlay-guard`, `patch-notes`, `pwa-push`, `review-loop`, `revision-hub-design` (archived in `archive/`), `seo-launch-check`, `study-content-pipeline`, `ui-craft`, `viewport-qa`, `brag-video-brief`.
+The `prompt-refiner` plugin and these skills: `code-style`, `debugging`, `refactor-safety`, `security-review`, `testing`, `asset-diet`, `cf-supabase-stack`, `claims-and-disclaimers`, `data-integrity`, `dataviz-polish`, `i18n-fr-en`, `immersive-landing`, `overlay-guard`, `patch-notes`, `pwa-push`, `review-loop`, `revision-hub-design` (archived in `archive/`), `seo-launch-check`, `study-content-pipeline`, `ui-craft`, `viewport-qa`, `brag-video-brief`, `propulsion-review`, `engineering-part-design`, `mechanical-model-checks`, `blender-engineering-build`, `technical-render`.

@@ -358,3 +358,11 @@ test('every refine attempt is logged in stats, with the usage', async ($, on) =>
     { outcome: 'bypassed', model: '', ms: 0, input: 0, cacheRead: 0, cacheWrite: 0 },
   ])
 })
+
+test('the engineering glossary is sent only for engineering prompts', async ($, on) => {
+  const { seen } = stub(on, { files: { '/p/skills/refine/reference/glossary-engineering.md': 'ENGINEERING' } })
+  await submit($, PLAIN)
+  await submit($, 'les tuyaux se chevauchent près de la turbopompe')
+  expect(seen.requests[0]!.blocks.map(b => b.text)).not.toContain('ENGINEERING')
+  expect(seen.requests[1]!.blocks.map(b => b.text)).toContain('ENGINEERING')
+})

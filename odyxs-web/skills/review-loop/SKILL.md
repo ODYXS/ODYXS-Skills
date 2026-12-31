@@ -16,6 +16,8 @@ license: MIT
 
 Boundaries: `viewport-qa` runs the browser checks, `overlay-guard` fixes floating UI, `testing` runs the project's suites, `debugging` finds root causes. This skill decides what to check and records the result.
 
+For a 3D or engineering review the verdicts and ledger work the same way; the guards are the engineering check scripts (`check_pipes.py`, `check_clash.py`, see `odyxs-engineering:mechanical-model-checks`).
+
 ## Inputs
 - One or more review or spec `.md` files (checklist, priorities, acceptance criteria).
 - The build to check: live URL, or local dev server.
