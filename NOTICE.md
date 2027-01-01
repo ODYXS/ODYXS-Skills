@@ -4,9 +4,9 @@ This repository bundles skills from different sources. Each skill keeps its own 
 
 ## MIT-licensed skills by Jeffallan (https://github.com/Jeffallan)
 
-Located in `odyxs-extras/skills/`, `odyxs-core/skills/prompt-engineer` and `archive/`.
+Located in `odyxs-extras/skills/`, `odyxs-core/skills/odyxs-prompt-engineer` and `archive/`.
 
-`code-reviewer`, `debugging-wizard`, `javascript-pro`, `legacy-modernizer`, `mcp-developer`, `nextjs-developer`, `playwright-expert`, `prompt-engineer`, `python-pro`, `react-expert`, `security-reviewer`, `spec-miner`, `test-master`, `typescript-pro`, `vue-expert`
+`odyxs-code-review`, `debugging-wizard`, `odyxs-javascript`, `odyxs-legacy-modernizer`, `odyxs-mcp`, `odyxs-nextjs`, `odyxs-playwright`, `odyxs-prompt-engineer`, `odyxs-python`, `odyxs-react`, `security-reviewer`, `odyxs-spec-miner`, `test-master`, `odyxs-typescript`, `odyxs-vue`
 
 Their `SKILL.md` files declare `license: MIT` and name the author above. The MIT License applies to them:
 
@@ -28,13 +28,13 @@ Copyright remains with the respective authors.
 
 ## Other skills
 
-- `earshot`: not stated
-- `graphify`: not stated
-- `ponytail`: MIT
-- `real-sfx`: not stated
-- `real-sound`: not stated
-- `unslop-writing`: not stated
+- `odyxs-earshot`: not stated
+- `odyxs-graphify`: not stated
+- `odyxs-ponytail`: MIT
+- `odyxs-real-sfx`: not stated
+- `odyxs-real-sound`: not stated
+- `odyxs-unslop-writing`: not stated
 
 ## Work by ODYXS (MIT, see `LICENSE`)
 
-The `prompt-refiner` plugin and these skills: `code-style`, `debugging`, `refactor-safety`, `security-review`, `testing`, `asset-diet`, `cf-supabase-stack`, `claims-and-disclaimers`, `data-integrity`, `dataviz-polish`, `i18n-fr-en`, `immersive-landing`, `overlay-guard`, `patch-notes`, `pwa-push`, `review-loop`, `revision-hub-design` (archived in `archive/`), `seo-launch-check`, `study-content-pipeline`, `ui-craft`, `viewport-qa`, `brag-video-brief`, `propulsion-review`, `engineering-part-design`, `mechanical-model-checks`, `blender-engineering-build`, `technical-render`.
+The `prompt-refiner` plugin and these skills: `odyxs-code-style`, `odyxs-debugging`, `odyxs-refactor-safety`, `odyxs-security-review`, `odyxs-testing`, `odyxs-asset-diet`, `odyxs-cf-supabase`, `odyxs-claims`, `odyxs-data-integrity`, `odyxs-dataviz`, `odyxs-i18n-fr-en`, `odyxs-immersive-landing`, `odyxs-overlay-guard`, `odyxs-patch-notes`, `odyxs-pwa-push`, `odyxs-review-loop`, `revision-hub-design` (archived in `archive/`), `odyxs-seo-launch`, `odyxs-study-content`, `odyxs-ui-craft`, `odyxs-viewport-qa`, `odyxs-brag-video`, `odyxs-propulsion-review`, `odyxs-part-design`, `odyxs-model-checks`, `odyxs-blender-build`, `odyxs-technical-render`.
