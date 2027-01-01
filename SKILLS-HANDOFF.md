@@ -17,6 +17,7 @@ These override earlier review advice.
 3. **Do not merge skill bodies** except where this brief says to narrow a description. Keep the pack split.
 4. **Do not copy pstack, a three-skill slogan, or an agent org chart** into this repo.
 5. Project `CLAUDE.md` / `AGENTS.md` still wins over a skill.
+6. **Rename the live skills.** The owner wants new skill names. Keep every skill. Change the folder name and the frontmatter `name` together. Do not drop a skill as part of a rename.
 
 ## Goal
 
@@ -146,9 +147,83 @@ On Cursor and Grok Build:
 - Do not pretend the Claude Code hook, chip, Haiku/Sonnet routing, or `/refiner` commands exist on Cursor or Grok unless you actually port them.
 - Routing must use skill names those hosts can load. Prefer `viewport-qa` over only `odyxs-web:viewport-qa`. You may list both.
 
+## Rename
+
+The owner wants the skills renamed. Current names mix project gates (`viewport-qa`) with generic persona labels (`javascript-pro`, `react-expert`, `playwright-expert`). Cursor and Grok identify a skill by folder name, so the new names must stay unique when every pack is installed flat into `~/.agents/skills/`.
+
+### Rules
+
+1. Propose the full old → new map first. Do not rename until the owner confirms that map.
+2. Rename the folder and the frontmatter `name` in the same change. They must match.
+3. Use lowercase letters, numbers, and hyphens only.
+4. Update every reference: README, NOTICE, LICENSE, `refine` catalog and examples, skill “defers to” lines, script docs, and install docs.
+5. Keep `archive/` names unchanged unless a live skill still points at an archived name.
+6. After the rename, Claude Code slash names become `/pack:new-name`. Cursor and Grok slash names become `/new-name`.
+
+### Recommended map
+
+Use this map unless the owner sends a different one. Prefix `odyxs-` so a flat install does not collide with other catalogs. Drop persona suffixes (`-pro`, `-expert`, `-developer`) where the skill is a language or framework helper.
+
+| Pack | Current name | Recommended name |
+|---|---|---|
+| core | `code-style` | `odyxs-code-style` |
+| core | `debugging` | `odyxs-debugging` |
+| core | `prompt-engineer` | `odyxs-prompt-engineer` |
+| core | `refactor-safety` | `odyxs-refactor-safety` |
+| core | `security-review` | `odyxs-security-review` |
+| core | `testing` | `odyxs-testing` |
+| core | `unslop-writing` | `odyxs-unslop-writing` |
+| web | `asset-diet` | `odyxs-asset-diet` |
+| web | `cf-supabase-stack` | `odyxs-cf-supabase` |
+| web | `claims-and-disclaimers` | `odyxs-claims` |
+| web | `data-integrity` | `odyxs-data-integrity` |
+| web | `dataviz-polish` | `odyxs-dataviz` |
+| web | `i18n-fr-en` | `odyxs-i18n-fr-en` |
+| web | `immersive-landing` | `odyxs-immersive-landing` |
+| web | `overlay-guard` | `odyxs-overlay-guard` |
+| web | `patch-notes` | `odyxs-patch-notes` |
+| web | `pwa-push` | `odyxs-pwa-push` |
+| web | `review-loop` | `odyxs-review-loop` |
+| web | `seo-launch-check` | `odyxs-seo-launch` |
+| web | `study-content-pipeline` | `odyxs-study-content` |
+| web | `ui-craft` | `odyxs-ui-craft` |
+| web | `viewport-qa` | `odyxs-viewport-qa` |
+| media | `brag-video-brief` | `odyxs-brag-video` |
+| media | `earshot` | `odyxs-earshot` |
+| media | `real-sfx` | `odyxs-real-sfx` |
+| media | `real-sound` | `odyxs-real-sound` |
+| extras | `code-reviewer` | `odyxs-code-review` |
+| extras | `graphify` | `odyxs-graphify` |
+| extras | `javascript-pro` | `odyxs-javascript` |
+| extras | `legacy-modernizer` | `odyxs-legacy-modernizer` |
+| extras | `mcp-developer` | `odyxs-mcp` |
+| extras | `nextjs-developer` | `odyxs-nextjs` |
+| extras | `playwright-expert` | `odyxs-playwright` |
+| extras | `ponytail` | `odyxs-ponytail` |
+| extras | `python-pro` | `odyxs-python` |
+| extras | `react-expert` | `odyxs-react` |
+| extras | `spec-miner` | `odyxs-spec-miner` |
+| extras | `typescript-pro` | `odyxs-typescript` |
+| extras | `vue-expert` | `odyxs-vue` |
+| engineering | `propulsion-review` | `odyxs-propulsion-review` |
+| engineering | `engineering-part-design` | `odyxs-part-design` |
+| engineering | `mechanical-model-checks` | `odyxs-model-checks` |
+| engineering | `blender-engineering-build` | `odyxs-blender-build` |
+| engineering | `technical-render` | `odyxs-technical-render` |
+| prompt-refiner | `refine` | `odyxs-refine` |
+
+If the owner confirms a different map, use that map and ignore this table.
+
 ## Implementation order
 
 Do these in order. One commit series is fine. Do not start a later phase by deleting skills.
+
+### Phase 0 — Rename, after the owner confirms the map
+
+1. Write the confirmed old → new table into the PR.
+2. Rename folders and frontmatter `name` fields.
+3. Update every cross-reference, including `refine` routing.
+4. Do this before or with Phase 3 packaging, so Cursor and Grok never install the old names as the public names.
 
 ### Phase 1 — Make the full catalog coexist
 
@@ -261,12 +336,14 @@ A checker with no eval is still better than a remembered checklist. Add the eval
 - Do not add a second always-on router skill unless the owner asks.
 - Do not invent Cursor or Grok features. If a host cannot run the Claude Code refiner hook, say so and keep `/refine`.
 - Do not change product repos (Revision Hub, Financial Hub) in this task unless the owner asks. Name the commands those skills should call.
+- Do not rename skills until the owner confirms the name map.
+- Do not leave a folder name and frontmatter `name` out of sync after a rename.
 
 ## Acceptance checks
 
 The work is done when all of these are true:
 
-1. Every current live skill still exists and is still auto-invocable.
+1. Every current live skill still exists and is still auto-invocable, under its confirmed new name.
 2. Claude Code can still install all six plugins from `.claude-plugin/marketplace.json`.
 3. Cursor can install the same six plugins from `.cursor-plugin/marketplace.json`.
 4. README documents Grok Build Terminal and Agents Window install, including `~/.agents/skills/`.
@@ -278,6 +355,7 @@ The work is done when all of these are true:
 10. `seo-launch-check` and `asset-diet` have exit-code scripts, or the PR says why a script could not be added.
 11. `real-sfx/vendor/` is no longer the install payload, or the PR says why the MP3s must stay in git.
 12. A short note in the PR lists what was verified on each host. If a host could not be launched here, say that plainly.
+13. The PR includes the confirmed old → new name table, and every live folder name matches its frontmatter `name`.
 
 ## Review notes behind this brief
 
@@ -295,8 +373,9 @@ Existing checks to keep and reuse: `viewport_qa.py`, `hit_test.py`, `motion_scan
 
 If you split the work:
 
-1. Contradictions, licence files, authority order, description narrowing, `refine` routing.
-2. Cursor + Grok packaging, README/INSTALL, host-neutral tool wording.
-3. SEO + asset-diet + ui-craft scripts, then vendor removal.
+1. Confirm the rename map with the owner, then rename and update references.
+2. Contradictions, licence files, authority order, description narrowing, `refine` routing.
+3. Cursor + Grok packaging, README/INSTALL, host-neutral tool wording.
+4. SEO + asset-diet + ui-craft scripts, then vendor removal.
 
 Keep each PR installable on all three hosts.
