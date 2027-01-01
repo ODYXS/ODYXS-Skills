@@ -6,10 +6,13 @@ frame, keeps your music and voice, and hands you a new MP4 plus a separate SFX t
 
 ## Install
 
-Copy this folder to your Claude Code skills folder and restart Claude Code:
+Copy the whole folder into your host's skills folder and restart the host:
 
-- Windows: `%USERPROFILE%\.claude\skills\odyxs-real-sfx`
-- macOS: `~/.claude/skills/odyxs-real-sfx`
+- Claude Code: `~/.claude/skills/odyxs-real-sfx`
+- Cursor and Grok Build: `~/.agents/skills/odyxs-real-sfx`
+- Grok Build Terminal also reads `~/.grok/skills/odyxs-real-sfx`
+
+See `INSTALL.md` at the repository root for every host.
 
 Or install the `.skill` package from the Claude app (Save skill).
 

@@ -1,6 +1,9 @@
 ---
 name: odyxs-playwright
-description: "Use when writing E2E tests with Playwright, setting up test infrastructure, or debugging flaky browser tests. Invoke to write test scripts, create page objects, configure test fixtures, set up reporters, add CI integration, implement API mocking, or perform visual regression testing. Trigger terms: Playwright, E2E test, end-to-end, browser testing, automation, UI testing, visual testing, Page Object Model, test flakiness."
+description: >-
+  Playwright Test suites (@playwright/test): fixtures, page objects, reporters, API mocking, visual
+  regression, flaky tests, CI. Use to write or fix an E2E suite. Not for a project's own Python
+  browser tests, and not for viewport QA of a page (odyxs-viewport-qa).
 license: MIT
 metadata:
   author: https://github.com/Jeffallan
@@ -17,6 +20,16 @@ metadata:
 # Playwright Expert
 
 E2E testing specialist with deep expertise in Playwright for robust, maintainable browser automation.
+
+## Authority
+
+The project wins over this skill:
+1. The project's `CLAUDE.md` or `AGENTS.md`.
+2. Then the `odyxs-core` and `odyxs-web` project skills.
+3. Then this skill.
+
+- Revision Hub: vanilla JS, IIFE, `window.RH`, `python tests/run_all.py`, `python build_site.py`.
+- Financial Hub: React 18 + Vite + TypeScript, `npm run check` (Vitest), Cloudflare. No React 19, server components or Next.js there.
 
 ## Core Workflow
 

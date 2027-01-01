@@ -39,6 +39,8 @@ The project's own conventions win. The stack, JavaScript, CSS and static-page ru
 - [ ] Font: Geist only. French needs its own `html[lang="fr"]` rule for any CSS `content:` text.
 - [ ] Check 360 px, 390 px and 1280 px widths. Nothing scrolls sideways on phones.
 
+The full width matrix belongs to `odyxs-viewport-qa`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
+
 ## Python
 - [ ] Module docstring first: what the file does and how to run it (`Usage: python build_site.py`).
 - [ ] `snake_case` functions, `UPPER_CASE` constants at the top, `pathlib` over `os.path`.
@@ -49,7 +51,7 @@ The project's own conventions win. The stack, JavaScript, CSS and static-page ru
 ## Comments and text
 - [ ] A header comment at the top of each file says what it is for, in plain words.
 - [ ] Comment the why, not the what. One line.
-- [ ] English text in the UI always gets its French line (`i18n/`). `tests/french_ui_test.py` enforces it.
+- [ ] English text in the UI always gets its French line (`i18n/`). Check with `node i18n/validate.cjs` and `python tests/run_all.py`.
 - [ ] Never copy course facts from memory. Content stays faithful to `course-material/`.
 - [ ] No emojis and no em-dashes in prose you write for the user.
 

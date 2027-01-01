@@ -2,6 +2,8 @@
 
 Unconstrained models converge on Tailwind and shadcn priors. Reject these unless the brand already is them. `SKILL.md` section 7 points here.
 
+The host design system wins over this list: ODYXS liquid glass is allowed in projects that use it.
+
 ## Reject list
 
 1. Purple, indigo or violet to pink or cyan gradients on heroes, buttons or type (`from-indigo-500 to-purple-600`).

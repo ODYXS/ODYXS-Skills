@@ -28,7 +28,7 @@ Boundaries: HTTP status and content type of robots/sitemap/404 on Cloudflare fol
 - [ ] **MUST** Separate URLs per language carry reciprocal `hreflang` plus `x-default`.
 - [ ] **MUST** Every `<img>` has `alt` (`alt=""` when decorative); every field has a `label` or `aria-label`; every form `action` is a real endpoint.
 - [ ] **MUST** `/robots.txt` and `/sitemap.xml` answer 200 with the right content type, and the sitemap lists exactly the public routes.
-- [ ] **MUST** No unintended `noindex`; an unknown route answers 404.
+- [ ] **MUST** No unintended `noindex`; an unknown route answers 404. Where `odyxs-cf-supabase` keeps an SPA fallback by design (Financial Hub answers 200), that wins.
 
 ## Check in the page
 ~~~js

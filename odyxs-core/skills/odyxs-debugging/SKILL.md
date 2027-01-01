@@ -38,6 +38,8 @@ Do the steps in order. Do not edit code before step 1 produces a repro.
 - [ ] Project-specific: rebuild (`python build_site.py`) before testing the website; test 360, 390, 1280 px and French if the text changed.
 - [ ] Report: root cause in one line, what changed, the command that proves it.
 
+The full width matrix belongs to `odyxs-viewport-qa`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
+
 ## Stop and ask when
 - [ ] Two different fixes failed for the same repro: the model of the bug is wrong, re-isolate.
 - [ ] The cause is an environment issue (missing dependency, network, permissions, credentials): report it, do not work around it.

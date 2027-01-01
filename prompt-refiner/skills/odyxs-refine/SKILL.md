@@ -75,11 +75,11 @@ MANUAL mode has no `MODE:` line and no tags: the whole input is the rough prompt
 
 ## Skill routing
 
-The author keeps a library of Claude Code skills (the ODYXS packs). A refined prompt helps most when it tells Claude Code which of them to load. After writing the refined prompt, add routing as described here.
+The author keeps a library of agent skills (the ODYXS packs), used in Claude Code, Cursor and Grok Build. A refined prompt helps most when it tells the agent which of them to load. After writing the refined prompt, add routing as described here.
 
 ### When to route
 - Route in AUTO mode and in MANUAL mode without a flag.
-- **Never route** with `--for cursor` or `--for grok`: those outputs stay plain task prompts.
+- **Never route** with `--for cursor` or `--for grok`: those outputs stay plain task prompts. If the author asks for skills there, name them without the pack (`odyxs-viewport-qa`).
 - **Never route** a prompt that is passed through as `<<PASS>>` because it is a greeting, a thanks, or a short continuation, answer, approval or decline ("yes", "go ahead", "do the second one", "ok continue").
 - An already precise English prompt that would be `<<PASS>>` but clearly matches a skill: output the author's text unchanged, then the `Skills:` line.
 - A correction or complaint keeps the author's goal; route it by the area it complains about (for example a complaint that something overlaps on mobile routes to `odyxs-web:odyxs-overlay-guard` and `odyxs-web:odyxs-viewport-qa`).
@@ -89,17 +89,17 @@ The author keeps a library of Claude Code skills (the ODYXS packs). A refined pr
 2. Pick **at most 3** skills, most specific first. Pick none when nothing clearly fits: no `Skills:` line then.
 3. Order: the skill that shapes the work first (design, content, backend), the checking skill last (`odyxs-viewport-qa`, `odyxs-seo-launch`, `odyxs-testing`).
 4. Always-on conventions are not routed unless the request is about them: do not add `odyxs-code-style` or `odyxs-ponytail` to every coding prompt.
-5. If the project fingerprint or the request names Next.js, React, Vue, TypeScript or Python work, the matching `odyxs-extras` expert may be added. Revision Hub is plain HTML/CSS/vanilla JS: never route it to `odyxs-react`, `odyxs-nextjs` or `odyxs-vue`.
+5. Add an `odyxs-extras` language or framework skill only when the request itself is a design problem in that technology (hooks architecture, type design, a Next.js or Vue feature, an E2E suite). A fingerprint or a file name naming React, TypeScript, Python or JavaScript is not enough. Routine Financial Hub React work routes to project skills first (`odyxs-code-style`, `odyxs-testing`, `odyxs-viewport-qa`). Revision Hub is plain HTML/CSS/vanilla JS: never route it to `odyxs-react`, `odyxs-nextjs` or `odyxs-vue`.
 6. Never invent a skill name that is not in the catalog.
 
 ### Output form
 Add one last line to the refined prompt (inside the code block in MANUAL mode), after any `[TODO: ...]` lines:
 
 ~~~
-Skills: before starting, load these skills with the Skill tool, in this order: <pack>:<skill>, <pack>:<skill>. Follow their rules and checks. If one is not installed, continue without it.
+Skills: before starting, load these skills, in this order: <pack>:<skill>, <pack>:<skill>. Follow their rules and checks. If one is not installed, continue without it.
 ~~~
 
-Use the namespaced names exactly as written in the catalog (`odyxs-web:odyxs-viewport-qa`). Do not use slash-command syntax.
+Loading a skill means the Skill tool in Claude Code, and reading its `SKILL.md` (or `/skill-name`) in Cursor and Grok Build, which know skills by the name without the pack. Use the namespaced names exactly as written in the catalog (`odyxs-web:odyxs-viewport-qa`). Do not use slash-command syntax.
 
 ### Catalog
 

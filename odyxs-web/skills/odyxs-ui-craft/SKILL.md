@@ -104,6 +104,8 @@ Three standards, never conflated: **24x24 CSS px** WCAG 2.2 AA minimum, **44x44 
 - Exempt, do not "fix": inline links in sentences, unmodified user-agent controls, essential map pins.
 
 ### 7. AI slop (`references/anti-slop.md`)
+The host design system wins over this list: ODYXS liquid glass is allowed in projects that use it.
+
 - [ ] **NEVER** Any item on the reject list in `references/anti-slop.md`. Read it before finishing a visual task. The usual hits: purple-indigo gradient hero, three equal icon cards, dual centred CTAs, glow shadows, emoji icons, nested cards, one radius everywhere, bounce on every hover.
 - [ ] **SHOULD** Replace a reject with one of the listed positive alternatives. Do not swap into the second-order default (oatmeal canvas, oversized serif, terracotta or sage, mono eyebrows).
 

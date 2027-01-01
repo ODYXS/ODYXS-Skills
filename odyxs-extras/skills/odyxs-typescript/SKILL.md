@@ -1,6 +1,9 @@
 ---
 name: odyxs-typescript
-description: Implements advanced TypeScript type systems, creates custom type guards, utility types, and branded types, and configures tRPC for end-to-end type safety. Use when building TypeScript applications requiring advanced generics, conditional or mapped types, discriminated unions, monorepo setup, or full-stack type safety with tRPC. Not for routine edits that follow the project's existing patterns.
+description: >-
+  Advanced TypeScript: generics, conditional and mapped types, type guards, branded types,
+  discriminated unions, tRPC and monorepo typing. Use for a type-design problem or hard compiler
+  error. Not for routine .ts edits that follow the project's patterns.
 license: MIT
 metadata:
   author: https://github.com/Jeffallan
@@ -14,6 +17,16 @@ metadata:
 ---
 
 # TypeScript Pro
+
+## Authority
+
+The project wins over this skill:
+1. The project's `CLAUDE.md` or `AGENTS.md`.
+2. Then the `odyxs-core` and `odyxs-web` project skills.
+3. Then this skill.
+
+- Revision Hub: vanilla JS, IIFE, `window.RH`, `python tests/run_all.py`, `python build_site.py`.
+- Financial Hub: React 18 + Vite + TypeScript, `npm run check` (Vitest), Cloudflare. No React 19, server components or Next.js there.
 
 ## Core Workflow
 

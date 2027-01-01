@@ -249,7 +249,7 @@ Path('graphify-out/.graphify_semantic.json').write_text(json.dumps({'nodes':[],'
 '@ | & (Get-Content graphify-out\.graphify_python) -
 ```
 
-**MANDATORY: You MUST use the Agent tool here. Reading files yourself one-by-one is forbidden - it is 5-10x slower. If you do not use the Agent tool you are doing this wrong.**
+**Default: extract the chunks inline, one after another. If your host can run subagents (Claude Code: the `Agent` tool; Cursor and Grok Build: their task or subagent feature), dispatch one per chunk instead: it is much faster. The steps below are written for that case; inline, apply the same prompt to each chunk and write the same chunk files.**
 
 Before dispatching subagents, print a timing estimate:
 - Load `total_words` and file counts from `graphify-out/.graphify_detect.json`
@@ -302,9 +302,9 @@ Both bounds matter. The line bound is not only about the 2000-line Read cap: a s
 
 **Step B2 - Dispatch ALL subagents in a single message**
 
-Call the Agent tool multiple times IN THE SAME RESPONSE - one call per chunk. This is the only way they run in parallel. If you make one Agent call, wait, then make another, you are doing it sequentially and defeating the purpose.
+With subagents, start them all IN THE SAME RESPONSE - one per chunk. This is the only way they run in parallel. If you make one Agent call, wait, then make another, you are doing it sequentially and defeating the purpose.
 
-**IMPORTANT - subagent type:** Always use `subagent_type="general-purpose"`. Do NOT use `Explore` - it is read-only and cannot write chunk files to disk, which silently drops extraction results. General-purpose has Write and Bash access which the subagent needs.
+**IMPORTANT - subagent type:** In Claude Code always use `subagent_type="general-purpose"` (elsewhere, a subagent that can write files). Do NOT use `Explore` - it is read-only and cannot write chunk files to disk, which silently drops extraction results. General-purpose has Write and Bash access which the subagent needs.
 
 Concrete example for 3 chunks:
 ```

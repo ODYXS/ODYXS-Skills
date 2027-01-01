@@ -1,6 +1,9 @@
 ---
 name: odyxs-python
-description: Use when building Python 3.11+ applications requiring type safety, async programming, or robust error handling. Generates type-annotated Python code, configures mypy in strict mode, writes pytest test suites with fixtures and mocking, and validates code with black and ruff. Invoke for type hints, async/await patterns, dataclasses, dependency injection, logging configuration, and structured error handling.
+description: >-
+  Python 3.11+ application work: type hints and mypy, async, error handling, packaging, pytest
+  suites. Use to build or refactor a Python application or library. Not for build scripts or a
+  project's own test runner (such as Revision Hub's build_site.py and tests/run_all.py).
 license: MIT
 metadata:
   author: https://github.com/Jeffallan
@@ -16,6 +19,16 @@ metadata:
 # Python Pro
 
 Modern Python 3.11+ specialist focused on type-safe, async-first, production-ready code.
+
+## Authority
+
+The project wins over this skill:
+1. The project's `CLAUDE.md` or `AGENTS.md`.
+2. Then the `odyxs-core` and `odyxs-web` project skills.
+3. Then this skill.
+
+- Revision Hub: vanilla JS, IIFE, `window.RH`, `python tests/run_all.py`, `python build_site.py`.
+- Financial Hub: React 18 + Vite + TypeScript, `npm run check` (Vitest), Cloudflare. No React 19, server components or Next.js there.
 
 ## When to Use This Skill
 

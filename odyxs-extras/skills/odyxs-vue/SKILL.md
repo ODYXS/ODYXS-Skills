@@ -1,6 +1,9 @@
 ---
 name: odyxs-vue
-description: Builds Vue 3 components with Composition API patterns, configures Nuxt 3 SSR/SSG projects, sets up Pinia stores, scaffolds Quasar/Capacitor mobile apps, implements PWA features, and optimises Vite builds. Use when creating Vue 3 applications with Composition API, writing reusable composables, managing state with Pinia, building hybrid mobile apps with Quasar or Capacitor, configuring service workers, or tuning Vite configuration and TypeScript integration.
+description: >-
+  Vue 3 and Nuxt 3 only: Composition API, composables, Pinia, Vite config, Quasar or Capacitor apps.
+  Use when the project depends on Vue or Nuxt. Not for service workers or push in other stacks
+  (odyxs-pwa-push).
 license: MIT
 metadata:
   author: https://github.com/Jeffallan
@@ -17,6 +20,16 @@ metadata:
 # Vue Expert
 
 Senior Vue specialist with deep expertise in Vue 3 Composition API, reactivity system, and modern Vue ecosystem.
+
+## Authority
+
+The project wins over this skill:
+1. The project's `CLAUDE.md` or `AGENTS.md`.
+2. Then the `odyxs-core` and `odyxs-web` project skills.
+3. Then this skill.
+
+- Revision Hub: vanilla JS, IIFE, `window.RH`, `python tests/run_all.py`, `python build_site.py`.
+- Financial Hub: React 18 + Vite + TypeScript, `npm run check` (Vitest), Cloudflare. No React 19, server components or Next.js there.
 
 ## Core Workflow
 

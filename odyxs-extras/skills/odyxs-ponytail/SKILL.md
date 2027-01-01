@@ -1,11 +1,10 @@
 ---
 name: odyxs-ponytail
-description: >
-  Lazy senior dev mode: the smallest change that fully solves the task, and a
-  reply a busy human understands in one read. Use when choosing between
-  solutions, adding dependencies or abstractions, or when asked for the simplest
-  solution, and when the user says "ponytail", "be lazy", "yagni", or complains
-  about over-engineering or bloat. Levels: lite, full (default), ultra.
+description: >-
+  Lazy senior dev mode: the smallest change that fully solves the task and a short reply. Use when
+  the user says "ponytail", "be lazy", "yagni", asks for the simplest solution, complains about
+  over-engineering, or before adding a dependency or abstraction. Once on, it stays on until "stop
+  ponytail". Levels: lite, full, ultra.
 argument-hint: "[lite|full|ultra|off]"
 license: MIT
 ---

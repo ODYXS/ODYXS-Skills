@@ -1,13 +1,10 @@
 ---
 name: odyxs-viewport-qa
-description: >
-  Pre-deploy browser QA across real viewports, Night/Day and FR/EN, including hash views, open
-  overlays, first visit and the bottom of the page: overflow, console and network errors, clipped
-  controls, contrast, occlusion by floating elements, and phone-vs-PC parity (content, controls or
-  layout the phone loses). Use before deploying or saying a frontend change is done, when auditing
-  a live site, verifying a responsive, theme or overlay fix, comparing phone and PC ("compare PC to
-  phone", "version mobile", "sur téléphone"), or when asked to check mobile, tablette, "en mode
-  nuit", "vérifie le site".
+description: >-
+  Browser QA across real viewports, Night/Day and FR/EN: overflow, errors, clipped controls,
+  contrast, occlusion, phone vs PC parity. Use before deploying or calling a frontend change done,
+  to audit a live site, or for "compare PC to phone", "sur téléphone", "en mode nuit", "vérifie le
+  site". Not for writing Playwright test suites (odyxs-playwright).
 metadata:
   author: ODYXS
   version: "3.0"

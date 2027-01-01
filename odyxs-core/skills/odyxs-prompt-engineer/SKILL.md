@@ -1,6 +1,9 @@
 ---
 name: odyxs-prompt-engineer
-description: Writes, refactors, and evaluates prompts for LLMs — generating optimized prompt templates, structured output schemas, evaluation rubrics, and test suites. Use when designing prompts for new LLM applications, refactoring existing prompts for better accuracy or token efficiency, implementing chain-of-thought or few-shot learning, creating system prompts with personas and guardrails, building JSON/function-calling schemas, or developing prompt evaluation frameworks to measure and improve model performance.
+description: >-
+  Writes and evaluates prompts for LLM features: templates, system prompts, structured output
+  schemas, few-shot sets, rubrics and test suites. Use when designing or improving a prompt an
+  application sends to a model. Not for refining the user's own request (odyxs-refine).
 license: MIT
 metadata:
   author: https://github.com/Jeffallan

@@ -1,14 +1,10 @@
 ---
 name: odyxs-overlay-guard
-description: >
-  Rules and a hit-test script for floating UI that must never collide, trap focus, block clicks or
-  hide content: the ODYXS z-index tokens, one prompt queue, safe auto-trigger moments,
-  viewport-centred dialogs, bottom clearance, a dock that never pushes page content. Use when adding
-  or editing modals, dialogs, toasts, the cookie banner, notification or review prompts, the study
-  dock (mallette), the ODYXS bottom dock (Ask AI circle, nav pill, Tools circle), drawers, sheets,
-  stock or market panels, Find bar, Ask AI button, sticky bars, or when something covers, overlaps,
-  shifts or blocks another element ("can't click", "row doesn't open", "behind the dock", "ça passe
-  derrière", "ça décale", "ça cache", "superposé"). Not for 3D model geometry.
+description: >-
+  Rules and a hit-test script so floating UI never collides, traps focus, blocks clicks or hides
+  content. Use for modals, toasts, cookie banner, prompts, docks, drawers, sheets, panels, sticky
+  bars, or "can't click", "behind the dock", "ça passe derrière", "ça décale", "ça cache",
+  "superposé". Not for 3D model geometry.
 metadata:
   author: ODYXS
   version: "3.0"
@@ -50,7 +46,7 @@ Order that must hold: page < top bar (30) < dock (45) < dialog (60) < dock panel
 - [ ] **MUST** Sticky or floating bars cover no heading or anchor target: `scroll-margin-top` on targets.
 
 ## Rules for every project
-- [ ] **MUST** A cookie bar or card never changes page layout: no `html:has(...)` rule that reorders, hides or resizes content before consent.
+- [ ] **MUST** A cookie bar or card never changes page layout: no `html:has(...)` rule that reorders, hides or resizes content before consent. An existing rule such as the one in the Financial Hub `cookies.css`: do not copy it into new work, do not remove it unless asked.
 - [ ] **MUST** Clearance applies at first paint too, not only at the end of the page, and on short phones (360x800, 360x740).
 - [ ] **MUST** A clickable row is clickable across its whole area: no transparent layer or stacking context above it.
 - [ ] **MUST** A sheet or panel opens scrolled to its top.

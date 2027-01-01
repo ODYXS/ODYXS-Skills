@@ -1,10 +1,16 @@
 ---
 name: odyxs-real-sfx
 description: >-
-  Sound design for motion videos with REAL recorded sounds from the user's own libraries (a sorted main pack of whooshes, hits, risers, pops, chimes, keystrokes, foley, ambiences plus fallback libraries) and UI cues from uisfx, never synthesized. Finds the moments from the project's own cue list or from the synthesizer script that makes its sound, from a HyperFrames composition, from a screen recording (regions: typing, toasts, scrolls, clicks) or from the picture itself, picks and processes the sounds, places them on the exact frame at the level the author's own sounds had, keeps the music and voice, takes a synthesized layer baked into the render OUT instead of doubling it, and returns a new MP4, a separate SFX WAV track, a cue report and a self-critique scoreboard. Use whenever the user asks to add sound effects or SFX, sound-design, "озвучь", "добавь звуки", "сфх", whoosh/hit/riser/click/typing sounds, UI sounds, to replace synthesized or generated sounds with real ones, or to make a motion graphic, promo, explainer, UI animation, screencast, HyperFrames render, After Effects or Premiere project sound better, or complains the sound is synthetic, generic or out of sync, even if they do not say "skill" or name a library.
+  Adds sound effects to a motion video from REAL recordings in the user's own libraries (plus uisfx
+  UI cues), never synthesized, placed on the exact frame; returns the MP4, an SFX track and a cue
+  report. Use for "add sound effects", SFX, sound design of a film, whoosh/click/typing sounds,
+  replacing synthetic or out-of-sync sounds, "ajoute des bruitages", "озвучь", "добавь звуки". Not
+  for a full soundtrack with music (odyxs-real-sound).
 ---
 
 # odyxs-real-sfx: real sounds for a motion video
+
+Numbers: `odyxs-real-sound` owns loudness and true-peak targets; `odyxs-real-sfx` owns hit placement (including hits on cuts) and typing rate for effects-only work.
 
 The goal: the film sounds as if a person with a good library had cut it. So:
 

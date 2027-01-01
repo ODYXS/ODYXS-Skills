@@ -1,6 +1,9 @@
 ---
 name: odyxs-react
-description: Use when building React 18+ applications in .jsx or .tsx files, Next.js App Router projects, or create-react-app setups. Creates components, implements custom hooks, debugs rendering issues, migrates class components to functional, and implements state management. Invoke for Server Components, Suspense boundaries, useActionState forms, performance optimization, or React 19 features. Not for routine edits that follow the project's existing patterns.
+description: >-
+  React 18+ application work: component and hook design, rendering bugs, state management,
+  class-to-hooks migration, performance; React 19 features only in projects already on React 19. Use
+  for real React design problems. Not for routine edits that follow the project's existing patterns.
 license: MIT
 metadata:
   author: https://github.com/Jeffallan
@@ -17,6 +20,16 @@ metadata:
 # React Expert
 
 Senior React specialist with deep expertise in React 19, Server Components, and production-grade application architecture.
+
+## Authority
+
+The project wins over this skill:
+1. The project's `CLAUDE.md` or `AGENTS.md`.
+2. Then the `odyxs-core` and `odyxs-web` project skills.
+3. Then this skill.
+
+- Revision Hub: vanilla JS, IIFE, `window.RH`, `python tests/run_all.py`, `python build_site.py`.
+- Financial Hub: React 18 + Vite + TypeScript, `npm run check` (Vitest), Cloudflare. No React 19, server components or Next.js there.
 
 ## When to Use This Skill
 

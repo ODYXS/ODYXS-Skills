@@ -19,7 +19,7 @@ Boundaries: course content translation also follows `odyxs-study-content`; relea
 - Dictionary source: `i18n/fr/*.txt`, one `english||français` pair per line. Files: `10_core.txt` (hub, accounts, patch notes), `12_shared.txt` (strings shown by two areas), `20`-`60` Accounting, `70`-`73` Word/Excel, `80_macro.txt`, `85_pol.txt`.
 - The build merges them in name order into `public/i18n/fr.json` and splits parts (`fr-core.json`, `fr-fa.json`, `fr-bs.json`, `fr-macro.json`, `fr-pol.json`). Never edit `public/`.
 - Runtime: `i18n/i18n.js`; language in `localStorage['ui-lang']`, or `?lang=fr`; sets `<html lang>`.
-- Checks: `node i18n/validate.cjs` and `python tests/run_all.py`. `CLAUDE.md` still mentions `tests/french_ui_test.py`, which was removed: check the French screens yourself.
+- Checks: `node i18n/validate.cjs` and `python tests/run_all.py`. A project `CLAUDE.md` may still name a French UI test that was removed: run these two, then check the French screens yourself.
 
 ## Rules
 - [ ] **MUST** Every new or changed English string gets its French line in the right `.txt` file. A string shown by two areas goes in `12_shared.txt`; patterns with `{0}` live in core.
@@ -31,6 +31,8 @@ Boundaries: course content translation also follows `odyxs-study-content`; relea
 - [ ] **NEVER** Run a locale number formatter on version strings (`v2.0` stays `v2.0`), identifiers or URLs. Keep amounts in English format in the dictionary; the page reformats them (French shows `1 234,50 €`, `25 %`).
 - [ ] **MUST** French fits: about 15-30% longer. No ellipsis or clipping in pills, tabs, buttons or placeholders at 360 and 390px.
 - [ ] **SHOULD** French typography: non-breaking space before `: ; ! ?` and before `€`/`%`.
+
+The full width matrix belongs to `odyxs-viewport-qa`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
 
 ## Check
 1. `python build_site.py`, then `node i18n/validate.cjs` and `python tests/run_all.py`.

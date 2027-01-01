@@ -1,6 +1,10 @@
 ---
 name: odyxs-javascript
-description: Writes, debugs, and refactors JavaScript code using modern ES2023+ features, async/await patterns, ESM module systems, and Node.js APIs. Use when building vanilla JavaScript applications, implementing Promise-based async flows, optimising browser or Node.js performance, working with Web Workers or Fetch API, or reviewing .js/.mjs/.cjs files for correctness and best practices. Not for routine edits that follow the project's existing patterns.
+description: >-
+  Modern JavaScript work: ES2023+ features, async patterns, ESM modules, Node.js APIs, Web Workers,
+  performance. Use to build or refactor a JavaScript or Node application, or debug async and module
+  problems. Not for routine edits that follow the project's own patterns (such as Revision Hub's
+  vanilla JS).
 license: MIT
 metadata:
   author: https://github.com/Jeffallan
@@ -14,6 +18,16 @@ metadata:
 ---
 
 # JavaScript Pro
+
+## Authority
+
+The project wins over this skill:
+1. The project's `CLAUDE.md` or `AGENTS.md`.
+2. Then the `odyxs-core` and `odyxs-web` project skills.
+3. Then this skill.
+
+- Revision Hub: vanilla JS, IIFE, `window.RH`, `python tests/run_all.py`, `python build_site.py`.
+- Financial Hub: React 18 + Vite + TypeScript, `npm run check` (Vitest), Cloudflare. No React 19, server components or Next.js there.
 
 ## When to Use This Skill
 

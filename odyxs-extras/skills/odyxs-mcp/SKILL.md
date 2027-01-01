@@ -1,6 +1,9 @@
 ---
 name: odyxs-mcp
-description: Use when building, debugging, or extending MCP servers or clients that connect AI systems with external tools and data sources. Invoke to implement tool handlers, configure resource providers, set up stdio/HTTP/SSE transport layers, validate schemas with Zod or Pydantic, debug protocol compliance issues, or scaffold complete MCP server/client projects using TypeScript or Python SDKs.
+description: >-
+  Builds and debugs MCP servers and clients: tools, resources, stdio and HTTP transports, schema
+  validation, protocol errors, with the TypeScript or Python SDK. Use when writing or fixing an MCP
+  integration. Not for merely using an MCP tool.
 license: MIT
 metadata:
   author: https://github.com/Jeffallan

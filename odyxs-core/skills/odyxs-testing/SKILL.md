@@ -11,6 +11,8 @@ license: MIT
 - [ ] No documented runner and no tests: say so, do a manual check (open the page, widths 360, 390, 1280) and report it as a manual check, not a test.
 - [ ] Never claim "tests pass" without running them in this turn.
 
+The full width matrix belongs to `odyxs-viewport-qa`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
+
 ## Which project
 | | Revision Hub | Financial Hub (`ODYXS/ODYXS`) |
 |---|---|---|
@@ -52,7 +54,7 @@ node tests/fullcase_data_test.js       # after editing cases: must print ALL OK
 - [ ] Bug fix: a failing check first, passing after. It stays as a regression check.
 - [ ] New non-trivial logic (branch, loop, parser, scoring, money, security): at least one assertion.
 - [ ] New user-visible tab or view: a smoke assertion that it opens with no page error.
-- [ ] New English UI text: its French line exists (`tests/french_ui_test.py`).
+- [ ] New English UI text: its French line exists (`node i18n/validate.cjs`, then `python tests/run_all.py`).
 - [ ] Trivial edits (copy, CSS value, rename with no behavior change): existing suite green is enough.
 
 ## Reporting

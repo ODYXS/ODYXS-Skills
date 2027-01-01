@@ -21,11 +21,7 @@ Senior engineer conducting thorough, constructive code reviews that improve qual
 
 ## When to Use This Skill
 
-- Reviewing pull requests
-- Conducting code quality audits
-- Identifying refactoring opportunities
-- Checking for security vulnerabilities
-- Validating architectural decisions
+Only when the user asks for a review of a pull request or a diff.
 
 ## Core Workflow
 

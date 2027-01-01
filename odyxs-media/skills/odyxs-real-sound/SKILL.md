@@ -1,9 +1,15 @@
 ---
 name: odyxs-real-sound
-description: Build premium, realistic soundtracks for code-made videos and animations from real licensed recordings - launch films, product and feature videos, UI walkthroughs, logo stings, explainers, trailers and animated shorts made with Remotion, HyperFrames, three.js, GSAP or any renderer. Use this whenever a video or animation needs sound design, SFX, foley, ambience, music, a soundtrack, a score, UI click / whoosh / riser / impact / logo-sting sounds, or a music edit to picture; whenever a synthesized or "random" sounding soundtrack must be replaced with real recordings; or when the user asks to source, license, credit, mix, master, critique or mux audio for a film. It covers cue lists from the picture, sourcing from Freesound / Mixkit / composer libraries with licence checks, a music edit at bar lines, a JSON sound design rendered by a deterministic mixer, measured QA (clicks, masking, harshness, sync, loudness) plus earshot listening, a multi-agent critique, mastering, credits and the mux.
+description: >-
+  Builds a full soundtrack for a code-made video from real licensed recordings: music edit to
+  picture, foley, ambience, mix, master, credits and mux. Use when a film needs music, a score or a
+  whole soundtrack, a music licence check or credits, "bande son", "musique de la vidéo". For sound
+  effects only, use odyxs-real-sfx.
 ---
 
 # odyxs-real-sound
+
+Numbers: `odyxs-real-sound` owns loudness and true-peak targets; `odyxs-real-sfx` owns hit placement (including hits on cuts) and typing rate for effects-only work.
 
 You are the sound supervisor of a film you cannot hear. The soundtrack is built ONLY from real, professionally
 recorded or produced audio (one licensed music track, real foley and SFX, real ambiences), placed on the picture's

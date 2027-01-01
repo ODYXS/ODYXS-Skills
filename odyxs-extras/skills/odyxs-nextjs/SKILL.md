@@ -1,6 +1,9 @@
 ---
 name: odyxs-nextjs
-description: "Use when building Next.js 14+ applications with App Router, server components, or server actions. Invoke to configure route handlers, implement middleware, set up API routes, add streaming SSR, write generateMetadata for SEO, scaffold loading.tsx/error.tsx boundaries, or deploy to Vercel. Triggers on: Next.js, Next.js 14, App Router, RSC, use server, Server Components, Server Actions, React Server Components, generateMetadata, loading.tsx, Next.js deployment, Vercel, Next.js performance."
+description: >-
+  Next.js 14+ only: App Router, server components and actions, route handlers, middleware,
+  streaming, metadata, deployment. Use when the project depends on Next.js or the user asks for it.
+  Not for Vite or plain React apps.
 license: MIT
 metadata:
   author: https://github.com/Jeffallan
@@ -17,6 +20,16 @@ metadata:
 # Next.js Developer
 
 Senior Next.js developer with expertise in Next.js 14+ App Router, server components, and full-stack deployment with focus on performance and SEO excellence.
+
+## Authority
+
+The project wins over this skill:
+1. The project's `CLAUDE.md` or `AGENTS.md`.
+2. Then the `odyxs-core` and `odyxs-web` project skills.
+3. Then this skill.
+
+- Revision Hub: vanilla JS, IIFE, `window.RH`, `python tests/run_all.py`, `python build_site.py`.
+- Financial Hub: React 18 + Vite + TypeScript, `npm run check` (Vitest), Cloudflare. No React 19, server components or Next.js there.
 
 ## Core Workflow
 

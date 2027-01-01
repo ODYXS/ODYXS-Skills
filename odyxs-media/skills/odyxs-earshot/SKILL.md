@@ -1,9 +1,15 @@
 ---
 name: odyxs-earshot
-description: Listen with earshot whenever you must judge, choose, trim, verify or compare sound you cannot hear - picking a sound effect, music or ambience from candidates, finding the cleanest moment in a recording, checking whether audio reads as a real recording or as code-synthesized, reviewing a soundtrack or a video's audio (what happens when, sync to picture, loudness, mix), A/B-ing a mix change, making a sound in code and improving it by listening (earshot forge), or giving a code-made film its sound effects from the shipped bank (earshot sfx / kit). Use it before telling anyone how audio sounds.
+description: >-
+  Listens, measures and compares audio you cannot hear: pick a sound from candidates, find the
+  cleanest moment, check real vs synthesized, review a mix or a video's audio (timing, sync,
+  loudness), A/B a change. Use before saying how audio sounds, and for "écoute", "compare these
+  sounds", LUFS, true peak. Not for producing a soundtrack (odyxs-real-sound, odyxs-real-sfx).
 ---
 
 # earshot: ears for an agent
+
+Numbers: `odyxs-real-sound` owns loudness and true-peak targets; `odyxs-real-sfx` owns hit placement (including hits on cuts) and typing rate for effects-only work.
 
 You cannot hear. Never say how audio sounds, or that a sound "fits", without an earshot reading behind it, and quote
 the number when you report ("strong match, z +3.9; p_real 0.96; -14.2 LUFS"). earshot runs locally on CPU (audio
@@ -20,15 +26,15 @@ earshot doctor                           # packages, ffmpeg, models (pinned revi
 Two ways in, same functions:
 - **CLI**: `earshot <command> ... [--json] [--out result.json]`. Text output starts with a plain summary; times are
   m:ss.ss in text and seconds in JSON.
-- **MCP** (models stay loaded between calls): `claude mcp add earshot --scope user -e EARSHOT_THREADS=3 --
-  /path/to/earshot/.venv/bin/python -m earshot mcp`, or in any client's `.mcp.json`:
+- **MCP** (models stay loaded between calls). Claude Code: `claude mcp add earshot --scope user -e EARSHOT_THREADS=3 --
+  /path/to/earshot/.venv/bin/python -m earshot mcp`, Other hosts: the client's MCP config (`.mcp.json`, Cursor `mcp.json`):
   `{"mcpServers": {"earshot": {"command": "/path/to/earshot/.venv/bin/python", "args": ["-m", "earshot", "mcp"],
   "env": {"EARSHOT_THREADS": "3", "GEMINI_API_KEY": "${GEMINI_API_KEY:-}"}}}}` (the key line only for the optional
   llm tool; Claude Code fills it from the user's environment, other clients may need the key set in the environment
   that launches them: never write a literal key into a project file).
   Tools: measure, describe, match, rank, find, compare, ab, realness, timeline, sheet, critique, doctor,
   llm_critique; the sound bank (no models): sfx_list, sfx_render, kit_render (Loop 5). Pass absolute paths; `full=true` returns all JSON. The server answers within a few seconds, longer on a cold or
-  busy machine; if Claude Code shows no earshot tools, start it with `MCP_TIMEOUT=60000` (PowerShell:
+  busy machine; if no earshot tools show up in Claude Code, start it with `MCP_TIMEOUT=60000` (PowerShell:
   `$env:MCP_TIMEOUT=60000; claude`). `earshot mcp --warm` preloads the models at startup.
 If the machine is shared, set `EARSHOT_THREADS=2-3` (or `--threads 2` on any command). The first model call of a
 process loads CLAP + AST (~20-60 s); later calls in the same process are fast. Any ffmpeg-readable file works,
