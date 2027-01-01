@@ -4,7 +4,7 @@ description: >-
   Browser QA across real viewports, Night/Day and FR/EN: overflow, errors, clipped controls,
   contrast, occlusion, phone vs PC parity. Use before deploying or calling a frontend change done,
   to audit a live site, or for "compare PC to phone", "sur téléphone", "en mode nuit", "vérifie le
-  site". Not for writing Playwright test suites (ODYXS-Playwright).
+  site". Not for writing Playwright test suites (ODYXS-Testing).
 metadata:
   author: ODYXS
   version: "3.0"

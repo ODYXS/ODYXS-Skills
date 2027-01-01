@@ -44,7 +44,7 @@ Report the score with the render.
 `render_stills.py`, `render_ignition.py`, stills, video, render settings and times.
 
 ## Defers to
-`odyxs-media:ODYXS-Sound` and `ODYXS-Earshot` for sound, only if sound is asked for. `ODYXS-Mechanical` (checks) for any geometry defect found in a render.
+`odyxs-media:ODYXS-Sound` and `ODYXS-Testing` for sound, only if sound is asked for. `ODYXS-Mechanical` (checks) for any geometry defect found in a render.
 
 ## Does not redo
 Modelling, checks, promo-video briefs.

@@ -14,7 +14,7 @@ metadata:
   role: specialist
   scope: implementation
   output-format: code
-  related-skills: ODYXS-Typescript, ODYXS-Security-Review
+  related-skills: ODYXS-Coding, ODYXS-Security-Review
 ---
 
 # MCP Developer

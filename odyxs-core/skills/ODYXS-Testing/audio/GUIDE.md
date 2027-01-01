@@ -1,5 +1,5 @@
 ---
-name: ODYXS-Earshot
+name: ODYXS-Testing
 description: >-
   Listens, measures and compares audio you cannot hear: pick a sound from candidates, find the
   cleanest moment, check real vs synthesized, review a mix or a video's audio (timing, sync,

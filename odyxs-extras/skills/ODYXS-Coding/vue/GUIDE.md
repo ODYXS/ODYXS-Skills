@@ -1,5 +1,5 @@
 ---
-name: ODYXS-Vue
+name: ODYXS-Coding
 description: >-
   Vue 3 and Nuxt 3 only: Composition API, composables, Pinia, Vite config, Quasar or Capacitor apps.
   Use when the project depends on Vue or Nuxt. Not for service workers or push in other stacks
@@ -14,7 +14,7 @@ metadata:
   role: specialist
   scope: implementation
   output-format: code
-  related-skills: ODYXS-Typescript
+  related-skills: ODYXS-Coding
 ---
 
 # Vue Expert

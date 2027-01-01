@@ -1,6 +1,6 @@
 # ODYXS-Skills
 
-34 agent skills in five packs, for Claude Code, Cursor and Grok Build. The agent loads a skill by itself when its description matches the task. With `ODYXS-Refine` (in the `prompt-refiner` plugin) and `ODYXS-Architecture` (installed separately), that makes 36 usable skills. 4 more are archived.
+25 agent skills in five packs, for Claude Code, Cursor and Grok Build. The agent loads a skill by itself when its description matches the task. With `ODYXS-Refine` (in the `prompt-refiner` plugin) and `ODYXS-Architecture` (installed separately), that makes 27 usable skills. 4 more are archived.
 
 ## Install
 
@@ -36,47 +36,39 @@ Some protocols (`ODYXS-Code-Style`, `ODYXS-Debugging`, `ODYXS-Security-Review`, 
 | `ODYXS-Debugging` | MIT | Use when something is broken, failing, throwing, flaky or behaving differently than expected: bug, error, stack trace, failing test,... |
 | `ODYXS-Prompt-Engineer` | MIT | Writes, refactors, and evaluates prompts for LLMs — generating optimized prompt templates, structured output schemas, evaluation... |
 | `ODYXS-Security-Review` | MIT | Use when a task touches authentication, login, accounts, user input, forms, API endpoints, serverless functions, secrets, API keys,... |
-| `ODYXS-Testing` | MIT | Code testing (tests, regressions, safe refactors) and visual testing (viewports, Day and Night, locales, colliding floating UI). |
+| `ODYXS-Testing` | MIT | Every check: code tests, safe refactors and Playwright; visual QA and floating UI; review-fix follow-up; audio you cannot hear. |
 | `ODYXS-Unslop-Writing` | not stated | Cuts AI tells from text that people will read. |
 
-## Web: `odyxs-web` (8)
+## Web: `odyxs-web` (7)
 
 | Skill | License | What it is for |
 |---|---|---|
 | `ODYXS-Backend` | MIT | Cloudflare and Supabase backend conventions (tokens, keys, RLS, real 404s), plus service workers, manifests and safe Web Push. |
 | `ODYXS-Data` | MIT | Resilient charts and dashboards, and outside data kept correct and current: fallbacks, cache lifetimes, stale feeds, missing values, AI extraction. |
-| `ODYXS-I18n-FR-EN` | MIT | Keeps bilingual French/English sites consistent: untranslated leaks, tu/vous register, key parity, protected version numbers and code,... |
+| `ODYXS-Language` | MIT | Keeps bilingual French/English sites consistent: untranslated leaks, tu/vous register, key parity, protected version numbers and code,... |
 | `ODYXS-Launch` | MIT | Pre-launch gates: SEO, link previews and basic accessibility; page weight and images; claims and disclaimers. Not legal advice. |
 | `ODYXS-Patch-Notes` | MIT | Release notes from git history and diffs, in the project's own format: patch notes in French and English, or a "What's new" page. |
-| `ODYXS-Review-Loop` | MIT | Checks each item of a review or fix spec on the current build, then locks every fix with a regression check and a ledger entry. |
 | `ODYXS-Study-Content` | MIT | Turns course notes or PDFs into structured revision content: chapters, sections, MCQs with explanations, French and English, cheat sheets. |
 | `ODYXS-UI-Rules&Design` | MIT | Numeric, code-checkable UI craft rules (rails, rhythm, radii, motion, hit targets) and a playbook for expressive showcase landing pages. |
 
-## Media: `odyxs-media` (3)
+## Media: `odyxs-media` (2)
 
 | Skill | License | What it is for |
 |---|---|---|
 | `ODYXS-Brag-Video` | MIT | Writes a 15-30 second shot list for a product launch video (hook, live UI, feature, call to action) with timestamps, on-screen text... |
-| `ODYXS-Earshot` | not stated | Listen with earshot whenever you must judge, choose, trim, verify or compare sound you cannot hear - picking a sound effect, music or... |
 | `ODYXS-Sound` | not stated | Sound for videos from real licensed recordings, never synthesized: effects placed on the exact frame, or a full soundtrack with mix, master and credits. |
 
-## Extras: `odyxs-extras` (13)
+## Extras: `odyxs-extras` (7)
 
 | Skill | License | What it is for |
 |---|---|---|
 | `ODYXS-Code-Review` | MIT | Use only when asked to review a pull request or a diff. |
 | `ODYXS-Graphify` | not stated | Use when asked to map, graph or explore a codebase, or when graphify-out/ exists and the question is about structure. |
-| `ODYXS-Javascript` | MIT | Writes, debugs, and refactors JavaScript code using modern ES2023+ features, async/await patterns, ESM module systems, and Node.js APIs. |
+| `ODYXS-Coding` | MIT | JavaScript, TypeScript, Python, React, Next.js and Vue, one guide each. |
 | `ODYXS-Legacy-Modernizer` | MIT | Designs incremental migration strategies, identifies service boundaries, produces dependency maps and migration roadmaps, and generates... |
 | `ODYXS-MCP` | MIT | Use when building, debugging, or extending MCP servers or clients that connect AI systems with external tools and data sources. |
-| `ODYXS-Nextjs` | MIT | Use when building Next.js 14+ applications with App Router, server components, or server actions. |
-| `ODYXS-Playwright` | MIT | Use when writing E2E tests with Playwright, setting up test infrastructure, or debugging flaky browser tests. |
 | `ODYXS-Ponytail` | MIT | Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. |
-| `ODYXS-Python` | MIT | Use when building Python 3.11+ applications requiring type safety, async programming, or robust error handling. |
-| `ODYXS-React` | MIT | Use when building React 18+ applications in .jsx or .tsx files, Next.js App Router projects, or create-react-app setups. |
 | `ODYXS-Spec-Miner` | MIT | Reverse-engineering specialist that extracts specifications from existing codebases. |
-| `ODYXS-Typescript` | MIT | Implements advanced TypeScript type systems, creates custom type guards, utility types, and branded types, and configures tRPC for... |
-| `ODYXS-Vue` | MIT | Builds Vue 3 components with Composition API patterns, configures Nuxt 3 SSR/SSG projects, sets up Pinia stores, scaffolds... |
 
 ## Engineering: `odyxs-engineering` (3)
 

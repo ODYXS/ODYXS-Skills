@@ -14,7 +14,7 @@ license: MIT
 
 # Patch notes
 
-Boundaries: Revision Hub French lines follow `ODYXS-I18n-FR-EN`.
+Boundaries: Revision Hub French lines follow `ODYXS-Language`.
 
 ## Which project
 | Revision Hub | Financial Hub (`ODYXS/ODYXS`) |

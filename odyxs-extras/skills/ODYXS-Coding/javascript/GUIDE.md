@@ -1,5 +1,5 @@
 ---
-name: ODYXS-Javascript
+name: ODYXS-Coding
 description: >-
   Modern JavaScript work: ES2023+ features, async patterns, ESM modules, Node.js APIs, Web Workers,
   performance. Use to build or refactor a JavaScript or Node application, or debug async and module

@@ -1,5 +1,5 @@
 ---
-name: ODYXS-Review-Loop
+name: ODYXS-Testing
 description: >
   Closes the loop on a review or fix spec (.md): checks each requested item on the current build
   (Shipped / Partial / Missing / Regressed), then turns every fixed item into a permanent

@@ -1,5 +1,5 @@
 ---
-name: ODYXS-Typescript
+name: ODYXS-Coding
 description: >-
   Advanced TypeScript: generics, conditional and mapped types, type guards, branded types,
   discriminated unions, tRPC and monorepo typing. Use for a type-design problem or hard compiler

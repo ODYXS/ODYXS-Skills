@@ -13,7 +13,7 @@ license: MIT
 
 # Study content pipeline
 
-Boundaries: French lines follow `ODYXS-I18n-FR-EN`.
+Boundaries: French lines follow `ODYXS-Language`.
 
 ## Where things live (Revision Hub)
 - Sources: `course-material/<course>/sN.txt` (slides text). Cheat-sheet PDFs: `course-sheets/`.

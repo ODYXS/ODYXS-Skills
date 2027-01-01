@@ -1,5 +1,5 @@
 ---
-name: ODYXS-Nextjs
+name: ODYXS-Coding
 description: >-
   Next.js 14+ only: App Router, server components and actions, route handlers, middleware,
   streaming, metadata, deployment. Use when the project depends on Next.js or the user asks for it.
@@ -14,7 +14,7 @@ metadata:
   role: specialist
   scope: implementation
   output-format: code
-  related-skills: ODYXS-Typescript
+  related-skills: ODYXS-Coding
 ---
 
 # Next.js Developer

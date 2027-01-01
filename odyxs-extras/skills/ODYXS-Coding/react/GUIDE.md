@@ -1,5 +1,5 @@
 ---
-name: ODYXS-React
+name: ODYXS-Coding
 description: >-
   React 18+ application work: component and hook design, rendering bugs, state management,
   class-to-hooks migration, performance; React 19 features only in projects already on React 19. Use
@@ -14,7 +14,7 @@ metadata:
   role: specialist
   scope: implementation
   output-format: code
-  related-skills: ODYXS-Playwright, ODYXS-Testing
+  related-skills: ODYXS-Testing, ODYXS-Testing
 ---
 
 # React Expert

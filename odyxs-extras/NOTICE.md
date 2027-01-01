@@ -4,9 +4,9 @@ This repository bundles skills from different sources. Each skill keeps its own 
 
 ## MIT-licensed skills by Jeffallan (https://github.com/Jeffallan)
 
-Located in `odyxs-extras/skills/`, `odyxs-core/skills/ODYXS-Prompt-Engineer` and `archive/`.
+Located in `odyxs-extras/skills/`, `odyxs-core/skills/ODYXS-Prompt-Engineer`, `odyxs-core/skills/ODYXS-Testing/code/playwright` and `archive/`.
 
-`ODYXS-Code-Review`, `debugging-wizard`, `ODYXS-Javascript`, `ODYXS-Legacy-Modernizer`, `ODYXS-MCP`, `ODYXS-Nextjs`, `ODYXS-Playwright`, `ODYXS-Prompt-Engineer`, `ODYXS-Python`, `ODYXS-React`, `security-reviewer`, `ODYXS-Spec-Miner`, `test-master`, `ODYXS-Typescript`, `ODYXS-Vue`
+`ODYXS-Code-Review`, `ODYXS-Coding` (all its language guides), `ODYXS-Testing/code/playwright`, `debugging-wizard`, `ODYXS-Legacy-Modernizer`, `ODYXS-MCP`, `ODYXS-Prompt-Engineer`, `security-reviewer`, `ODYXS-Spec-Miner`, `test-master`
 
 Their `SKILL.md` files declare `license: MIT` and name the author above. The MIT License applies to them:
 
@@ -28,7 +28,7 @@ Copyright remains with the respective authors.
 
 ## Other skills
 
-- `ODYXS-Earshot`: not stated
+- `ODYXS-Testing/audio` (earshot): not stated
 - `ODYXS-Graphify`: not stated
 - `ODYXS-Ponytail`: MIT
 - `ODYXS-Sound`: not stated
@@ -36,4 +36,4 @@ Copyright remains with the respective authors.
 
 ## Work by ODYXS (MIT, see `LICENSE`)
 
-The `prompt-refiner` plugin and these skills: `ODYXS-Code-Style`, `ODYXS-Debugging`, `ODYXS-Security-Review`, `ODYXS-Testing`, `ODYXS-Backend`, `ODYXS-Data`, `ODYXS-I18n-FR-EN`, `ODYXS-Launch`, `ODYXS-Patch-Notes`, `ODYXS-Review-Loop`, `revision-hub-design` (archived in `archive/`), `ODYXS-Study-Content`, `ODYXS-UI-Rules&Design`, `ODYXS-Brag-Video`, `ODYXS-Propulsion-Review`, `ODYXS-Mechanical`, `ODYXS-Blender`.
+The `prompt-refiner` plugin and these skills: `ODYXS-Code-Style`, `ODYXS-Debugging`, `ODYXS-Security-Review`, `ODYXS-Testing`, `ODYXS-Backend`, `ODYXS-Data`, `ODYXS-Language`, `ODYXS-Launch`, `ODYXS-Patch-Notes`, `revision-hub-design` (archived in `archive/`), `ODYXS-Study-Content`, `ODYXS-UI-Rules&Design`, `ODYXS-Brag-Video`, `ODYXS-Propulsion-Review`, `ODYXS-Mechanical`, `ODYXS-Blender`.

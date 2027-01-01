@@ -29,4 +29,4 @@ Hook 2-3 s, live UI demo, one or two features or stats, CTA 2-4 s. Total 15-30 s
 - [ ] **MUST** Sound cues name the event and its time (`0:04.20 click on button`), so `ODYXS-Sound` (sfx) can place them; music mood goes to `ODYXS-Sound` (soundtrack).
 
 ## Then
-Hand to the video tool in use (`/brag`, HyperFrames, Remotion). Check the finished audio with `ODYXS-Earshot`.
+Hand to the video tool in use (`/brag`, HyperFrames, Remotion). Check the finished audio with `ODYXS-Testing`.

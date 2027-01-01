@@ -14,7 +14,7 @@ license: MIT
 
 # Claims and disclaimers
 
-Boundaries: wording style follows `ODYXS-Unslop-Writing` when asked; translations follow `ODYXS-I18n-FR-EN`; legal text must match what the code does (`ODYXS-Security-Review`, privacy).
+Boundaries: wording style follows `ODYXS-Unslop-Writing` when asked; translations follow `ODYXS-Language`; legal text must match what the code does (`ODYXS-Security-Review`, privacy).
 
 This skill proposes wording. It never rewrites user-facing or legal text on its own: apply a change only after the user accepts it. It is not legal advice and does not replace a lawyer.
 

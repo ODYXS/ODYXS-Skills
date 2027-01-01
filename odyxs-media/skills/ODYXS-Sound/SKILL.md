@@ -1,7 +1,7 @@
 ---
 name: ODYXS-Sound
 description: >-
-  Sound for videos from real recordings, never synthesized: sound effects placed on the exact frame, or a full licensed soundtrack with music, mix, master and credits. Use for "add sound effects", SFX, whoosh/click/typing sounds, sound design, music, score, licence check, "ajoute des bruitages", "bande son", "musique de la vidéo", "озвучь", "добавь звуки". Not for only judging audio (ODYXS-Earshot).
+  Sound for videos from real recordings, never synthesized: sound effects placed on the exact frame, or a full licensed soundtrack with music, mix, master and credits. Use for "add sound effects", SFX, whoosh/click/typing sounds, sound design, music, score, licence check, "ajoute des bruitages", "bande son", "musique de la vidéo", "озвучь", "добавь звуки". Not for only judging audio (ODYXS-Testing).
 ---
 
 # Sound

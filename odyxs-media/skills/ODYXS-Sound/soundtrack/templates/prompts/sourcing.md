@@ -47,7 +47,7 @@ you make is backed by numbers from the commands below. Read `{{ROOT}}/audio/SOUN
    `{{PY}} -m earshot compare <file> --refs <folder>`.
 6. **Write the manifest** (`templates/manifest_entry.json` shape): every field, `attribution` for CC BY (the author's
    form, else the default line), `need`, `rank` (1 = best for that need), `best_segment`, `analysis` (from analyze.py),
-   `ODYXS-Earshot` (realness, match z), and `notes` that tell the designer exactly what to use: the times of the best takes,
+   `ODYXS-Testing` (realness, match z), and `notes` that tell the designer exactly what to use: the times of the best takes,
    what to avoid (a bump at 9.6 s), how loud it is, suggested trims / EQ / pitch.
 
 ## Rules

@@ -1,5 +1,5 @@
 ---
-name: ODYXS-Playwright
+name: ODYXS-Testing
 description: >-
   Playwright Test suites (@playwright/test): fixtures, page objects, reporters, API mocking, visual
   regression, flaky tests, CI. Use to write or fix an E2E suite. Not for a project's own Python
@@ -14,7 +14,7 @@ metadata:
   role: specialist
   scope: testing
   output-format: code
-  related-skills: ODYXS-Testing, ODYXS-React
+  related-skills: ODYXS-Testing, ODYXS-Coding
 ---
 
 # Playwright Expert

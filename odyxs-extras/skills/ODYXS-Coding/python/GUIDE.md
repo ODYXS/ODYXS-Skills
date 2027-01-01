@@ -1,5 +1,5 @@
 ---
-name: ODYXS-Python
+name: ODYXS-Coding
 description: >-
   Python 3.11+ application work: type hints and mypy, async, error handling, packaging, pytest
   suites. Use to build or refactor a Python application or library. Not for build scripts or a

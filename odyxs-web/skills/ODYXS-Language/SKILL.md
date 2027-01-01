@@ -1,5 +1,5 @@
 ---
-name: ODYXS-I18n-FR-EN
+name: ODYXS-Language
 description: >
   Keeps bilingual French/English sites consistent: the english||français dictionary, untranslated
   leaks, the "tu" register, placeholders, longer French strings, French typography. Use when adding
