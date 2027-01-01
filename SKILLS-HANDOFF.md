@@ -17,7 +17,7 @@ These override earlier review advice.
 3. **Do not merge skill bodies** except where this brief says to narrow a description. Keep the pack split.
 4. **Do not copy pstack, a three-skill slogan, or an agent org chart** into this repo.
 5. Project `CLAUDE.md` / `AGENTS.md` still wins over a skill.
-6. **Rename the live skills.** The owner wants new skill names. Keep every skill. Change the folder name and the frontmatter `name` together. Do not drop a skill as part of a rename.
+6. **Rename the live skills.** The owner confirmed the recommended `odyxs-` map in this file on 2027-01-01. Apply that map. Keep every skill. Change the folder name and the frontmatter `name` together. Do not drop a skill as part of a rename.
 
 ## Goal
 
@@ -153,18 +153,18 @@ The owner wants the skills renamed. Current names mix project gates (`viewport-q
 
 ### Rules
 
-1. Propose the full old → new map first. Do not rename until the owner confirms that map.
+1. The owner confirmed the recommended map below on 2027-01-01. Apply it. Do not invent a different map.
 2. Rename the folder and the frontmatter `name` in the same change. They must match.
 3. Use lowercase letters, numbers, and hyphens only.
 4. Update every reference: README, NOTICE, LICENSE, `refine` catalog and examples, skill “defers to” lines, script docs, and install docs.
 5. Keep `archive/` names unchanged unless a live skill still points at an archived name.
 6. After the rename, Claude Code slash names become `/pack:new-name`. Cursor and Grok slash names become `/new-name`.
 
-### Recommended map
+### Confirmed map
 
-Use this map unless the owner sends a different one. Prefix `odyxs-` so a flat install does not collide with other catalogs. Drop persona suffixes (`-pro`, `-expert`, `-developer`) where the skill is a language or framework helper.
+The owner confirmed this map on 2027-01-01. Prefix `odyxs-` so a flat install does not collide with other catalogs. Drop persona suffixes (`-pro`, `-expert`, `-developer`) where the skill is a language or framework helper.
 
-| Pack | Current name | Recommended name |
+| Pack | Current name | Confirmed name |
 |---|---|---|
 | core | `code-style` | `odyxs-code-style` |
 | core | `debugging` | `odyxs-debugging` |
@@ -212,13 +212,11 @@ Use this map unless the owner sends a different one. Prefix `odyxs-` so a flat i
 | engineering | `technical-render` | `odyxs-technical-render` |
 | prompt-refiner | `refine` | `odyxs-refine` |
 
-If the owner confirms a different map, use that map and ignore this table.
-
 ## Implementation order
 
 Do these in order. One commit series is fine. Do not start a later phase by deleting skills.
 
-### Phase 0 — Rename, after the owner confirms the map
+### Phase 0 — Rename, using the confirmed map
 
 1. Write the confirmed old → new table into the PR.
 2. Rename folders and frontmatter `name` fields.
@@ -336,7 +334,7 @@ A checker with no eval is still better than a remembered checklist. Add the eval
 - Do not add a second always-on router skill unless the owner asks.
 - Do not invent Cursor or Grok features. If a host cannot run the Claude Code refiner hook, say so and keep `/refine`.
 - Do not change product repos (Revision Hub, Financial Hub) in this task unless the owner asks. Name the commands those skills should call.
-- Do not rename skills until the owner confirms the name map.
+- Do not invent a rename map. Use the confirmed table in this file.
 - Do not leave a folder name and frontmatter `name` out of sync after a rename.
 
 ## Acceptance checks
@@ -373,7 +371,7 @@ Existing checks to keep and reuse: `viewport_qa.py`, `hit_test.py`, `motion_scan
 
 If you split the work:
 
-1. Confirm the rename map with the owner, then rename and update references.
+1. Apply the confirmed rename map and update references.
 2. Contradictions, licence files, authority order, description narrowing, `refine` routing.
 3. Cursor + Grok packaging, README/INSTALL, host-neutral tool wording.
 4. SEO + asset-diet + ui-craft scripts, then vendor removal.
