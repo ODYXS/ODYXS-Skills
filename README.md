@@ -1,26 +1,26 @@
 # ODYXS-Skills
 
-44 skills for Claude Code in five packs. Claude loads a skill by itself when its description matches the task. With `odyxs-refine` (in the `prompt-refiner` plugin) and `ODYXS-Architecture` (installed separately), that makes 46 usable skills. 4 more are archived.
+44 agent skills in five packs, for Claude Code, Cursor and Grok Build. The agent loads a skill by itself when its description matches the task. With `odyxs-refine` (in the `prompt-refiner` plugin) and `ODYXS-Architecture` (installed separately), that makes 46 usable skills. 4 more are archived.
 
 ## Install
 
+Works in Claude Code, Cursor and Grok Build (Terminal and Agents Window) from the same skill folders. Claude Code:
+
 ```
 claude plugin marketplace add ODYXS/ODYXS-Skills
-```
-
-Then only the packs you want:
-
-```
 claude plugin install odyxs-core@odyxs-skills --scope user
 claude plugin install odyxs-web@odyxs-skills --scope user
 claude plugin install odyxs-media@odyxs-skills --scope user
 claude plugin install odyxs-extras@odyxs-skills --scope user
 claude plugin install odyxs-engineering@odyxs-skills --scope user
+claude plugin install prompt-refiner@odyxs-skills --scope user
 ```
 
-Restart Claude Code or run `/reload-plugins`. Skills carry the pack's name, for example `odyxs-web:odyxs-viewport-qa`. Every installed skill adds its description to each session's context, so install only what a machine needs.
+Cursor: Customize, **From GitHub Repository**. Grok Build Terminal reads the Claude Code install; the Agents Window reads `~/.agents/skills/`. Every host and the link recipe: [INSTALL.md](INSTALL.md).
 
-**Coming from `skills-pack`:** it was split. Run `claude plugin uninstall skills-pack@odyxs-skills`, then install the packs above.
+Install every pack: that is the intended setup. Each skill adds its description to every session (all packs: about 4,000 to 5,000 tokens), which is the price of having the full catalog on hand.
+
+**Names changed on 2027-01-01.** Every skill now starts with `odyxs-`: see [the map](docs/rename-2027-01.md). Coming from `skills-pack`: run `claude plugin uninstall skills-pack@odyxs-skills` first.
 
 `debugging-wizard`, `security-reviewer` and `test-master` overlapped `odyxs-debugging`, `odyxs-security-review` and `odyxs-testing`, and `revision-hub-design` duplicated `ODYXS-Architecture`. All four are kept in `archive/` and no pack loads them.
 

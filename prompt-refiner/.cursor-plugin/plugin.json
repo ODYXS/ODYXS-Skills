@@ -1,0 +1,11 @@
+{
+  "name": "prompt-refiner",
+  "version": "0.3.2",
+  "description": "Rewrites each rough prompt into a precise one with a fast model call before the chat sees it, with an on/off switch and history.",
+  "author": {
+    "name": "ODYXS"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/ODYXS/ODYXS-Skills",
+  "skills": "./skills/"
+}

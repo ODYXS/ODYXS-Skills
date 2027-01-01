@@ -1,0 +1,41 @@
+{
+  "name": "odyxs-skills",
+  "owner": {
+    "name": "odyxs-skills"
+  },
+  "metadata": {
+    "description": "Claude Code skills in small packs."
+  },
+  "plugins": [
+    {
+      "name": "odyxs-core",
+      "source": "odyxs-core",
+      "description": "7 skills. Coding, debugging, refactor, security, testing, writing and prompt protocols."
+    },
+    {
+      "name": "odyxs-web",
+      "source": "odyxs-web",
+      "description": "15 skills. UI craft, design, viewport QA, overlays, review follow-up, data checks, claims and disclaimers, FR/EN, Cloudflare and Supabase, PWA, SEO, charts, assets, course content, patch notes."
+    },
+    {
+      "name": "odyxs-media",
+      "source": "odyxs-media",
+      "description": "4 skills. Video briefs and sound design."
+    },
+    {
+      "name": "odyxs-extras",
+      "source": "odyxs-extras",
+      "description": "13 skills. Language and framework experts, spec mining, graphify and ponytail."
+    },
+    {
+      "name": "odyxs-engineering",
+      "source": "odyxs-engineering",
+      "description": "5 skills. Concept-model engineering: propulsion review, part design, pipe and clash checks, Blender build, technical render."
+    },
+    {
+      "name": "prompt-refiner",
+      "source": "prompt-refiner",
+      "description": "Rewrites each rough prompt (casual French, franglais, typos) into a precise English prompt with Haiku or Sonnet before the chat sees it. Chip above the prompt, /refiner on|off|last, /refine."
+    }
+  ]
+}

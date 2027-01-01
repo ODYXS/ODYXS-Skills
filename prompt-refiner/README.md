@@ -51,3 +51,7 @@ Unchanged. Returns the refined prompt in one code block and asks at most 3 quest
 ## Examples
 
 `skills/odyxs-refine/reference/examples.md` holds the before and after pairs. They are checked by `node evals/check-examples.mjs` (add `--json` for machine output).
+
+## Cursor and Grok Build
+
+Only the `odyxs-refine` skill runs there: `/odyxs-refine --for cursor <prompt>` or `--for grok`. The hook, the chip, model routing and `/refiner` are Claude Code only.

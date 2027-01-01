@@ -13,6 +13,8 @@ Claude Code then loads it as `odyxs-web:odyxs-ui-craft`.
 
 ## Install for all agents (canonical folder plus symlinks)
 
+The repository-wide recipe for every pack, including Cursor, is in [`INSTALL.md`](../../../INSTALL.md). The steps below install this skill alone.
+
 Keep one canonical copy in `~/.agents/skills/odyxs-ui-craft/`. Codex and both Grok Build surfaces read `~/.agents/skills/`. Claude Code does not, but it follows symlinks, and Grok Build Terminal also reads `~/.grok/skills/`.
 
 macOS, Linux, Git Bash:
@@ -40,4 +42,4 @@ The folder name must stay `odyxs-ui-craft`: it has to match `name` in the frontm
 
 ## Validate
 
-If the reference validator is installed: `skills-ref validate ./ui-craft`.
+If the reference validator is installed: `skills-ref validate ./odyxs-ui-craft`.
