@@ -14,7 +14,7 @@ license: MIT
 
 # Review loop
 
-Boundaries: `ODYXS-Viewport-QA` runs the browser checks, `ODYXS-Viewport-QA` (overlays) fixes floating UI, `ODYXS-Testing` runs the project's suites, `ODYXS-Debugging` finds root causes. This skill decides what to check and records the result.
+Boundaries: `ODYXS-Testing` runs the browser checks, `ODYXS-Testing` (overlays) fixes floating UI, `ODYXS-Testing` runs the project's suites, `ODYXS-Debugging` finds root causes. This skill decides what to check and records the result.
 
 For a 3D or engineering review the verdicts and ledger work the same way; the guards are the engineering check scripts (`check_pipes.py`, `check_clash.py`, see `odyxs-engineering:ODYXS-Mechanical`).
 
@@ -29,7 +29,7 @@ For a 3D or engineering review the verdicts and ledger work the same way; the gu
 
 ## 2. Verify
 - Run the project's checks (see Project notes).
-- Run `ODYXS-Viewport-QA` on the states the spec names, and follow its overlays guide for overlay items. Where their scripts have no parity mode or hit test for a case, script that check with Playwright.
+- Run `ODYXS-Testing` on the states the spec names, and follow its overlays guide for overlay items. Where their scripts have no parity mode or hit test for a case, script that check with Playwright.
 - Give each item one verdict: Shipped, Partial, Missing, Regressed. Include the measured value and a screenshot path. Never mark Shipped without opening that state.
 
 ## 3. Lock

@@ -30,7 +30,7 @@ license: MIT
 - [ ] **MUST** Legible in Night and Day, at 360 and 390px; labels not clipped in French.
 - [ ] **SHOULD** `font-variant-numeric: tabular-nums` on figures; colours from the project's tokens.
 
-The full width matrix belongs to `ODYXS-Viewport-QA`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
+The full width matrix belongs to `ODYXS-Testing`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
 
 ## Check
 Render each test dataset (seed localStorage or fixtures), screenshot at 390 and 1280 in Night and Day, run the project's tests.

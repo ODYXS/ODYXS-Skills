@@ -3,7 +3,7 @@ name: ODYXS-Playwright
 description: >-
   Playwright Test suites (@playwright/test): fixtures, page objects, reporters, API mocking, visual
   regression, flaky tests, CI. Use to write or fix an E2E suite. Not for a project's own Python
-  browser tests, and not for viewport QA of a page (ODYXS-Viewport-QA).
+  browser tests, and not for viewport QA of a page (ODYXS-Testing).
 license: MIT
 metadata:
   author: https://github.com/Jeffallan

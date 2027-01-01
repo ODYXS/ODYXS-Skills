@@ -32,7 +32,7 @@ Boundaries: course content translation also follows `ODYXS-Study-Content`; relea
 - [ ] **MUST** French fits: about 15-30% longer. No ellipsis or clipping in pills, tabs, buttons or placeholders at 360 and 390px.
 - [ ] **SHOULD** French typography: non-breaking space before `: ; ! ?` and before `€`/`%`.
 
-The full width matrix belongs to `ODYXS-Viewport-QA`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
+The full width matrix belongs to `ODYXS-Testing`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
 
 ## Check
 1. `python build_site.py`, then `node i18n/validate.cjs` and `python tests/run_all.py`.

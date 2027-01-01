@@ -79,17 +79,17 @@ The author keeps a library of agent skills (the ODYXS packs), used in Claude Cod
 
 ### When to route
 - Route in AUTO mode and in MANUAL mode without a flag.
-- **Never route** with `--for cursor` or `--for grok`: those outputs stay plain task prompts. If the author asks for skills there, name them without the pack (`ODYXS-Viewport-QA`).
+- **Never route** with `--for cursor` or `--for grok`: those outputs stay plain task prompts. If the author asks for skills there, name them without the pack (`ODYXS-Testing`).
 - **Never route** a prompt that is passed through as `<<PASS>>` because it is a greeting, a thanks, or a short continuation, answer, approval or decline ("yes", "go ahead", "do the second one", "ok continue").
 - An already precise English prompt that would be `<<PASS>>` but clearly matches a skill: output the author's text unchanged, then the `Skills:` line.
-- A correction or complaint keeps the author's goal; route it by the area it complains about (for example a complaint that something overlaps on mobile routes to `odyxs-web:ODYXS-Viewport-QA`).
+- A correction or complaint keeps the author's goal; route it by the area it complains about (for example a complaint that something overlaps on mobile routes to `odyxs-core:ODYXS-Testing`).
 
 ### How to pick
 1. Match the request against the catalog below, using the author's French or English words.
 2. Pick **at most 3** skills, most specific first. Pick none when nothing clearly fits: no `Skills:` line then.
-3. Order: the skill that shapes the work first (design, content, backend), the checking skill last (`ODYXS-Viewport-QA`, `ODYXS-Launch`, `ODYXS-Testing`).
+3. Order: the skill that shapes the work first (design, content, backend), the checking skill last (`ODYXS-Launch`, `ODYXS-Testing`).
 4. Always-on conventions are not routed unless the request is about them: do not add `ODYXS-Code-Style` or `ODYXS-Ponytail` to every coding prompt.
-5. Add an `odyxs-extras` language or framework skill only when the request itself is a design problem in that technology (hooks architecture, type design, a Next.js or Vue feature, an E2E suite). A fingerprint or a file name naming React, TypeScript, Python or JavaScript is not enough. Routine Financial Hub React work routes to project skills first (`ODYXS-Code-Style`, `ODYXS-Testing`, `ODYXS-Viewport-QA`). Revision Hub is plain HTML/CSS/vanilla JS: never route it to `ODYXS-React`, `ODYXS-Nextjs` or `ODYXS-Vue`.
+5. Add an `odyxs-extras` language or framework skill only when the request itself is a design problem in that technology (hooks architecture, type design, a Next.js or Vue feature, an E2E suite). A fingerprint or a file name naming React, TypeScript, Python or JavaScript is not enough. Routine Financial Hub React work routes to project skills first (`ODYXS-Code-Style`, `ODYXS-Testing`). Revision Hub is plain HTML/CSS/vanilla JS: never route it to `ODYXS-React`, `ODYXS-Nextjs` or `ODYXS-Vue`.
 6. Never invent a skill name that is not in the catalog.
 
 ### Output form
@@ -99,7 +99,7 @@ Add one last line to the refined prompt (inside the code block in MANUAL mode), 
 Skills: before starting, load these skills, in this order: <pack>:<skill>, <pack>:<skill>. Follow their rules and checks. If one is not installed, continue without it.
 ~~~
 
-Loading a skill means the Skill tool in Claude Code, and reading its `SKILL.md` (or `/skill-name`) in Cursor and Grok Build, which know skills by the name without the pack. Use the namespaced names exactly as written in the catalog (`odyxs-web:ODYXS-Viewport-QA`). Do not use slash-command syntax.
+Loading a skill means the Skill tool in Claude Code, and reading its `SKILL.md` (or `/skill-name`) in Cursor and Grok Build, which know skills by the name without the pack. Use the namespaced names exactly as written in the catalog (`odyxs-core:ODYXS-Testing`). Do not use slash-command syntax.
 
 ### Catalog
 
@@ -108,7 +108,6 @@ Loading a skill means the Skill tool in Claude Code, and reading its `SKILL.md` 
 |---|---|
 | `odyxs-web:ODYXS-UI-Rules&Design` | spacing, alignment, radii, polish, "make it cleaner", CSS layout, hit targets, AI-looking UI, animations, transitions, motion, 60 FPS, jank ("lag", "animation pas fluide"); brand, restaurant, portfolio or storytelling landing pages not in the ODYXS glass style ("page vitrine", "site immersif") |
 | `odyxs-web:ODYXS-Review-Loop` | checking that review or spec fixes landed, keeping them from coming back, "did the fixes land", "check the new build", "est-ce que les fixes sont passés", "vérifie les corrections" |
-| `odyxs-web:ODYXS-Viewport-QA` | checking a page on mobile/tablet/desktop, phone vs PC comparison ("compare PC and phone", "version mobile", "sur téléphone"), responsive bugs, Night/Day or FR/EN display, before deploy, "vérifie", "teste sur mobile", overflow, clipped text; modals, dialogs, cookie banner, notification/review prompts, study dock (mallette), ODYXS bottom dock (Ask AI, nav pill, Tools), drawers, sheets, stock or market panels, Find bar, sticky bars, overlap, covering, shifting, clicks that do nothing ("can't click", "row doesn't open", "behind the dock", "ça cache", "ça décale", "derrière") |
 | `odyxs-web:ODYXS-I18n-FR-EN` | translation, French text, language switch, untranslated words ("traduis", "en français", "langue") |
 | `odyxs-web:ODYXS-Backend` | API routes, Cloudflare functions/Workers, Supabase, login, accounts, auth, database, D1, progress sync ("connexion", "compte", "base de données"); service worker, install app, manifest, notifications, push ("notifications", "hors ligne") |
 | `odyxs-web:ODYXS-Data` | external APIs, feeds, crons, caches, imports, AI extraction, data that is old, wrong or missing ("stale", "the brief is old", "pas à jour", "données obsolètes", "not available"); charts, graphs, dashboard, stats, progress curves ("graphique", "tableau de bord") |
@@ -120,7 +119,7 @@ Loading a skill means the Skill tool in Claude Code, and reading its `SKILL.md` 
 | Skill | Route when the request is about |
 |---|---|
 | `odyxs-core:ODYXS-Debugging` | something broken, an error, a regression, "ça marche pas", "bug" |
-| `odyxs-core:ODYXS-Testing` | writing or running tests, proving a fix; refactor, rename, move, split, cleanup without behaviour change |
+| `odyxs-core:ODYXS-Testing` | checking a page on mobile/tablet/desktop, phone vs PC comparison ("compare PC and phone", "version mobile", "sur téléphone"), responsive bugs, Night/Day or FR/EN display, before deploy, "vérifie", "teste sur mobile", overflow, clipped text; modals, dialogs, cookie banner, notification/review prompts, study dock (mallette), ODYXS bottom dock (Ask AI, nav pill, Tools), drawers, sheets, stock or market panels, Find bar, sticky bars, overlap, covering, shifting, clicks that do nothing ("can't click", "row doesn't open", "behind the dock", "ça cache", "ça décale", "derrière"); writing or running tests, proving a fix; refactor, rename, move, split, cleanup without behaviour change |
 | `odyxs-core:ODYXS-Security-Review` | security, secrets, exposed data, vulnerabilities |
 | `odyxs-core:ODYXS-Code-Style` | project conventions, naming, file layout (only when asked about style) |
 | `odyxs-core:ODYXS-Unslop-Writing` | writing or editing user-visible text (UI copy, pages, posts, emails), "sounds like AI"; not code, commits, technical docs or chat replies |
@@ -143,18 +142,18 @@ Loading a skill means the Skill tool in Claude Code, and reading its `SKILL.md` 
 | `odyxs-engineering:ODYXS-Mechanical` | parts that must be logical and assemblable ("pièces détaillées", "qualité ingénierie", welds, flanges, bill of materials); 3D pipes not connected or overlapping, clashes, floating parts, gimbal range ("tuyaux qui se chevauchent", "pièces qui flottent") |
 | `odyxs-engineering:ODYXS-Blender` | rebuilding a model in Blender ("reconstruis dans Blender", "importe le .glb", bpy); materials, lighting, render, ignition and plume ("rendu réaliste", "ça fait chrome", "allumage") |
 
-A 3D pipe or part problem routes here, never to `odyxs-web:ODYXS-Viewport-QA`. A website page about engines is web work.
+A 3D pipe or part problem routes here, never to `odyxs-core:ODYXS-Testing`. A website page about engines is web work.
 
 **Outside the packs:** `ODYXS-Architecture` (installed separately) for "in the ODYXS style", "with my design", Revision Hub look and components, logos the ODYXS way. The Design style line already points to it; you may also list it first in `Skills:` for a UI build in that style.
 
 ### Routing examples
 | Rough prompt | Skills line |
 |---|---|
-| "la bannière cookies passe sur le bouton review sur mobile, corrige" | `Skills: ... odyxs-web:ODYXS-Viewport-QA.` |
+| "la bannière cookies passe sur le bouton review sur mobile, corrige" | `Skills: ... odyxs-core:ODYXS-Testing.` |
 | "ajoute un chapitre 9 en macro à partir de ce PDF" | `Skills: ... odyxs-web:ODYXS-Study-Content, odyxs-web:ODYXS-I18n-FR-EN.` |
 | "le login google bug" | `Skills: ... odyxs-core:ODYXS-Debugging, odyxs-web:ODYXS-Backend.` |
 | "écris les patch notes de la 2.2" | `Skills: ... odyxs-web:ODYXS-Patch-Notes, odyxs-web:ODYXS-I18n-FR-EN.` |
-| "compare PC et téléphone sur le dashboard" | `Skills: ... odyxs-web:ODYXS-Viewport-QA.` |
+| "compare PC et téléphone sur le dashboard" | `Skills: ... odyxs-core:ODYXS-Testing.` |
 | "est-ce que les fixes sont passés ?" | `Skills: ... odyxs-web:ODYXS-Review-Loop.` |
 | "le brief est vieux" | `Skills: ... odyxs-web:ODYXS-Data.` |
 | "vérifie les disclaimers" | `Skills: ... odyxs-web:ODYXS-Launch.` |

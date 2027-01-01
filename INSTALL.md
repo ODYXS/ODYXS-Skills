@@ -4,10 +4,10 @@ One skill tree, three hosts. Install every pack. Folder names are unique, so a f
 
 | Host | Way in | Slash name |
 |---|---|---|
-| Claude Code | plugin marketplace | `/odyxs-web:ODYXS-Viewport-QA` |
-| Cursor | plugin marketplace, or skill folders | `/ODYXS-Viewport-QA` |
-| Grok Build Terminal | reads the Claude Code install, or skill folders | `/ODYXS-Viewport-QA` |
-| Grok Build Agents Window | Cursor plugins, or `~/.agents/skills/` | `/ODYXS-Viewport-QA` |
+| Claude Code | plugin marketplace | `/odyxs-core:ODYXS-Testing` |
+| Cursor | plugin marketplace, or skill folders | `/ODYXS-Testing` |
+| Grok Build Terminal | reads the Claude Code install, or skill folders | `/ODYXS-Testing` |
+| Grok Build Agents Window | Cursor plugins, or `~/.agents/skills/` | `/ODYXS-Testing` |
 
 Use **one** way per host. A plugin install plus linked folders lists every skill twice.
 

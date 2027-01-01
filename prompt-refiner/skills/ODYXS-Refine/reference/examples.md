@@ -319,7 +319,7 @@ la bannière cookies passe sur le bouton review sur mobile, corrige
 ```
 Goal: Fix the cookie banner covering the review button on mobile.
 
-Skills: before starting, load these skills with the Skill tool, in this order: odyxs-web:ODYXS-Viewport-QA. Follow their rules and checks. If one is not installed, continue without it.
+Skills: before starting, load these skills with the Skill tool, in this order: odyxs-core:ODYXS-Testing. Follow their rules and checks. If one is not installed, continue without it.
 ```
 
 ## 21. Routing: new course chapter

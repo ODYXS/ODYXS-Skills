@@ -86,7 +86,7 @@ python scripts/motion_scan.py src
 
 Output is `File:line | Property | Fix`; exit 1 on hits. `SHOULD` rows are colour changes: keep them on small elements only.
 
-It reads CSS, `<style>` blocks and inline style strings. It does not resolve the cascade (a later rule may already override a hit), read `element.animate` or utility classes, or know whether an element is small. Check those by hand, then run `ODYXS-Viewport-QA` to confirm the fixes changed nothing visible.
+It reads CSS, `<style>` blocks and inline style strings. It does not resolve the cascade (a later rule may already override a hit), read `element.animate` or utility classes, or know whether an element is small. Check those by hand, then run `ODYXS-Testing` to confirm the fixes changed nothing visible.
 
 ## Optional runtime check
 

@@ -1,5 +1,5 @@
 ---
-name: ODYXS-Viewport-QA
+name: ODYXS-Testing
 description: >-
   Browser QA across real viewports, Night/Day and FR/EN: overflow, errors, clipped controls,
   contrast, occlusion, phone vs PC parity. Use before deploying or calling a frontend change done,

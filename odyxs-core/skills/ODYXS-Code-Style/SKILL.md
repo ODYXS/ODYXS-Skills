@@ -39,7 +39,7 @@ The project's own conventions win. The stack, JavaScript, CSS and static-page ru
 - [ ] Font: Geist only. French needs its own `html[lang="fr"]` rule for any CSS `content:` text.
 - [ ] Check 360 px, 390 px and 1280 px widths. Nothing scrolls sideways on phones.
 
-The full width matrix belongs to `ODYXS-Viewport-QA`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
+The full width matrix belongs to `ODYXS-Testing`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
 
 ## Python
 - [ ] Module docstring first: what the file does and how to run it (`Usage: python build_site.py`).

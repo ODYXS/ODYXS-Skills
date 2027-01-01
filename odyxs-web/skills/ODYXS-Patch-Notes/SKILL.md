@@ -45,7 +45,7 @@ Everything below up to the last section is Revision Hub; the Financial Hub has i
 ## Check
 `python build_site.py`, open `/#patches` and the Updates dialog on a course page, EN and FR, 390 and 1280, Night and Day; `python tests/run_all.py`.
 
-The full width matrix belongs to `ODYXS-Viewport-QA`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
+The full width matrix belongs to `ODYXS-Testing`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
 
 ## Financial Hub (`ODYXS/ODYXS`)
 - Data: `src/features/updates/updatesData.ts`, `RELEASES: Release[]`, newest first. A `Release` has `version` (N.0), `date`, `title`, `notes[]` (2 to 4) and `patches[]` of `{ version: N.x, date, text }`, also newest first.

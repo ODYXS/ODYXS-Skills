@@ -32,9 +32,9 @@ Write three lines and show them: the subject, the one feeling, the signature ele
 - [ ] **MUST** Works at 360, 390, 768 and 1280 wide; tap targets at least 44px; no horizontal overflow.
 - [ ] **SHOULD** Images in AVIF or WebP with `width`/`height`; the hero image preloaded, not lazy; everything below the fold lazy.
 
-The full width matrix belongs to `ODYXS-Viewport-QA`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
+The full width matrix belongs to `ODYXS-Testing`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
 
 ## Finish
 1. Screenshot 360, 390 and 1440 wide, and with reduced motion emulated.
-2. Run `ODYXS-Viewport-QA` and `ODYXS-Launch` (seo).
+2. Run `ODYXS-Testing` and `ODYXS-Launch` (seo).
 3. Remove one decorative element that serves nothing, and say which.

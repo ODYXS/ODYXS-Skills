@@ -11,7 +11,7 @@ license: MIT
 - [ ] No documented runner and no tests: say so, do a manual check (open the page, widths 360, 390, 1280) and report it as a manual check, not a test.
 - [ ] Never claim "tests pass" without running them in this turn.
 
-The full width matrix belongs to `ODYXS-Viewport-QA`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
+The full width matrix belongs to `ODYXS-Testing`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
 
 ## Which project
 | | Revision Hub | Financial Hub (`ODYXS/ODYXS`) |

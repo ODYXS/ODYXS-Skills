@@ -49,7 +49,7 @@ const QUIZ = [['c2', 'Question?', 'right', 'wrong 1', 'wrong 2', 'wrong 3', 'why
 3. Open the chapter in Learn and the MCQ in Exercises, EN and FR, at 390 and 1280.
 Course material belongs to its authors: do not publish source files.
 
-The full width matrix belongs to `ODYXS-Viewport-QA`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
+The full width matrix belongs to `ODYXS-Testing`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
 
 ## Report
 What was added (chapters, sections, questions), source used for each, gaps or contradictions found, checks run.

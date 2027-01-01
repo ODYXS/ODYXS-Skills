@@ -6,7 +6,7 @@ description: >
   check scripts. Use for "pipes don't connect", "tuyaux qui ne sont pas connectés", "tuyaux qui se
   chevauchent", "clash detection", "collision entre pièces", "purge line clash", "pièces qui
   flottent", "check the gimbal range", port checks on 3D geometry. Not for web UI overlap
-  or browser QA (ODYXS-Viewport-QA).
+  or browser QA (ODYXS-Testing).
 metadata:
   author: ODYXS
   version: "1.0"

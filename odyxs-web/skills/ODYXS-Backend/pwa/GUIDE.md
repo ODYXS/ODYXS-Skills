@@ -12,7 +12,7 @@ license: MIT
 
 # PWA and push
 
-Boundaries: prompt timing and collisions follow `ODYXS-Viewport-QA` (overlays) too; when both apply, load this one first for push logic, then `ODYXS-Viewport-QA` (overlays) for placement.
+Boundaries: prompt timing and collisions follow `ODYXS-Testing` (overlays) too; when both apply, load this one first for push logic, then `ODYXS-Testing` (overlays) for placement.
 
 ## Which project
 | | Revision Hub | Financial Hub (`ODYXS/ODYXS`) |

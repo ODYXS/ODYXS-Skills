@@ -36,4 +36,4 @@ Copyright remains with the respective authors.
 
 ## Work by ODYXS (MIT, see `LICENSE`)
 
-The `prompt-refiner` plugin and these skills: `ODYXS-Code-Style`, `ODYXS-Debugging`, `ODYXS-Security-Review`, `ODYXS-Testing`, `ODYXS-Backend`, `ODYXS-Data`, `ODYXS-I18n-FR-EN`, `ODYXS-Launch`, `ODYXS-Patch-Notes`, `ODYXS-Review-Loop`, `revision-hub-design` (archived in `archive/`), `ODYXS-Study-Content`, `ODYXS-UI-Rules&Design`, `ODYXS-Viewport-QA`, `ODYXS-Brag-Video`, `ODYXS-Propulsion-Review`, `ODYXS-Mechanical`, `ODYXS-Blender`.
+The `prompt-refiner` plugin and these skills: `ODYXS-Code-Style`, `ODYXS-Debugging`, `ODYXS-Security-Review`, `ODYXS-Testing`, `ODYXS-Backend`, `ODYXS-Data`, `ODYXS-I18n-FR-EN`, `ODYXS-Launch`, `ODYXS-Patch-Notes`, `ODYXS-Review-Loop`, `revision-hub-design` (archived in `archive/`), `ODYXS-Study-Content`, `ODYXS-UI-Rules&Design`, `ODYXS-Brag-Video`, `ODYXS-Propulsion-Review`, `ODYXS-Mechanical`, `ODYXS-Blender`.

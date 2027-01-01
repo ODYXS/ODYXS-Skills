@@ -1,7 +1,7 @@
 ---
 name: ODYXS-Launch
 description: >-
-  Pre-launch gates: SEO, link previews and basic accessibility; page weight and images; claims and disclaimers. Use before shipping a site or route, or for "référencement", "SEO", "partage", "accessibilité", "trop lourd", "lent", "optimise les images", "disclaimer", "not financial advice", "estimation", "prévision", "bulles (i)". Not legal advice; visual QA is ODYXS-Viewport-QA.
+  Pre-launch gates: SEO, link previews and basic accessibility; page weight and images; claims and disclaimers. Use before shipping a site or route, or for "référencement", "SEO", "partage", "accessibilité", "trop lourd", "lent", "optimise les images", "disclaimer", "not financial advice", "estimation", "prévision", "bulles (i)". Not legal advice; visual QA is ODYXS-Testing.
 metadata:
   author: ODYXS
   version: "3.0"

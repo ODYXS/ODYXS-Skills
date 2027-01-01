@@ -36,10 +36,10 @@ Some protocols (`ODYXS-Code-Style`, `ODYXS-Debugging`, `ODYXS-Security-Review`, 
 | `ODYXS-Debugging` | MIT | Use when something is broken, failing, throwing, flaky or behaving differently than expected: bug, error, stack trace, failing test,... |
 | `ODYXS-Prompt-Engineer` | MIT | Writes, refactors, and evaluates prompts for LLMs — generating optimized prompt templates, structured output schemas, evaluation... |
 | `ODYXS-Security-Review` | MIT | Use when a task touches authentication, login, accounts, user input, forms, API endpoints, serverless functions, secrets, API keys,... |
-| `ODYXS-Testing` | MIT | Use when adding or changing behavior, fixing a bug, before saying a task is done, and for refactors that must not change behavior. |
+| `ODYXS-Testing` | MIT | Code testing (tests, regressions, safe refactors) and visual testing (viewports, Day and Night, locales, colliding floating UI). |
 | `ODYXS-Unslop-Writing` | not stated | Cuts AI tells from text that people will read. |
 
-## Web: `odyxs-web` (9)
+## Web: `odyxs-web` (8)
 
 | Skill | License | What it is for |
 |---|---|---|
@@ -51,7 +51,6 @@ Some protocols (`ODYXS-Code-Style`, `ODYXS-Debugging`, `ODYXS-Security-Review`, 
 | `ODYXS-Review-Loop` | MIT | Checks each item of a review or fix spec on the current build, then locks every fix with a regression check and a ledger entry. |
 | `ODYXS-Study-Content` | MIT | Turns course notes or PDFs into structured revision content: chapters, sections, MCQs with explanations, French and English, cheat sheets. |
 | `ODYXS-UI-Rules&Design` | MIT | Numeric, code-checkable UI craft rules (rails, rhythm, radii, motion, hit targets) and a playbook for expressive showcase landing pages. |
-| `ODYXS-Viewport-QA` | MIT | Playwright QA across viewports, Day and Night, each locale, and rules and a hit test against colliding floating UI. |
 
 ## Media: `odyxs-media` (3)
 
