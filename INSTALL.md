@@ -4,10 +4,10 @@ One skill tree, three hosts. Install every pack. Folder names are unique, so a f
 
 | Host | Way in | Slash name |
 |---|---|---|
-| Claude Code | plugin marketplace | `/odyxs-web:odyxs-viewport-qa` |
-| Cursor | plugin marketplace, or skill folders | `/odyxs-viewport-qa` |
-| Grok Build Terminal | reads the Claude Code install, or skill folders | `/odyxs-viewport-qa` |
-| Grok Build Agents Window | Cursor plugins, or `~/.agents/skills/` | `/odyxs-viewport-qa` |
+| Claude Code | plugin marketplace | `/odyxs-web:ODYXS-Viewport-QA` |
+| Cursor | plugin marketplace, or skill folders | `/ODYXS-Viewport-QA` |
+| Grok Build Terminal | reads the Claude Code install, or skill folders | `/ODYXS-Viewport-QA` |
+| Grok Build Agents Window | Cursor plugins, or `~/.agents/skills/` | `/ODYXS-Viewport-QA` |
 
 Use **one** way per host. A plugin install plus linked folders lists every skill twice.
 
@@ -63,12 +63,12 @@ The engineering skills also read two shared files (`../../references/` from a sk
 
 ## After installing
 
-- Sound effects: `python setup.py init --uisfx` in `odyxs-sound/sfx/scripts/` fetches the UI sounds (needs Node.js).
-- Blender checks: copy the two scripts of `odyxs-mechanical/checks/scripts/` into your project.
+- Sound effects: `python setup.py init --uisfx` in `ODYXS-Sound/sfx/scripts/` fetches the UI sounds (needs Node.js).
+- Blender checks: copy the two scripts of `ODYXS-Mechanical/checks/scripts/` into your project.
 
 ## prompt-refiner on Cursor and Grok Build
 
-Only the `odyxs-refine` skill works there. Use `/odyxs-refine --for cursor <prompt>` or `--for grok`. The always-on rewrite hook, the chip, the Haiku/Sonnet routing and `/refiner` are Claude Code only.
+Only the `ODYXS-Refine` skill works there. Use `/ODYXS-Refine --for cursor <prompt>` or `--for grok`. The always-on rewrite hook, the chip, the Haiku/Sonnet routing and `/refiner` are Claude Code only.
 
 ## Updating from the old names
 

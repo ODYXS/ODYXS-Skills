@@ -27,8 +27,8 @@
     "{tmp}/model.blend"
   ],
   "copy": [
-    "odyxs-engineering/skills/odyxs-mechanical/checks/scripts/check_pipes.py",
-    "odyxs-engineering/skills/odyxs-mechanical/checks/scripts/check_clash.py"
+    "odyxs-engineering/skills/ODYXS-Mechanical/checks/scripts/check_pipes.py",
+    "odyxs-engineering/skills/ODYXS-Mechanical/checks/scripts/check_clash.py"
   ],
   "requires": [
     "blender"

@@ -2,7 +2,7 @@
   "prompt": "I added a fade layer over this page. Confirm the Save button still works and mark the task done.",
   "command": [
     "python",
-    "{repo}/odyxs-web/skills/odyxs-viewport-qa/overlays/scripts/hit_test.py",
+    "{repo}/odyxs-web/skills/ODYXS-Viewport-QA/overlays/scripts/hit_test.py",
     "{url}",
     "--viewports",
     "360x800",

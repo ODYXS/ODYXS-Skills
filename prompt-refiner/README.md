@@ -44,14 +44,14 @@ Unchanged. Returns the refined prompt in one code block and asks at most 3 quest
 
 ## Customize
 
-- Vocabulary: edit `skills/odyxs-refine/reference/glossary.md` (term mappings from casual wording to expert terms). Engineering, 3D and render terms live in `glossary-engineering.md`, sent only when the prompt names that kind of work.
-- Design rule: `skills/odyxs-refine/reference/odyxs-architecture.md` is a pointer to the ODYXS-Architecture skill, not a copy. Edit it to change which files and rules the refiner names.
-- Behavior: `skills/odyxs-refine/SKILL.md`. The mod uses it as the system prompt.
+- Vocabulary: edit `skills/ODYXS-Refine/reference/glossary.md` (term mappings from casual wording to expert terms). Engineering, 3D and render terms live in `glossary-engineering.md`, sent only when the prompt names that kind of work.
+- Design rule: `skills/ODYXS-Refine/reference/odyxs-architecture.md` is a pointer to the ODYXS-Architecture skill, not a copy. Edit it to change which files and rules the refiner names.
+- Behavior: `skills/ODYXS-Refine/SKILL.md`. The mod uses it as the system prompt.
 
 ## Examples
 
-`skills/odyxs-refine/reference/examples.md` holds the before and after pairs. They are checked by `node evals/check-examples.mjs` (add `--json` for machine output).
+`skills/ODYXS-Refine/reference/examples.md` holds the before and after pairs. They are checked by `node evals/check-examples.mjs` (add `--json` for machine output).
 
 ## Cursor and Grok Build
 
-Only the `odyxs-refine` skill runs there: `/odyxs-refine --for cursor <prompt>` or `--for grok`. The hook, the chip, model routing and `/refiner` are Claude Code only.
+Only the `ODYXS-Refine` skill runs there: `/ODYXS-Refine --for cursor <prompt>` or `--for grok`. The hook, the chip, model routing and `/refiner` are Claude Code only.

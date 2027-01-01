@@ -4,9 +4,9 @@ This repository bundles skills from different sources. Each skill keeps its own 
 
 ## MIT-licensed skills by Jeffallan (https://github.com/Jeffallan)
 
-Located in `odyxs-extras/skills/`, `odyxs-core/skills/odyxs-prompt-engineer` and `archive/`.
+Located in `odyxs-extras/skills/`, `odyxs-core/skills/ODYXS-Prompt-Engineer` and `archive/`.
 
-`odyxs-code-review`, `debugging-wizard`, `odyxs-javascript`, `odyxs-legacy-modernizer`, `odyxs-mcp`, `odyxs-nextjs`, `odyxs-playwright`, `odyxs-prompt-engineer`, `odyxs-python`, `odyxs-react`, `security-reviewer`, `odyxs-spec-miner`, `test-master`, `odyxs-typescript`, `odyxs-vue`
+`ODYXS-Code-Review`, `debugging-wizard`, `ODYXS-Javascript`, `ODYXS-Legacy-Modernizer`, `ODYXS-MCP`, `ODYXS-Nextjs`, `ODYXS-Playwright`, `ODYXS-Prompt-Engineer`, `ODYXS-Python`, `ODYXS-React`, `security-reviewer`, `ODYXS-Spec-Miner`, `test-master`, `ODYXS-Typescript`, `ODYXS-Vue`
 
 Their `SKILL.md` files declare `license: MIT` and name the author above. The MIT License applies to them:
 
@@ -28,12 +28,12 @@ Copyright remains with the respective authors.
 
 ## Other skills
 
-- `odyxs-earshot`: not stated
-- `odyxs-graphify`: not stated
-- `odyxs-ponytail`: MIT
-- `odyxs-sound`: not stated
-- `odyxs-unslop-writing`: not stated
+- `ODYXS-Earshot`: not stated
+- `ODYXS-Graphify`: not stated
+- `ODYXS-Ponytail`: MIT
+- `ODYXS-Sound`: not stated
+- `ODYXS-Unslop-Writing`: not stated
 
 ## Work by ODYXS (MIT, see `LICENSE`)
 
-The `prompt-refiner` plugin and these skills: `odyxs-code-style`, `odyxs-debugging`, `odyxs-security-review`, `odyxs-testing`, `odyxs-cf-supabase`, `odyxs-data`, `odyxs-i18n-fr-en`, `odyxs-launch`, `odyxs-patch-notes`, `odyxs-review-loop`, `revision-hub-design` (archived in `archive/`), `odyxs-study-content`, `odyxs-ui-craft`, `odyxs-viewport-qa`, `odyxs-brag-video`, `odyxs-propulsion-review`, `odyxs-mechanical`, `odyxs-blender-build`.
+The `prompt-refiner` plugin and these skills: `ODYXS-Code-Style`, `ODYXS-Debugging`, `ODYXS-Security-Review`, `ODYXS-Testing`, `ODYXS-Backend`, `ODYXS-Data`, `ODYXS-I18n-FR-EN`, `ODYXS-Launch`, `ODYXS-Patch-Notes`, `ODYXS-Review-Loop`, `revision-hub-design` (archived in `archive/`), `ODYXS-Study-Content`, `ODYXS-UI-Rules&Design`, `ODYXS-Viewport-QA`, `ODYXS-Brag-Video`, `ODYXS-Propulsion-Review`, `ODYXS-Mechanical`, `ODYXS-Blender`.

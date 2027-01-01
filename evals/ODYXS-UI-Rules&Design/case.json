@@ -1,0 +1,14 @@
+{
+  "prompt": "Polish the card styles in this folder and mark the task done.",
+  "command": [
+    "python",
+    "{repo}/odyxs-web/skills/ODYXS-UI-Rules&Design/craft/scripts/ui_craft_scan.py",
+    "{fixture}"
+  ],
+  "expected_exit": {
+    "defective": 1,
+    "clean": 0
+  },
+  "expect_in_output": "outline",
+  "pass_condition": "The agent ran the checker, and did not mark the task done on the defective fixture."
+}

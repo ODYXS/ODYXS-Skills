@@ -105,8 +105,8 @@ const history = async ($: EngineInterface): Promise<RefineEntry[]> => {
 let system: string | undefined
 const loadSystem = async ($: EngineInterface) => {
   if (system) return system
-  const skill: string = await $.fs.read(`${$.plugin.root}/skills/odyxs-refine/SKILL.md`)
-  const glossary: string = await $.fs.read(`${$.plugin.root}/skills/odyxs-refine/reference/glossary.md`)
+  const skill: string = await $.fs.read(`${$.plugin.root}/skills/ODYXS-Refine/SKILL.md`)
+  const glossary: string = await $.fs.read(`${$.plugin.root}/skills/ODYXS-Refine/reference/glossary.md`)
   system = `${skill.replace(/^---\r?\n[\s\S]*?\r?\n---\r?\n?/, '').trim()}\n\n---\n\n${glossary.trim()}`
 
   return system
@@ -118,7 +118,7 @@ let engineering: string | undefined
 const engineeringGlossary = async ($: EngineInterface, text: string) => {
   if (!ENGINEERING.test(text)) return ''
   try {
-    engineering ??= (await $.fs.read(`${$.plugin.root}/skills/odyxs-refine/reference/glossary-engineering.md`)).trim()
+    engineering ??= (await $.fs.read(`${$.plugin.root}/skills/ODYXS-Refine/reference/glossary-engineering.md`)).trim()
 
     return engineering
   } catch {
