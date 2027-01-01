@@ -4,12 +4,12 @@ description: >-
   Listens, measures and compares audio you cannot hear: pick a sound from candidates, find the
   cleanest moment, check real vs synthesized, review a mix or a video's audio (timing, sync,
   loudness), A/B a change. Use before saying how audio sounds, and for "écoute", "compare these
-  sounds", LUFS, true peak. Not for producing a soundtrack (odyxs-real-sound, odyxs-real-sfx).
+  sounds", LUFS, true peak. Not for producing a soundtrack (odyxs-sound).
 ---
 
 # earshot: ears for an agent
 
-Numbers: `odyxs-real-sound` owns loudness and true-peak targets; `odyxs-real-sfx` owns hit placement (including hits on cuts) and typing rate for effects-only work.
+Numbers: `odyxs-sound` (soundtrack) owns loudness and true-peak targets; `odyxs-sound` (sfx) owns hit placement (including hits on cuts) and typing rate for effects-only work.
 
 You cannot hear. Never say how audio sounds, or that a sound "fits", without an earshot reading behind it, and quote
 the number when you report ("strong match, z +3.9; p_real 0.96; -14.2 LUFS"). earshot runs locally on CPU (audio
@@ -109,7 +109,7 @@ blind test (random order, loudness-matched, hidden key) before calling a made so
 Use this when a code-made film (a cinetic film, any cue sheet) needs its effects rendered from earshot's shipped bank.
 Read `references/sound-kit.md` before `earshot kit` / `earshot sfx` or their MCP tools. Say plainly what the bank is:
 forge sounds made in code and sounds fitted as code from CC0 recordings, chosen and checked by measurement, none by a
-listening test. They are not recordings: when the brief asks for recorded sound, use `odyxs-real-sound` instead.
+listening test. They are not recordings: when the brief asks for recorded sound, use `odyxs-sound` instead.
 
 ## Optional: a second opinion in words (audio LLM)
 `earshot llm mix.wav --yes-upload [--with-timeline] [--prompt "Is the riser at 0:12 cheap?"]` asks Google Gemini for

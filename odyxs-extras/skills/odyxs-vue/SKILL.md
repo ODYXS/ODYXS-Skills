@@ -3,7 +3,7 @@ name: odyxs-vue
 description: >-
   Vue 3 and Nuxt 3 only: Composition API, composables, Pinia, Vite config, Quasar or Capacitor apps.
   Use when the project depends on Vue or Nuxt. Not for service workers or push in other stacks
-  (odyxs-pwa-push).
+  (odyxs-cf-supabase).
 license: MIT
 metadata:
   author: https://github.com/Jeffallan

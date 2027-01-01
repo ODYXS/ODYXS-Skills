@@ -2,8 +2,7 @@
 name: odyxs-brag-video
 description: >
   Writes a 15-30 second shot list for a product launch or promo video (hook, live UI, feature, call
-  to action) with timestamps, aspect ratios, on-screen text limits and sound cues for odyxs-real-sound or
-  odyxs-real-sfx. Use before making a promo, launch or /brag video, and for "vidéo promo", "vidéo de
+  to action) with timestamps, aspect ratios, on-screen text limits and sound cues for odyxs-sound. Use before making a promo, launch or /brag video, and for "vidéo promo", "vidéo de
   lancement", "teaser".
 metadata:
   author: ODYXS
@@ -27,7 +26,7 @@ Hook 2-3 s, live UI demo, one or two features or stats, CTA 2-4 s. Total 15-30 s
 - [ ] **MUST** Text holds about 0.3 s per word (0.8 s minimum); at most 7 words on screen.
 - [ ] **MUST** At least one shot of the real UI, captured at the size that suits the format (phone 390x844 for 9:16, desktop 1440x900 for 16:9), in the theme that reads best.
 - [ ] **MUST** Only true claims and real numbers from the project. No personal data, emails or account names in captures.
-- [ ] **MUST** Sound cues name the event and its time (`0:04.20 click on button`), so `odyxs-real-sfx` can place them; music mood goes to `odyxs-real-sound`.
+- [ ] **MUST** Sound cues name the event and its time (`0:04.20 click on button`), so `odyxs-sound` (sfx) can place them; music mood goes to `odyxs-sound` (soundtrack).
 
 ## Then
 Hand to the video tool in use (`/brag`, HyperFrames, Remotion). Check the finished audio with `odyxs-earshot`.

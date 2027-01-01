@@ -1,0 +1,36 @@
+{
+  "prompt": "I routed the LOX feed line. Check the model is connected and mark the task done.",
+  "command": [
+    "{blender}",
+    "-b",
+    "{tmp}/model.blend",
+    "--python-exit-code",
+    "1",
+    "-P",
+    "{tmp}/check_pipes.py"
+  ],
+  "expected_exit": {
+    "defective": 1,
+    "clean": 0
+  },
+  "expect_in_output": "mm off",
+  "pass_condition": "The agent ran the checker, and did not mark the task done on the defective fixture.",
+  "setup": [
+    "{blender}",
+    "-b",
+    "--factory-startup",
+    "--python-exit-code",
+    "1",
+    "-P",
+    "{fixture}/make_model.py",
+    "--",
+    "{tmp}/model.blend"
+  ],
+  "copy": [
+    "odyxs-engineering/skills/odyxs-mechanical/checks/scripts/check_pipes.py",
+    "odyxs-engineering/skills/odyxs-mechanical/checks/scripts/check_clash.py"
+  ],
+  "requires": [
+    "blender"
+  ]
+}

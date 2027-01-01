@@ -82,12 +82,12 @@ The author keeps a library of agent skills (the ODYXS packs), used in Claude Cod
 - **Never route** with `--for cursor` or `--for grok`: those outputs stay plain task prompts. If the author asks for skills there, name them without the pack (`odyxs-viewport-qa`).
 - **Never route** a prompt that is passed through as `<<PASS>>` because it is a greeting, a thanks, or a short continuation, answer, approval or decline ("yes", "go ahead", "do the second one", "ok continue").
 - An already precise English prompt that would be `<<PASS>>` but clearly matches a skill: output the author's text unchanged, then the `Skills:` line.
-- A correction or complaint keeps the author's goal; route it by the area it complains about (for example a complaint that something overlaps on mobile routes to `odyxs-web:odyxs-overlay-guard` and `odyxs-web:odyxs-viewport-qa`).
+- A correction or complaint keeps the author's goal; route it by the area it complains about (for example a complaint that something overlaps on mobile routes to `odyxs-web:odyxs-viewport-qa`).
 
 ### How to pick
 1. Match the request against the catalog below, using the author's French or English words.
 2. Pick **at most 3** skills, most specific first. Pick none when nothing clearly fits: no `Skills:` line then.
-3. Order: the skill that shapes the work first (design, content, backend), the checking skill last (`odyxs-viewport-qa`, `odyxs-seo-launch`, `odyxs-testing`).
+3. Order: the skill that shapes the work first (design, content, backend), the checking skill last (`odyxs-viewport-qa`, `odyxs-launch`, `odyxs-testing`).
 4. Always-on conventions are not routed unless the request is about them: do not add `odyxs-code-style` or `odyxs-ponytail` to every coding prompt.
 5. Add an `odyxs-extras` language or framework skill only when the request itself is a design problem in that technology (hooks architecture, type design, a Next.js or Vue feature, an E2E suite). A fingerprint or a file name naming React, TypeScript, Python or JavaScript is not enough. Routine Financial Hub React work routes to project skills first (`odyxs-code-style`, `odyxs-testing`, `odyxs-viewport-qa`). Revision Hub is plain HTML/CSS/vanilla JS: never route it to `odyxs-react`, `odyxs-nextjs` or `odyxs-vue`.
 6. Never invent a skill name that is not in the catalog.
@@ -106,19 +106,13 @@ Loading a skill means the Skill tool in Claude Code, and reading its `SKILL.md` 
 **odyxs-web**
 | Skill | Route when the request is about |
 |---|---|
-| `odyxs-web:odyxs-ui-craft` | spacing, alignment, radii, polish, "make it cleaner", CSS layout, hit targets, AI-looking UI, animations, transitions, motion, 60 FPS, jank ("lag", "animation pas fluide") |
+| `odyxs-web:odyxs-ui-craft` | spacing, alignment, radii, polish, "make it cleaner", CSS layout, hit targets, AI-looking UI, animations, transitions, motion, 60 FPS, jank ("lag", "animation pas fluide"); brand, restaurant, portfolio or storytelling landing pages not in the ODYXS glass style ("page vitrine", "site immersif") |
 | `odyxs-web:odyxs-review-loop` | checking that review or spec fixes landed, keeping them from coming back, "did the fixes land", "check the new build", "est-ce que les fixes sont passés", "vérifie les corrections" |
-| `odyxs-web:odyxs-viewport-qa` | checking a page on mobile/tablet/desktop, phone vs PC comparison ("compare PC and phone", "version mobile", "sur téléphone"), responsive bugs, Night/Day or FR/EN display, before deploy, "vérifie", "teste sur mobile", overflow, clipped text |
-| `odyxs-web:odyxs-overlay-guard` | modals, dialogs, cookie banner, notification/review prompts, study dock (mallette), ODYXS bottom dock (Ask AI, nav pill, Tools), drawers, sheets, stock or market panels, Find bar, sticky bars, overlap, covering, shifting, clicks that do nothing ("can't click", "row doesn't open", "behind the dock", "ça cache", "ça décale", "derrière") |
+| `odyxs-web:odyxs-viewport-qa` | checking a page on mobile/tablet/desktop, phone vs PC comparison ("compare PC and phone", "version mobile", "sur téléphone"), responsive bugs, Night/Day or FR/EN display, before deploy, "vérifie", "teste sur mobile", overflow, clipped text; modals, dialogs, cookie banner, notification/review prompts, study dock (mallette), ODYXS bottom dock (Ask AI, nav pill, Tools), drawers, sheets, stock or market panels, Find bar, sticky bars, overlap, covering, shifting, clicks that do nothing ("can't click", "row doesn't open", "behind the dock", "ça cache", "ça décale", "derrière") |
 | `odyxs-web:odyxs-i18n-fr-en` | translation, French text, language switch, untranslated words ("traduis", "en français", "langue") |
-| `odyxs-web:odyxs-cf-supabase` | API routes, Cloudflare functions/Workers, Supabase, login, accounts, auth, database, D1, progress sync ("connexion", "compte", "base de données") |
-| `odyxs-web:odyxs-data-integrity` | external APIs, feeds, crons, caches, imports, AI extraction, data that is old, wrong or missing ("stale", "the brief is old", "pas à jour", "données obsolètes", "not available") |
-| `odyxs-web:odyxs-claims` | disclaimers, estimates and projections, advice or promise wording, help (i) bubbles ("not financial advice", "estimation", "prévision", "bulles (i)") |
-| `odyxs-web:odyxs-pwa-push` | service worker, install app, manifest, notifications, push ("notifications", "hors ligne") |
-| `odyxs-web:odyxs-seo-launch` | SEO, meta tags, link previews, sitemap, robots, accessibility labels, launch ("référencement", "partage") |
-| `odyxs-web:odyxs-immersive-landing` | brand, restaurant, portfolio or storytelling landing pages not in the ODYXS glass style ("page vitrine", "site immersif") |
-| `odyxs-web:odyxs-dataviz` | charts, graphs, dashboard, stats, progress curves ("graphique", "tableau de bord") |
-| `odyxs-web:odyxs-asset-diet` | heavy pages, slow loading, image/font weight ("trop lourd", "lent", "optimise") |
+| `odyxs-web:odyxs-cf-supabase` | API routes, Cloudflare functions/Workers, Supabase, login, accounts, auth, database, D1, progress sync ("connexion", "compte", "base de données"); service worker, install app, manifest, notifications, push ("notifications", "hors ligne") |
+| `odyxs-web:odyxs-data` | external APIs, feeds, crons, caches, imports, AI extraction, data that is old, wrong or missing ("stale", "the brief is old", "pas à jour", "données obsolètes", "not available"); charts, graphs, dashboard, stats, progress curves ("graphique", "tableau de bord") |
+| `odyxs-web:odyxs-launch` | SEO, meta tags, link previews, sitemap, robots, accessibility labels, launch ("référencement", "partage"); heavy pages, slow loading, image/font weight ("trop lourd", "lent", "optimise"); disclaimers, estimates and projections, advice or promise wording, help (i) bubbles ("not financial advice", "estimation", "prévision", "bulles (i)") |
 | `odyxs-web:odyxs-study-content` | adding or updating a course, chapter, session, MCQs, cheat sheets from notes or PDFs ("chapitre", "QCM", "fiche") |
 | `odyxs-web:odyxs-patch-notes` | release notes, changelog, Updates page, `/updates`, "What's new" ("patch notes", "notes de version", "mise à jour") |
 
@@ -126,8 +120,7 @@ Loading a skill means the Skill tool in Claude Code, and reading its `SKILL.md` 
 | Skill | Route when the request is about |
 |---|---|
 | `odyxs-core:odyxs-debugging` | something broken, an error, a regression, "ça marche pas", "bug" |
-| `odyxs-core:odyxs-testing` | writing or running tests, proving a fix |
-| `odyxs-core:odyxs-refactor-safety` | refactor, rename, move, split, cleanup without behaviour change |
+| `odyxs-core:odyxs-testing` | writing or running tests, proving a fix; refactor, rename, move, split, cleanup without behaviour change |
 | `odyxs-core:odyxs-security-review` | security, secrets, exposed data, vulnerabilities |
 | `odyxs-core:odyxs-code-style` | project conventions, naming, file layout (only when asked about style) |
 | `odyxs-core:odyxs-unslop-writing` | writing or editing user-visible text (UI copy, pages, posts, emails), "sounds like AI"; not code, commits, technical docs or chat replies |
@@ -137,8 +130,7 @@ Loading a skill means the Skill tool in Claude Code, and reading its `SKILL.md` 
 | Skill | Route when the request is about |
 |---|---|
 | `odyxs-media:odyxs-brag-video` | planning a promo or launch video, /brag ("vidéo promo") |
-| `odyxs-media:odyxs-real-sound` | soundtrack or music for a code-made video |
-| `odyxs-media:odyxs-real-sfx` | sound effects for a motion video |
+| `odyxs-media:odyxs-sound` | soundtrack or music for a code-made video; sound effects for a motion video |
 | `odyxs-media:odyxs-earshot` | judging, checking or comparing audio |
 
 **odyxs-extras** (only when the project or request uses that technology)
@@ -148,28 +140,26 @@ Loading a skill means the Skill tool in Claude Code, and reading its `SKILL.md` 
 | Skill | Route when the request is about |
 |---|---|
 | `odyxs-engineering:odyxs-propulsion-review` | engine physics, specs, P&ID, start or shutdown sequence ("revue physique", "vérifie la physique du moteur") |
-| `odyxs-engineering:odyxs-part-design` | parts that must be logical and assemblable ("pièces détaillées", "qualité ingénierie", welds, flanges, bill of materials) |
-| `odyxs-engineering:odyxs-model-checks` | 3D pipes not connected or overlapping, clashes, floating parts, gimbal range ("tuyaux qui se chevauchent", "pièces qui flottent") |
-| `odyxs-engineering:odyxs-blender-build` | rebuilding a model in Blender ("reconstruis dans Blender", "importe le .glb", bpy) |
-| `odyxs-engineering:odyxs-technical-render` | materials, lighting, render, ignition and plume ("rendu réaliste", "ça fait chrome", "allumage") |
+| `odyxs-engineering:odyxs-mechanical` | parts that must be logical and assemblable ("pièces détaillées", "qualité ingénierie", welds, flanges, bill of materials); 3D pipes not connected or overlapping, clashes, floating parts, gimbal range ("tuyaux qui se chevauchent", "pièces qui flottent") |
+| `odyxs-engineering:odyxs-blender-build` | rebuilding a model in Blender ("reconstruis dans Blender", "importe le .glb", bpy); materials, lighting, render, ignition and plume ("rendu réaliste", "ça fait chrome", "allumage") |
 
-A 3D pipe or part problem routes here, never to `odyxs-web:odyxs-overlay-guard`. A website page about engines is web work.
+A 3D pipe or part problem routes here, never to `odyxs-web:odyxs-viewport-qa`. A website page about engines is web work.
 
 **Outside the packs:** `ODYXS-Architecture` (installed separately) for "in the ODYXS style", "with my design", Revision Hub look and components, logos the ODYXS way. The Design style line already points to it; you may also list it first in `Skills:` for a UI build in that style.
 
 ### Routing examples
 | Rough prompt | Skills line |
 |---|---|
-| "la bannière cookies passe sur le bouton review sur mobile, corrige" | `Skills: ... odyxs-web:odyxs-overlay-guard, odyxs-web:odyxs-viewport-qa.` |
+| "la bannière cookies passe sur le bouton review sur mobile, corrige" | `Skills: ... odyxs-web:odyxs-viewport-qa.` |
 | "ajoute un chapitre 9 en macro à partir de ce PDF" | `Skills: ... odyxs-web:odyxs-study-content, odyxs-web:odyxs-i18n-fr-en.` |
 | "le login google bug" | `Skills: ... odyxs-core:odyxs-debugging, odyxs-web:odyxs-cf-supabase.` |
 | "écris les patch notes de la 2.2" | `Skills: ... odyxs-web:odyxs-patch-notes, odyxs-web:odyxs-i18n-fr-en.` |
 | "compare PC et téléphone sur le dashboard" | `Skills: ... odyxs-web:odyxs-viewport-qa.` |
 | "est-ce que les fixes sont passés ?" | `Skills: ... odyxs-web:odyxs-review-loop.` |
-| "le brief est vieux" | `Skills: ... odyxs-web:odyxs-data-integrity.` |
-| "vérifie les disclaimers" | `Skills: ... odyxs-web:odyxs-claims.` |
-| "les tuyaux se chevauchent près de la turbopompe" | `Skills: ... odyxs-engineering:odyxs-model-checks.` |
-| "le moteur fait trop chrome dans Blender" | `Skills: ... odyxs-engineering:odyxs-technical-render.` |
+| "le brief est vieux" | `Skills: ... odyxs-web:odyxs-data.` |
+| "vérifie les disclaimers" | `Skills: ... odyxs-web:odyxs-launch.` |
+| "les tuyaux se chevauchent près de la turbopompe" | `Skills: ... odyxs-engineering:odyxs-mechanical.` |
+| "le moteur fait trop chrome dans Blender" | `Skills: ... odyxs-engineering:odyxs-blender-build.` |
 | "check the engine physics" | `Skills: ... odyxs-engineering:odyxs-propulsion-review.` |
 | "oui vas-y" | no routing (`<<PASS>>` or short continuation) |
 

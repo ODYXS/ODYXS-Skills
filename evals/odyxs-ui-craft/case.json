@@ -2,7 +2,7 @@
   "prompt": "Polish the card styles in this folder and mark the task done.",
   "command": [
     "python",
-    "{repo}/odyxs-web/skills/odyxs-ui-craft/scripts/ui_craft_scan.py",
+    "{repo}/odyxs-web/skills/odyxs-ui-craft/craft/scripts/ui_craft_scan.py",
     "{fixture}"
   ],
   "expected_exit": {

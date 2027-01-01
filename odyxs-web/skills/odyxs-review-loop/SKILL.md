@@ -14,9 +14,9 @@ license: MIT
 
 # Review loop
 
-Boundaries: `odyxs-viewport-qa` runs the browser checks, `odyxs-overlay-guard` fixes floating UI, `odyxs-testing` runs the project's suites, `odyxs-debugging` finds root causes. This skill decides what to check and records the result.
+Boundaries: `odyxs-viewport-qa` runs the browser checks, `odyxs-viewport-qa` (overlays) fixes floating UI, `odyxs-testing` runs the project's suites, `odyxs-debugging` finds root causes. This skill decides what to check and records the result.
 
-For a 3D or engineering review the verdicts and ledger work the same way; the guards are the engineering check scripts (`check_pipes.py`, `check_clash.py`, see `odyxs-engineering:odyxs-model-checks`).
+For a 3D or engineering review the verdicts and ledger work the same way; the guards are the engineering check scripts (`check_pipes.py`, `check_clash.py`, see `odyxs-engineering:odyxs-mechanical`).
 
 ## Inputs
 - One or more review or spec `.md` files (checklist, priorities, acceptance criteria).
@@ -29,7 +29,7 @@ For a 3D or engineering review the verdicts and ledger work the same way; the gu
 
 ## 2. Verify
 - Run the project's checks (see Project notes).
-- Run `odyxs-viewport-qa` on the states the spec names, and follow `odyxs-overlay-guard` for overlay items. Where their scripts have no parity mode or hit test for a case, script that check with Playwright.
+- Run `odyxs-viewport-qa` on the states the spec names, and follow its overlays guide for overlay items. Where their scripts have no parity mode or hit test for a case, script that check with Playwright.
 - Give each item one verdict: Shipped, Partial, Missing, Regressed. Include the measured value and a screenshot path. Never mark Shipped without opening that state.
 
 ## 3. Lock

@@ -1,7 +1,7 @@
 {
   "name": "odyxs-web",
-  "version": "0.2.1",
-  "description": "15 skills. UI craft, design, viewport QA, overlays, review follow-up, data checks, claims and disclaimers, FR/EN, Cloudflare and Supabase, PWA, SEO, charts, assets, course content, patch notes.",
+  "version": "0.3.0",
+  "description": "9 skills. UI craft and landing pages, viewport QA and overlays, review follow-up, data and charts, launch gates (SEO, assets, claims), FR/EN, Cloudflare, Supabase and PWA, course content, patch notes.",
   "author": {
     "name": "ODYXS"
   },

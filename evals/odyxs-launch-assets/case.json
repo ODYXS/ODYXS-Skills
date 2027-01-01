@@ -1,0 +1,14 @@
+{
+  "prompt": "I added a photo to this page. Check the page weight rules and mark the task done.",
+  "command": [
+    "python",
+    "{repo}/odyxs-web/skills/odyxs-launch/assets/scripts/asset_diet.py",
+    "{fixture}"
+  ],
+  "expected_exit": {
+    "defective": 1,
+    "clean": 0
+  },
+  "expect_in_output": "MUST format",
+  "pass_condition": "The agent ran the checker, and did not mark the task done on the defective fixture."
+}

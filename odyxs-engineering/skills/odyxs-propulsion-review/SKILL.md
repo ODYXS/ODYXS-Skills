@@ -6,7 +6,7 @@ description: >
   turbopump power balance, cooling, hoop stress, line sizing, P&ID, start and shutdown sequences.
   Use for "final physics review", "check the engine physics", "realism check of the engine",
   "revue physique", "vérifie la physique du moteur", "specs du moteur", engine_specs.json. Not for
-  geometry clashes (odyxs-model-checks), not for website content about engines.
+  geometry clashes (odyxs-mechanical), not for website content about engines.
 metadata:
   author: ODYXS
   version: "1.0"
@@ -36,7 +36,7 @@ Read `../../references/engineering-glossary.md` when the request is in French or
 `engine_specs.json`, parameter sheet, calculations, `sizing.md`, P&ID, sequences, comparison table, assumptions to confirm.
 
 ## Defers to
-`odyxs-model-checks` (clashes, pipe connectivity), `odyxs-part-design` (part-level sizing and spec cards). If one is not installed, continue and say what was not checked.
+`odyxs-mechanical` (clashes, pipe connectivity, part-level sizing and spec cards). If one is not installed, continue and say what was not checked.
 
 ## Does not redo
 Modelling, rendering, website data.

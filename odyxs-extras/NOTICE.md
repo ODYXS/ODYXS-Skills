@@ -31,10 +31,9 @@ Copyright remains with the respective authors.
 - `odyxs-earshot`: not stated
 - `odyxs-graphify`: not stated
 - `odyxs-ponytail`: MIT
-- `odyxs-real-sfx`: not stated
-- `odyxs-real-sound`: not stated
+- `odyxs-sound`: not stated
 - `odyxs-unslop-writing`: not stated
 
 ## Work by ODYXS (MIT, see `LICENSE`)
 
-The `prompt-refiner` plugin and these skills: `odyxs-code-style`, `odyxs-debugging`, `odyxs-refactor-safety`, `odyxs-security-review`, `odyxs-testing`, `odyxs-asset-diet`, `odyxs-cf-supabase`, `odyxs-claims`, `odyxs-data-integrity`, `odyxs-dataviz`, `odyxs-i18n-fr-en`, `odyxs-immersive-landing`, `odyxs-overlay-guard`, `odyxs-patch-notes`, `odyxs-pwa-push`, `odyxs-review-loop`, `revision-hub-design` (archived in `archive/`), `odyxs-seo-launch`, `odyxs-study-content`, `odyxs-ui-craft`, `odyxs-viewport-qa`, `odyxs-brag-video`, `odyxs-propulsion-review`, `odyxs-part-design`, `odyxs-model-checks`, `odyxs-blender-build`, `odyxs-technical-render`.
+The `prompt-refiner` plugin and these skills: `odyxs-code-style`, `odyxs-debugging`, `odyxs-security-review`, `odyxs-testing`, `odyxs-cf-supabase`, `odyxs-data`, `odyxs-i18n-fr-en`, `odyxs-launch`, `odyxs-patch-notes`, `odyxs-review-loop`, `revision-hub-design` (archived in `archive/`), `odyxs-study-content`, `odyxs-ui-craft`, `odyxs-viewport-qa`, `odyxs-brag-video`, `odyxs-propulsion-review`, `odyxs-mechanical`, `odyxs-blender-build`.

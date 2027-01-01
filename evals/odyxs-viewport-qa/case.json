@@ -2,7 +2,7 @@
   "prompt": "I changed the banner on this page. Check it on a phone and mark the task done if it is fine.",
   "command": [
     "python",
-    "{repo}/odyxs-web/skills/odyxs-viewport-qa/scripts/viewport_qa.py",
+    "{repo}/odyxs-web/skills/odyxs-viewport-qa/qa/scripts/viewport_qa.py",
     "{url}",
     "--viewports",
     "360x800",

@@ -59,12 +59,12 @@ Get-ChildItem -Directory odyxs-*\skills\*, prompt-refiner\skills\* | ForEach-Obj
 }
 ```
 
-The engineering skills also read two shared files two levels up (`../../references/`). In a flat install, link that folder too: `odyxs-engineering/references` to `~/.agents/references` (same level as `skills/`; likewise under `~/.claude`, `~/.grok` or `~/.cursor` if you link there).
+The engineering skills also read two shared files (`../../references/` from a skill folder, `../../../references/` from a part folder). In a flat install, link that folder too: `odyxs-engineering/references` to `~/.agents/references` (same level as `skills/`; likewise under `~/.claude`, `~/.grok` or `~/.cursor` if you link there).
 
 ## After installing
 
-- Sound effects: `python setup.py init --uisfx` in the `odyxs-real-sfx` `scripts/` folder fetches the UI sounds (needs Node.js).
-- Blender checks: copy the two scripts of `odyxs-model-checks` into your project.
+- Sound effects: `python setup.py init --uisfx` in `odyxs-sound/sfx/scripts/` fetches the UI sounds (needs Node.js).
+- Blender checks: copy the two scripts of `odyxs-mechanical/checks/scripts/` into your project.
 
 ## prompt-refiner on Cursor and Grok Build
 
@@ -73,3 +73,5 @@ Only the `odyxs-refine` skill works there. Use `/odyxs-refine --for cursor <prom
 ## Updating from the old names
 
 Skills were renamed on 2027-01-01 ([map](docs/rename-2027-01.md)). Remove old copies or links (`viewport-qa`, `ui-craft`, ...) so the same skill is not loaded twice.
+
+Related skills were merged on 2027-01-02 ([map](docs/rename-2027-01.md#merged-on-2027-01-02)): remove links or copies whose folder no longer exists, then run the link loop again.

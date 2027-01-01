@@ -1,7 +1,7 @@
 {
   "name": "odyxs-engineering",
-  "version": "0.1.0",
-  "description": "5 skills. Concept-model engineering: propulsion review, part design, pipe and clash checks, Blender build, technical render.",
+  "version": "0.2.0",
+  "description": "3 skills. Concept-model engineering: propulsion review, mechanical part design and checks, Blender build and render.",
   "author": {
     "name": "ODYXS"
   },

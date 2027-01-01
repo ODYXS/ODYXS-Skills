@@ -55,5 +55,5 @@ Say plainly what the bank is: forge sounds made in code (0.4's tuned toward the 
 licensed reference clips, and checked to stay originals: CLAP 0.84 at most against any of them), and 15 sounds fitted
 as code from CC0 recordings (`fit/<role>/<name>`, each with its source; the presets use them for clicks, ticks, keys,
 touches and the snap), all chosen and checked by measurement, none by a listening test. They are not recordings: when
-the brief asks for recorded sound, use the `odyxs-real-sound` skill instead. To add a fit of your own (`earshot fit --takes`,
+the brief asks for recorded sound, use the `odyxs-sound` skill instead. To add a fit of your own (`earshot fit --takes`,
 then `bank add-fit`), see `docs/SFX.md` ("Add your own fit").
