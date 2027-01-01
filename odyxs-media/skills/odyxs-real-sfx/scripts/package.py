@@ -50,7 +50,7 @@ def main():
             {"libraries": [], "uisfx": {"path": "vendor/node_modules/uisfx", "default_pack": "studio"},
              "skip_dir_names": ["_mister horse previews"], "index_path": "library_index.json"}, indent=2)
         z.writestr("odyxs-real-sfx/config.json", cfg)
-        z.writestr("odyxs-real-sfx/vendor/package.json", '{"name":"real-sfx-vendor","private":true,"version":"1.0.0"}')
+        z.write(SKILL / "vendor" / "package.json", "odyxs-real-sfx/vendor/package.json")
         if not a.no_uisfx:
             ui = SKILL / "vendor" / "node_modules" / "uisfx"
             if (ui / "manifest.json").exists():

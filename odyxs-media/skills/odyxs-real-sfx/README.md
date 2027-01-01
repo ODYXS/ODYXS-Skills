@@ -24,6 +24,20 @@ Or install the `.skill` package from the Claude app (Save skill).
     The plain `ffmpeg` formula has no `drawtext` and `rubberband` filters, which the frame sheets and pitch shifts use.
 - Node.js only for the optional UI-sound package.
 
+## Setup step: UI sounds (uisfx)
+
+The repository does not ship the uisfx sound package: only `vendor/package.json`, which pins `uisfx@0.4.0`. After copying
+the skill, fetch it once (needs Node.js and network access):
+
+| Host | Command |
+|---|---|
+| Claude Code | `python ~/.claude/skills/odyxs-real-sfx/scripts/setup.py init --uisfx` |
+| Cursor | `python ~/.agents/skills/odyxs-real-sfx/scripts/setup.py init --uisfx` |
+| Grok Build | `python ~/.agents/skills/odyxs-real-sfx/scripts/setup.py init --uisfx` (or the same under `~/.grok/skills`) |
+
+It installs into the skill's `vendor/node_modules` and keeps the libraries already in your `config.json` (only `--force`
+resets it). The package's licences are copied in `vendor-licenses/`.
+
 ## Add your sounds
 
 The skill ships without a sound library. Tell it where yours lives:
@@ -97,6 +111,8 @@ cuts them into one file). Details: `references/listening.md`.
 
 ## Test
 
+Fetch uisfx first (setup step above).
+
 ```
 python tests/selftest.py        # builds a tiny fixture library, runs the whole pipeline (189 checks, 188 without the skill's venv), ~5 min
 ```
@@ -106,7 +122,7 @@ picture from `SKILL.md` alone, and sets the result against the original sound in
 
 ## Licences
 
-Scripts: MIT. uisfx (bundled mp3): code MIT, sounds CC0. Your own sound libraries keep their own licences; this skill
+Scripts: MIT. uisfx (fetched by `setup.py init --uisfx`, see `vendor-licenses/`): code MIT, sounds CC0. Your own sound libraries keep their own licences; this skill
 never copies them anywhere, it only reads them.
 
 Made by Alexander Korbanov at [Clipwing](https://clipwing.pro).

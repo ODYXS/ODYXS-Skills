@@ -1,0 +1,3 @@
+# uisfx, venvs and models are fetched by scripts, never committed
+vendor/*
+!vendor/package.json

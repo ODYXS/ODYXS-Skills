@@ -203,52 +203,10 @@ Choose by what moves and what it hits: paper is paper, a bead on a string is a p
 **Library names lie**: a pack's "Wrap Elements" is Crackle/Fire to YAMNet, "Game Select" is Pig/Oink, UI swipes are
 Camera/Ratchet. Before taking an `id` from a fallback library, look at its tags: `search.py --paths`.
 
-**Small-sound layer (`texture.py`): only for a film whose sound is one thing, SFX and nothing else.** In nine finished
-SFX reels the pause between gestures is 0.5–1.2 s (median 0.7), the longest hole 1.4–5.8 s (median 2.5). Six films voiced
-by the skill, measured the same way, had pauses of 0.7–1.5 s and holes up to 1.3–6.5 s (four of them with music, which
-fills the holes there): small moves (a settle, a small appearance, a tremble) were left quiet on purpose, and in a film
-without music nothing but sound can fill them. `texture.py SHEET --moments M.json` voices such moves of the PICTURE that
-have no cue and lie in holes (longest hole first) with a short real drop or bubble from the main library (`water`, `pop`,
-otherwise `click`; at most 0.3 s; never synthesis), 2–6 dB under the role's level, and only up to the pace of the
-references, **in gestures per 10 s** (`--target`, default 9.0: the low edge of the middle of the nine references; no more
-than 4 sounds per 10 s). What it does NOT do: it never touches your cues (it only adds `"texture": true`; running it again
-replaces the layer, `--remove` removes it); it does not put a sound on a strong move or a cut without sound (that is a
-hole, it lists them: voice them for real); it does not work under the film's own music or voice (`--even-with-audio`
-overrides the refusal); it does not put a sound on a still picture. `--dry` only shows. Run `mix.py` again after it; the
-critique counts such sounds as half an event and does not judge variety or balance against the author by them, nor put
-them on the listen list. **Listen to the film with the layer and without it** (`--remove`): the script cannot hear
-whether the small stuff gets in the way. Running `from_cues.py` again wipes the layer: run `texture.py` after it.
-
-**Bed (`bed.py`): also only for a film whose sound is SFX and nothing else.** In finished SFX reels the sound never
-drops out between events: the quietest tenth of the film sits on average 24 dB under the loudest 250 ms (median of nine;
-middle −26…−21), there is 0 % digital silence (250 ms windows quieter than −70 dBFS) in seven of nine (2 % and 15 % in
-two); films voiced by the skill had 4–67 %.
-A person hears a room, a hum, wind, a pad; a film with clean silence between sounds sounds bare. `bed.py SHEET` takes ONE
-long, dark (centroid up to 900 Hz), steady real recording from the library (`role: ambience`; voice, animals, songs,
-water, fire, steps are dropped by tags and by name; steadiness is measured: `ripple`, the spread of 50 ms levels over a
-second, at most 4 dB, and `swing` at most 12; `--list` shows the candidates with numbers, `--id N` or `--query` choose by
-hand) and lays it under the whole film in pieces with an even overlap (`fade_curve: qsin`, no loop seam; three DIFFERENT
-recordings in turn if the film is longer than one). **The level is absolute: −54 dBFS** (`--level`, the median of 250 ms
-windows in the finished master; `mix.py` renders the film without the bed itself and runs it through the limiter and the
-master, the `bed:` line in the output). This is a person's answer, not the references': three blind ladders of one
-recording at −56 / −50 / −44 / −36 dBFS, −56 chosen every time, −50 called "all good", −44 and louder "loud", the version
-without a bed called "empty" (so a bed is needed, but at the edge of hearing); the old rule of −24 dB under the loudest
-place of a dense film gave about −34 and was "the hum gets in the way". `--floor DB` is the old relative rule (that many
-dB under the loudest). The recording the person called an "all good" bed (wind, grass) passes the tag and brightness
-filters and wins the ranking. What it does NOT do: it never touches your cues (it adds `"bed": true`; running it again
-replaces it, `--remove` removes it); the critique does not count the bed as an event (no gesture, hook, variety or
-hierarchy), and `verify.py` and `critique.py` judge the sounds on the track **without the bed**
-(`*_sfx_track_nobed.wav`, written by `mix.py`): a bed fills any window, and a sound lost by the render would otherwise go
-unnoticed; under the film's own music or voice it refuses (`--even-with-audio`). The `--style` table shows its effect in
-the rows `the quietest tenth under the loudest` and `digital silence`. The bed does not touch the film's sounds: the track
-without it equals the render without a bed to the sample, including when matching the loudness of the replaced layer
-(measured without the bed). Running `from_cues.py` again wipes the bed: run `bed.py` after it. **Listen to the film with
-the bed and without it** (`--remove`): the script cannot hear whether the hum gets in the way or sounds like "noise".
-Human ears already corrected the choice once: on four films the "Ambient Noise" recording (clean lows up to 400–600 Hz,
-the level moving by 5–8 dB about twice a second) was called "the hum gets in the way" in three of four, while steady
-recordings measure 2–3 dB. So `bed.py` does not take moving recordings, and `bed.py --scan` measures the whole library
-once (cache `ambience_steady.json`; the picker reads it too for `role: ambience`, and a moving recording drops in rank).
-A bed is optional: if the person hears the film better without it, there is none (`--remove`).
+**Small-sound layer (`texture.py`) and bed (`bed.py`): only for a film whose sound is one thing, SFX and nothing
+else** (both refuse under the film's own music or voice). Read `references/sfx-only-films.md` before using either. In
+short: run them after `from_cues.py` (running it again wipes both), then `mix.py` again, and ask the user to listen with
+and without (`--remove`): the scripts cannot hear whether it gets in the way.
 
 ### 5. Build
 ```
@@ -268,10 +226,8 @@ body, a beep, a texture) is placed by its **arrival** (`anchor: arrive`: the fir
 sound that builds to a climax (a riser, a swell, a lift before a drop) by its peak. The loudest 20 ms of a noisy sound lie
 somewhere inside it, and placed by the peak such a sound came 0.15–3 s before the picture (in round 8 the mark "missed
 the picture": 46 % against 9 %). Arrival is used when the sound gains strength (from −20 to −3 dB) faster than 0.45 s and
-arrives at least 0.10 s before the peak; otherwise the peak. In the blind test of round 9 (17 cards, 10 decided) arrival
-won 5 cards with sounds that gain strength fast, the peak won 5 (4 control risers and lifts, and a paper crunch),
-"start" won none. An explicit `"anchor": "peak"` or `"arrive"` is taken as is (`arrive` skips both thresholds);
-`verify.py` judges a sound with arrival by its arrival.
+arrives at least 0.10 s before the peak; otherwise the peak. An explicit `"anchor": "peak"` or `"arrive"` is taken as is (`arrive` skips both thresholds);
+`verify.py` judges a sound with arrival by its arrival. The blind-test evidence: `references/research-notes.md`.
 **Mono.** A stereo sound with its channels in antiphase (about 2 % of a typical library) sums to zero in mono: on a phone
 speaker, in one earbud, in a platform's mono mix it is gone. `mix.py` plays such a sound from its single louder channel
 on both sides (`mono:` in the output; `--no-mono-fix` keeps it as recorded, `"mono": false` on a cue keeps one sound,
@@ -350,73 +306,10 @@ python scripts/levels.py   RESOLVED.json WAV --json work/edits.json        # aga
    a question for the ear; `--listen-out FILE.wav` cuts them (3 s of the film's own sound each) into one file. The script
    cannot hear: this is what a person should listen to in headphones and once on a phone speaker. Do not say "sounds
    good" without it.
-   **The only ears there are belong to a person; make them cheap.** `listen_page.py build FOLDER --moments FILM.mp4
-   --critique RESOLVED WAV` cuts the list's moments into 3-second pieces and builds a page: the critique's question
-   under each, a one-tap verdict (ok / loud / buried / harsh / extra / missing) and a note; `--ab LABEL v1.mp4 v2.mp4
-   [v3]` puts versions of one film under 1 and 2 in random order (bed or not, two bed levels, original or the skill),
-   switching on the fly; a pair can have its own question (`"label ## question"`), its own version names (`--labels` can
-   repeat: the set matching the number of versions is used), pieces shorter than 8 s loop, up to nine versions.
-   `listen_page.py serve FOLDER [--lan]` (with `--lan` the page also opens on a phone on the same network: that one time on
-   a speaker); answers are written to `verdicts.json` on every tap; `results FOLDER [--log]` unblinds them (what won,
-   which marks a version got) and with `--log` appends them to the skill's `listening_log.json`: data to check the
-   numbers against (the masking model below, the thresholds). Do not fit the answers to the numbers: the page shows the
-   question, not a number.
-   **Taste by category (`taste_test.py`)**: which sound is good for a click, a transition or a hit is decided by one
-   person, and the library holds hundreds of sounds per role. The test takes one and the same picture from the person's
-   films (a button, a wipe, a cut to a title, a notification; `hosts.json` names the moment) and puts ten different sounds
-   of one role on it: the three the picker would take first (so the skill's default is tested too) and the seven most
-   unlike each other in brightness, attack, length and weight. Each category has a repeat of one sound and one sound of
-   another role (controls: does one ear say the same thing twice, does the picture decide; marked in the results, the
-   person is told). A clip is the sound where `mix.py` would put it (role level, no normalization). Verdicts: love / ok /
-   not here (a good sound, but not for this picture: mark what it is better for) / never; reasons and "better for" as
-   chips. `taste_test.py plan OUT --hosts hosts.json`, `render OUT`, `page OUT`, then `listen_page.py serve OUT/page`;
-   `results OUT` prints by category the verdicts, the agreement of the repeat, what the picture said about the other
-   role, how the loved differ from the rejected (median brightness, attack, length) and how the picker's first three
-   were rated; `--apply` puts "love" into `taste.json` `love` (the picker prefers them), "never" into `ban` (never taken),
-   "not here" into `not_for` (ranked 1.2 lower in that role, not a ban), "better for" into `better_for`, the rest into
-   `notes`. Ratings accumulate in `taste_ratings.json` (a personal file, not packaged; one entry per role and sound: one
-   file can sit in several roles); `taste_test.py round OUT --hosts H.json --roles ...` makes the next round in one
-   command (rated sounds are not taken; `render --only ROLE` rebuilds one section). The `ambience` section is the bed: a
-   recording is laid under the picture with three identical "loved" sounds on top (`accompany` in hosts.json), and the
-   person judges the background; the controls there are a repeat and a "known" bad hum. `plan --reuse N` puts N
-   already rated sounds (best and worst) into a new picture: does the verdict belong to the sound or to the picture;
-   `ladder OUT --hosts H --sounds ...` lays one background recording at several levels and without it (blind, 1 / 2 / 3
-   ...): the answer is a level, not a recording. An answer with chips only and no verdict is still an answer (the reasons
-   are counted). **Interface sounds: library or pack.** A host with `"kind": "uisfx"` puts one cue (`press`, `select`,
-   `success`) in all 12 uisfx packs next to two loved library sounds on one picture. taste.json gets `uisfx` ({cue:
-   {pack: verdict}}; "synthetic" without a verdict counts against the pack) and `ui_source` ({cue: "library" |
-   "uisfx"}, when the means differ by 0.5 or more). `from_cues.py` then takes a library sound for that cue (an explicit
-   `--ui uisfx` still forces the pack), and when it takes a pack, the best by taste (`taste_pack`; a tie keeps the
-   default); `notification` takes the verdict of `success` until it is tested separately. In the author's first test
-   (2026-10-15) the library won `press` and `success` (clicks 2 of 2 "love" against 1 of 12 packs, "synthetic" on 11 of
-   15), while for `select` the packs held (9 of 14 "love"). **Taste is not predicted from measured features or
-   embeddings** (checked on the answers: within a role the correlation is 0.1–0.2), so the lists are explicit, and sounds
-   nobody has heard yet are judged by a person, not a model. Until the person has answered, there is no taste: do not
-   make it up from file names.
-   **Tuning by ear and choosing a sound for a moment** (rounds 5 and 6, `adjust_test.py`, `moment_test.py`): two tests of
-   another kind, on a piece of a real film with its music and voice. `adjust_test.py` gives the person a level slider for
-   the new layer and accent variants, blind, with marks along the way ("loud", "harsh", "extra", "missing").
-   `moment_test.py` puts ONE sound from the candidates on a moment of the film, blind and at one loudness (the film's
-   current sound, the best by taste, ones far from them, ones named by hand, silence): the person says which sound
-   belongs to the moment. `listen_page.py` builds the pages (kinds `adjust` and `moment`); details at the top of each
-   script; they are not in the selftest (run by hand).
-   **The masking model** (`mix.py --masking`, needs the venv: `listen.py install --yes`; or `maskmodel.py RESOLVED CLIPS`
-   after `--export-clips`): each cue is a target, everything else at that moment (other cues, the bed, the native music
-   and voice) is a masker, over 24 Bark critical bands, with masking spreading to neighbouring bands, forward masking and
-   the absolute threshold of hearing; a sound is heard where its power over 192 ms stands above the threshold. It prints
-   how many sounds are clear (10 dB or more above the threshold), fine (3–10), borderline (0–3), masked; **how many dB of
-   headroom the bed takes from the sounds** and which sounds would be heard without it; the five least audible, with the
-   band and what covers them (bed / other cues / native sound). Masked sounds go on the listen list with the question "is
-   this heard at all". Layers, texture and background (ambience, vehicle) are not judged: they are meant to sit under the
-   rest. **This is a textbook model of tones and noise applied to transients:** it puts the places in order, the ear
-   checks the first ones; `--offset-db` tunes it to your verdicts from the page.
-   **A model that describes sound in words** (`hear.py`, optional, about 3.1 GB: `hear.py install --yes`):
-   MiDashengLM-0.6B on the CPU, offline, revision and code checked. `hear.py bench` on sounds with a known answer showed
-   that **it is no ear for this skill's questions**: "is there a hum under the sounds" gets "yes" to everything (6 of 12 =
-   chance), "how many clicks" gets "1" (0 of 6), "which is louder" gets "the first" (3 of 6); what the sound is
-   (category): 12 of 27, good for hits, glass and typing, bad for whooshes, paper and ambience. So it is NOT built into the
-   critique: what it cannot do is measured (the critique, the masking model); `hear.py describe FILE [--span T0 T1]
-   [--ask ...]` stays a rough second opinion on WHAT the sound is.
+   **The only ears there are belong to a person; make them cheap.** Read `references/listening-tools.md` before using
+   `listen_page.py`, `taste_test.py`, `adjust_test.py`, `moment_test.py`, the masking model (`mix.py --masking`) or
+   `hear.py` (which is no ear: a rough second opinion on WHAT a sound is, and about 3.1 GB to install). Do not fit the
+   answers to the numbers. Until the person has answered, there is no taste: do not make it up from file names.
    **Against the reference** (`--style clean-sfx-refs`, or your own style from `learn_style.py`): at the end, a table
    "this film | median of the references (middle half) [range] | inside / low / high / BELOW / ABOVE". No scores, it does
    not affect the verdict or the exit code. The SFX layer is measured by the same code as the references: gestures per
@@ -490,7 +383,8 @@ offer to delete them.
   `listen_page`, `taste_test`, `adjust_test`, `moment_test`, `maskmodel`, `hear` (the optional describing model),
   `verify`, `review`, `zoom`, `masking`, `speech_map`, `critique`, `refstyle`, `taste`, `learn_style`, `listen`,
   `package`.
-- `references/`, as needed: `project-audio.md` (synthesis in the render's sound, stems, a synthesizer script, the
+- `references/`, as needed: `sfx-only-films.md` (small-sound layer and bed); `listening-tools.md` (human ears, taste
+  tests, masking, `hear.py`); `research-notes.md` (evidence behind rules); `project-audio.md` (synthesis in the render's sound, stems, a synthesizer script, the
   author's chain); `typed-cues.md` (the list format, kinds, time map); `screencast.md` (screen recordings);
   `event-map.md`, `recipes.md` (which sound for which event); `listening.md` (tags, spectrograms);
   `handoff.md` (handoff to other programs); `profiles/clean-sfx-refs.json` (the numbers of nine reference SFX reels for

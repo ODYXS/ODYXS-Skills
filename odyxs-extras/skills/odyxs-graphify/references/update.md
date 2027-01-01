@@ -1,5 +1,7 @@
 # graphify reference: incremental update and cluster-only
 
+Step numbers in this file refer to `pipeline.md` in this folder.
+
 Load this only when the user passed `--update` or `--cluster-only`. A first-time full build never reads this file.
 
 ## For --update (incremental re-extraction)

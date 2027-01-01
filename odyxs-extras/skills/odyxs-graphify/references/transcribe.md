@@ -1,5 +1,7 @@
 # graphify reference: transcribe video and audio
 
+Step numbers in this file refer to `pipeline.md` in this folder.
+
 Load this only when `detect` reported one or more `video` files. A corpus with no video never reads this.
 
 ### Step 2.5 - Transcribe video / audio files (only if video files detected)

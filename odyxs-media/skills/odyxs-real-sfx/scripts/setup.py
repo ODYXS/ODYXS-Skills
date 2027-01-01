@@ -8,7 +8,7 @@
 
 `check` reports every dependency and what is missing, in plain words. `init` writes config.json (it will
 not overwrite an existing one unless --force) and can build the index (--index) and install the uisfx
-UI sound package from npm into the skill's own folder (--uisfx, ~9 MB, needs Node.js).
+UI sound package (uisfx@0.4.0) from npm into the skill's own folder (--uisfx, ~9 MB, needs Node.js).
 """
 import argparse
 import json
@@ -20,6 +20,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
 from common import AUDIO_EXT, SKILL_DIR, config_path, is_sound_file
+
+UISFX_VERSION = "0.4.0"      # pinned; vendor/package.json carries the same version
 
 EXAMPLE = {
     "libraries": [],
@@ -135,12 +137,14 @@ def install_uisfx():
     vendor = SKILL_DIR / "vendor"
     vendor.mkdir(exist_ok=True)
     if not (vendor / "package.json").exists():
-        (vendor / "package.json").write_text('{"name":"real-sfx-vendor","private":true,"version":"1.0.0"}', encoding="utf-8")
+        (vendor / "package.json").write_text(json.dumps(
+            {"name": "real-sfx-vendor", "private": True, "version": "1.0.0", "dependencies": {"uisfx": UISFX_VERSION}}),
+            encoding="utf-8")
     npm = shutil.which("npm")
     if not npm:
         sys.exit("npm not found: install Node.js first (https://nodejs.org), then run this again")
-    print("installing uisfx (CC0 UI sounds, ~9 MB) ...", flush=True)
-    subprocess.check_call([npm, "install", "uisfx", "--prefix", str(vendor), "--no-audit", "--no-fund"])
+    print(f"installing uisfx@{UISFX_VERSION} (CC0 UI sounds, ~9 MB) ...", flush=True)
+    subprocess.check_call([npm, "install", f"uisfx@{UISFX_VERSION}", "--save-exact", "--prefix", str(vendor), "--no-audit", "--no-fund"])
 
 
 def main():
