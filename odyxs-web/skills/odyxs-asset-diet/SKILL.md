@@ -26,10 +26,9 @@ license: MIT
 - [ ] **SHOULD** Audio and video are not preloaded unless played on load.
 
 ## Measure
+Run this, then judge the exceptions (what is below the fold, the hero, unused weights and scripts):
 ~~~
-wc -c website/revision-hub/public/*.html
-for f in website/revision-hub/public/*.html; do printf '%s ' "$f"; gzip -c "$f" | wc -c; done
-rg -o "data:image/[^;]+;base64,[A-Za-z0-9+/=]{5500,}" -l website/revision-hub/public   # about 4 KB decoded
+python <this skill>/scripts/asset_diet.py website/revision-hub/public
 ~~~
 In the browser: `performance.getEntriesByType('resource').map(r => [r.name, r.transferSize])`, and `[...document.fonts].map(f => [f.family, f.weight, f.status])`.
 

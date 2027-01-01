@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eval.invalid/sitemap.xml

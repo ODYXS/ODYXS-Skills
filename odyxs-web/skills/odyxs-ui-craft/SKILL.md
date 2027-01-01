@@ -52,6 +52,8 @@ Radius scale (dp/px): `0, 4, 8, 12, 16, 20, 28, 32, 48, full`.
 
 Tags: **MUST** fails the audit. **SHOULD** is reported when skipped. **NEVER** fails the audit.
 
+Run this first, then judge the exceptions: `python <this skill>/scripts/ui_craft_scan.py <src>`. It judges literal values only (spacing not a multiple of 4, radii, 24px targets, outline, numeric tables, zoom); everything else on this list, and `var()`/`rem` values, stays manual.
+
 ### 1. Alignment rails (`references/alignment-rails.md`)
 - [ ] **MUST** One primary text x-origin per column. A second rail only for a trailing action column. A third axis only if it is a documented grid column.
 - [ ] **MUST** Flush-left by default. Center only short display blocks (hero, empty state).
@@ -91,7 +93,7 @@ Tags: **MUST** fails the audit. **SHOULD** is reported when skipped. **NEVER** f
 - [ ] **SHOULD** `text-wrap: balance` on headings and short titles. `text-wrap: pretty` on body copy.
 - [ ] **SHOULD** Reading columns `max-width` 45-75ch, starting at `66ch`. Never on tables, nav or dashboards.
 - [ ] **SHOULD** `align-items: baseline` when one row mixes font sizes. Never baseline-align an icon.
-- [ ] **NEVER** `user-scalable=no` or `maximum-scale=1`.
+- [ ] **NEVER** Disable zoom (scripted).
 
 ### 6. Hit targets (`references/hit-targets.md`)
 Three standards, never conflated: **24x24 CSS px** WCAG 2.2 AA minimum, **44x44 pt** Apple HIG (and WCAG AAA), **48x48 dp** Material 3.

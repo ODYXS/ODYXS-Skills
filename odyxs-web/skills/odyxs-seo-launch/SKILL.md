@@ -22,11 +22,13 @@ Boundaries: HTTP status and content type of robots/sitemap/404 on Cloudflare fol
 - Legal information contains a hidden `.ai-note` block (`aria-hidden`, clipped). It is intentional: do not count it as a hidden-text SEO issue and do not remove it.
 
 ## Gate (check the served page after JS runs, every public route)
+Run this on the built web root, then judge the exceptions: `python <this skill>/scripts/seo_launch_check.py website/revision-hub/public` (`--spa-fallback` where unknown routes answer 200 by design, `--allow-noindex GLOB` for intended noindex). It reads the HTML before JS and CSS; HTTP status, content type and rendered content stay manual.
+
 - [ ] **MUST** Exactly one visible `<h1>`; heading levels not skipped.
-- [ ] **MUST** `<title>` and `meta description`, unique per route.
+- [ ] **MUST** Unique `<title>` and `meta description` per route.
 - [ ] **MUST** Absolute `canonical`, `og:url`, `og:title`, `og:description`, `og:image`; the image answers 200 (1200x630 recommended).
 - [ ] **MUST** Separate URLs per language carry reciprocal `hreflang` plus `x-default`.
-- [ ] **MUST** Every `<img>` has `alt` (`alt=""` when decorative); every field has a `label` or `aria-label`; every form `action` is a real endpoint.
+- [ ] **MUST** `alt` on images (`alt=""` if decorative), a label on every field, real form endpoints.
 - [ ] **MUST** `/robots.txt` and `/sitemap.xml` answer 200 with the right content type, and the sitemap lists exactly the public routes.
 - [ ] **MUST** No unintended `noindex`; an unknown route answers 404. Where `odyxs-cf-supabase` keeps an SPA fallback by design (Financial Hub answers 200), that wins.
 
