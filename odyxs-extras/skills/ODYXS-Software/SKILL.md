@@ -1,7 +1,7 @@
 ---
 name: ODYXS-Software
 description: >-
-  Work in desktop software: Excel financial models (revenue, unit economics, scenarios, sensitivity, pivots, data cleaning, formula audit), finance and accounting close work (statements, variance, reconciliation, journal entries, audit, SOX), and Blender 3D rebuild and photoreal renders. Use for "Excel", "modèle financier", "clôture", "rapprochement", "reconstruis dans Blender", "rendu réaliste". Not for web charts (ODYXS-Data).
+  Desktop software work. Open Blender for a Blender rebuild or photoreal render. Open one Excel guide for a financial-model task. Open one finance guide for statements, variance, reconciliation, journal entries, close, audit, or SOX. Skip web charts (ODYXS-Data).
 license: MIT
 metadata:
   author: ODYXS; Excel guides by https://github.com/andreworia/claude-excel-skills
@@ -9,44 +9,44 @@ metadata:
 
 # Software
 
+This skill is the only trigger. A guide below does not trigger on its own. Open a guide only when its row matches. Open a second guide only when the task names that second job.
+
 Paths inside a guide are relative to that guide's folder.
 
 ## Blender
 
-Read `blender/GUIDE.md`: it routes to the build and render guides. Geometry checks come from `ODYXS-Mechanical` (`odyxs-engineering` pack).
+Open `blender/GUIDE.md` only when the task rebuilds a model in Blender or renders it there. That guide then opens `build` or `render`. Geometry checks come from `ODYXS-Mechanical` (`odyxs-engineering` pack).
 
 ## Finance and accounting
 
-| Task | Read |
+| Open this guide only when | Read |
 |---|---|
-| Income statement, balance sheet, cash flow, with flux analysis | `finance/financial-statements/GUIDE.md` |
-| Explain budget or period variances, waterfalls | `finance/variance-analysis/GUIDE.md` |
-| Reconcile accounts: GL to bank or subledger | `finance/reconciliation/GUIDE.md` |
-| Prepare a journal entry | `finance/journal-entry/GUIDE.md` |
-| Journal entries with support and review checks | `finance/journal-entry-prep/GUIDE.md` |
-| Month-end close calendar and checklist | `finance/close-management/GUIDE.md` |
-| Audit testing, samples, workpapers | `finance/audit-support/GUIDE.md` |
-| SOX control testing | `finance/sox-testing/GUIDE.md` |
+| The task prepares an income statement, balance sheet, or cash-flow statement | `finance/financial-statements/GUIDE.md` |
+| The task explains a budget or period variance | `finance/variance-analysis/GUIDE.md` |
+| The task reconciles a GL balance to a bank, subledger, or third party | `finance/reconciliation/GUIDE.md` |
+| The task prepares one named journal entry | `finance/journal-entry/GUIDE.md` |
+| The task needs entry types, documentation, and review checks for journal entries | `finance/journal-entry-prep/GUIDE.md` |
+| The task is a month-end close calendar or checklist | `finance/close-management/GUIDE.md` |
+| The task is audit testing, a sample, or a workpaper | `finance/audit-support/GUIDE.md` |
+| The task is SOX control testing | `finance/sox-testing/GUIDE.md` |
 
 Apache-2.0, from Anthropic's finance plugin: see `finance/LICENSE` and `finance/CHANGES.md`. Not professional accounting advice: a qualified person reviews the output.
 
 ## Excel
 
-Read only the guide for the task.
-
-| Task | Read |
+| Open this guide only when | Read |
 |---|---|
-| Plan a model: tabs, naming, colours, number and print formats | `excel/model-architecture-template/GUIDE.md` |
-| Split a model into input, calculation and output tabs | `excel/inputs-calcs-outputs-design/GUIDE.md` |
-| Register assumptions with source, Bull/Bear values and owner | `excel/assumption-registry-builder/GUIDE.md` |
-| Clean pasted or exported data: mixed formats, blanks, duplicates | `excel/data-cleaning-for-excel/GUIDE.md` |
-| Audit formulas: hardcodes, circular references, errors | `excel/formula-audit-checker/GUIDE.md` |
-| Build a pivot table from flat data | `excel/pivot-table-builder/GUIDE.md` |
-| Driver-based revenue forecast | `excel/revenue-build/GUIDE.md` |
-| Unit economics and cohorts | `excel/unit-economics/GUIDE.md` |
-| Base, Bull and Bear switch | `excel/scenario-manager/GUIDE.md` |
-| One- and two-variable data tables | `excel/sensitivity-tables/GUIDE.md` |
-| Rank sensitivities in a tornado chart | `excel/sensitivity-tornado/GUIDE.md` |
-| Executive summary tab with KPI tiles | `excel/output-summary-tab/GUIDE.md` |
+| A new model needs tabs, naming, colours, number formats, and print setup | `excel/model-architecture-template/GUIDE.md` |
+| Inputs, calculations, and outputs must be split onto separate tabs | `excel/inputs-calcs-outputs-design/GUIDE.md` |
+| Assumptions must be registered with source, Bull/Bear values, and an owner | `excel/assumption-registry-builder/GUIDE.md` |
+| Pasted or exported data has mixed formats, blanks, or duplicates | `excel/data-cleaning-for-excel/GUIDE.md` |
+| Formulas must be audited for hardcodes, circular references, or errors | `excel/formula-audit-checker/GUIDE.md` |
+| The task builds a pivot table from flat data | `excel/pivot-table-builder/GUIDE.md` |
+| Revenue must be built bottom-up from drivers | `excel/revenue-build/GUIDE.md` |
+| The task is unit economics or cohorts | `excel/unit-economics/GUIDE.md` |
+| The model needs a Base, Bull, and Bear switch | `excel/scenario-manager/GUIDE.md` |
+| The task builds a one-variable or two-variable data table | `excel/sensitivity-tables/GUIDE.md` |
+| Sensitivities must be ranked in a tornado chart | `excel/sensitivity-tornado/GUIDE.md` |
+| A finished model needs an executive summary tab | `excel/output-summary-tab/GUIDE.md` |
 
 The Excel guides are MIT licensed by their author: see `excel/LICENSE`.

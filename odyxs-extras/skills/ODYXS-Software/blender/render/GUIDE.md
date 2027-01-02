@@ -1,16 +1,11 @@
----
-name: odyxs-technical-render
-description: >
-  Photoreal aerospace-hardware look and technical renders in Blender: materials, welds, fasteners,
-  lockwire, studio lighting, Cycles and AgX, turntable, exploded view, methalox ignition and plume,
-  and proof shots that show what they claim. Use for "rendu réaliste", "realistic render", "ça fait
-  chrome", "ça fait jouet", "pas de primitives", "render the ignition", "allumage", plume, shock
-  diamonds. Not for promo videos of websites (ODYXS-Brag-Video) or sound.
-metadata:
-  author: ODYXS
-  version: "1.0"
-license: MIT
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task is a Blender material, lighting, camera, still, exploded view, ignition, or plume, or the user says the model looks like chrome or a toy.
+>
+> **Skip when** the task is the geometry rebuild itself, or a website promo video (`ODYXS-Brag-Video`).
+>
+> **Also open** `../build/GUIDE.md` when the render request also requires a rebuild.
+
 
 # Technical render
 

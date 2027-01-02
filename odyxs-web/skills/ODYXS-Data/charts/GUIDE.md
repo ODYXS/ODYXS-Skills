@@ -1,15 +1,11 @@
----
-name: odyxs-dataviz
-description: >
-  Resilient charts and dashboards: empty and one-point data, several entries on one date, orphan
-  grid cells, empty lists, readable values on touch, Night and Day. Use when building or fixing
-  progress charts, the account dashboard, stats, analytics or admin dashboards, and for
-  "graphique", "courbe", "tableau de bord", "statistiques".
-metadata:
-  author: ODYXS
-  version: "2.0"
-license: MIT
----
+> Guide of `ODYXS-Data`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task builds or fixes a chart, progress curve, stats view, or dashboard, including empty, one-point, or same-day data.
+>
+> **Skip when** the task is only an external feed, cache, or missing source value, with no chart.
+>
+> **Also open** `integrity/GUIDE.md` when the chart reads an outside API, feed, or cache.
+
 
 # Dataviz polish
 

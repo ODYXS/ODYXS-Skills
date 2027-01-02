@@ -1,19 +1,15 @@
----
-name: ODYXS-Testing
-description: >-
-  Browser QA across real viewports, Night/Day and FR/EN: overflow, errors, clipped controls,
-  contrast, occlusion, phone vs PC parity. Use before deploying or calling a frontend change done,
-  to audit a live site, or for "compare PC to phone", "sur téléphone", "en mode nuit", "vérifie le
-  site". Not for writing Playwright test suites (ODYXS-Testing).
-metadata:
-  author: ODYXS
-  version: "3.0"
-license: MIT
----
+> Guide of `ODYXS-Testing`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** a visible page must be checked across viewports, Night/Day, or FR/EN; phone vs PC parity; a live site audit; or "vérifie le site" / "sur téléphone".
+>
+> **Skip when** the task is writing a Playwright suite, or only spacing and radius numbers with no page check.
+>
+> **Also open** `visual/overlays/GUIDE.md` when the page has modals, docks, banners, or a dead click; `ODYXS-UI-Rules&Design` craft for spacing and radii.
+
 
 # Viewport QA
 
-Boundaries: this skill **finds** visual and runtime failures. Fixing overlay collisions follows `../overlays/GUIDE.md`; spacing, alignment and radii follow `ODYXS-UI-Rules&Design`; metadata follows `ODYXS-Launch` (seo).
+Boundaries: this guide **finds** visual and runtime failures. Fixing overlay collisions follows `../overlays/GUIDE.md`; spacing, alignment and radii follow `ODYXS-UI-Rules&Design`; metadata follows `ODYXS-Launch` (seo).
 
 ## Matrix (run in full)
 | Axis | Values |

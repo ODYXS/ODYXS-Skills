@@ -1,21 +1,11 @@
----
-name: ODYXS-Coding
-description: >-
-  React 18+ application work: component and hook design, rendering bugs, state management,
-  class-to-hooks migration, performance; React 19 features only in projects already on React 19. Use
-  for real React design problems. Not for routine edits that follow the project's existing patterns.
-license: MIT
-metadata:
-  author: https://github.com/Jeffallan
-  company: https://synergetic.solutions
-  version: "1.1.0"
-  domain: frontend
-  triggers: React, JSX, hooks, useState, useEffect, useContext, Server Components, React 19, Suspense, TanStack Query, Redux, Zustand, component, frontend
-  role: specialist
-  scope: implementation
-  output-format: code
-  related-skills: ODYXS-Testing, ODYXS-Testing
----
+> Guide of `ODYXS-Coding`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the project is React and the task is a real design problem: hooks, rendering, state, or a class-to-hooks change. React 19 APIs only if the project is already on React 19.
+>
+> **Skip when** the edit follows the project's existing React pattern, or the project is not React. Financial Hub stays on React 18.
+>
+> **Also open** `nextjs/GUIDE.md` only when the project depends on Next.js; `typescript/GUIDE.md` for a hard type error.
+
 
 # React Expert
 

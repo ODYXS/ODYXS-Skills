@@ -1,16 +1,11 @@
----
-name: ODYXS-Blender
-description: >
-  Rebuilds an existing 3D model in Blender at engineering quality with one parametric bpy script,
-  in gated steps with checks and previews. Use for "rebuild in Blender", "reconstruis dans
-  Blender", "importe le .glb", "étape par étape dans Blender", Blender MCP, a parametric
-  build_engine.py, rigging a gimbal, turbopump or valves. Not for web 3D (three.js) unless Blender
-  is asked for, not for materials and lighting (`../render/GUIDE.md`).
-metadata:
-  author: ODYXS
-  version: "1.0"
-license: MIT
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task rebuilds or models in Blender: gated bpy script, import of a `.glb`, rigging a gimbal, turbopump, or valves.
+>
+> **Skip when** the task is only materials, lighting, camera, or a still render.
+>
+> **Also open** `../render/GUIDE.md` when the built model must then be rendered; `ODYXS-Mechanical` checks after each build step.
+
 
 # Blender engineering build
 

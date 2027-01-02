@@ -1,7 +1,11 @@
----
-name: assumption-registry-builder
-description: Creates a structured assumption register for any Excel model with columns for name, category, base value, source, Bull/Bear values, sensitivity rank, and owner, plus a formula for computing sensitivity rank from Data Table outputs.
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** assumptions must be registered with source, Bull/Bear values, and an owner.
+>
+> **Skip when** the task is building the revenue or unit-economics schedule itself.
+>
+> **Also open** a second Excel guide only when the task names that second job.
+
 
 # Assumption Registry Builder
 

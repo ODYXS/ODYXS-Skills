@@ -1,21 +1,11 @@
----
-name: ODYXS-Prompt-Engineer
-description: >-
-  Writes and evaluates prompts for LLM features: templates, system prompts, structured output
-  schemas, few-shot sets, rubrics and test suites. Use when designing or improving a prompt an
-  application sends to a model. Not for refining the user's own request (ODYXS-Prompt-Engineer).
-license: MIT
-metadata:
-  author: https://github.com/Jeffallan
-  company: https://synergetic.solutions
-  version: "1.2.0"
-  domain: data-ml
-  triggers: prompt engineering, prompt optimization, chain-of-thought, few-shot learning, prompt testing, LLM prompts, prompt evaluation, system prompts, structured outputs, prompt design, context management, lost-in-the-middle, context degradation, token optimization, attention budget
-  role: expert
-  scope: design
-  output-format: document
-  related-skills: ODYXS-Testing, ODYXS-Testing
----
+> Guide of `ODYXS-Prompt-Engineer`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task designs, improves, or tests a prompt that an application sends to a model: template, system prompt, schema, or eval.
+>
+> **Skip when** the user asked to rewrite their own request. That is the refine guide, and only for `/refine` or an explicit rewrite.
+>
+> **Also open** do not do the product task hidden inside the prompt.
+
 
 # Prompt Engineer
 

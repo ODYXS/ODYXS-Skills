@@ -1,17 +1,11 @@
----
-name: odyxs-model-checks
-description: >
-  Proves by script that a 3D mechanical model holds together: pipes end on ports, nothing
-  overlaps, clearances are met, nothing floats, also across the gimbal range. Includes Blender
-  check scripts. Use for "pipes don't connect", "tuyaux qui ne sont pas connectés", "tuyaux qui se
-  chevauchent", "clash detection", "collision entre pièces", "purge line clash", "pièces qui
-  flottent", "check the gimbal range", port checks on 3D geometry. Not for web UI overlap
-  or browser QA (ODYXS-Testing).
-metadata:
-  author: ODYXS
-  version: "1.0"
-license: MIT
----
+> Guide of `ODYXS-Mechanical`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task must prove by script that pipes meet ports, parts do not overlap, clearance holds, nothing floats, or the gimbal range is clear.
+>
+> **Skip when** the overlap is web UI. That is `ODYXS-Testing` overlays.
+>
+> **Also open** `parts/GUIDE.md` when a failed check means a part must be redesigned.
+
 
 # Mechanical model checks
 

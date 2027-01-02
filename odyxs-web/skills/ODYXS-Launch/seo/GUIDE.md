@@ -1,15 +1,11 @@
----
-name: odyxs-seo-launch
-description: >
-  Pre-launch gate for SEO, social previews and basic accessibility: one h1, unique title and
-  description, canonical, Open Graph, alt text, labels, robots, sitemap, real 404. Use before
-  shipping a site, landing page or new route, or when asked about référencement, SEO, partage,
-  aperçu de lien, accessibilité.
-metadata:
-  author: ODYXS
-  version: "2.0"
-license: MIT
----
+> Guide of `ODYXS-Launch`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** a site, landing page, or new route is about to ship, or the task is SEO, titles, link previews, sitemap, robots, a real 404, alt text, or labels.
+>
+> **Skip when** the task is only page weight, or only claims and disclaimer wording.
+>
+> **Also open** `assets/GUIDE.md` when images or scripts are part of the ship; `claims/GUIDE.md` when the page states an estimate or advice.
+
 
 # SEO launch check
 

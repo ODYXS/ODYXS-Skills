@@ -1,16 +1,11 @@
----
-name: odyxs-claims
-description: >
-  Checks user-facing claims and disclaimers: one disclaimer per surface placed consistently,
-  estimates and projections labelled as such with their basis, no promissory or advice wording,
-  and help (i) bubbles only where they add information. Use when adding or changing projections,
-  estimates, recommendations, AI-generated text, prices, results or legal text, and for
-  "disclaimer", "not financial advice", "estimation", "prévision", "bulles (i)".
-metadata:
-  author: ODYXS
-  version: "1.0"
-license: MIT
----
+> Guide of `ODYXS-Launch`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the page adds or changes a projection, estimate, recommendation, price, result, disclaimer, legal line, or help (i) bubble.
+>
+> **Skip when** the task is only SEO or only asset weight, and no claim or disclaimer is involved.
+>
+> **Also open** propose wording and wait. Do not rewrite user-facing or legal text until the user accepts.
+
 
 # Claims and disclaimers
 

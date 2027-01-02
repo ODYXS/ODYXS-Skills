@@ -1,6 +1,6 @@
 ---
 name: ODYXS-Prompt-Engineer
-description: Rewrite a rough prompt (casual French, franglais, typos, missing design or frontend vocabulary) into a precise professional English prompt for an AI coding agent, and route it to the ODYXS skills that fit the request, without doing the task. Use for the /refine command and for the always-on prompt-refiner mod.
+description: Opened only by ODYXS-Prompt-Engineer, and only for /refine or an explicit request to rewrite the user's prompt. Rewrites the prompt and does not do the task. The always-on prompt-refiner mod reads this file directly.
 argument-hint: "[--for cursor|grok] <rough prompt>"
 ---
 

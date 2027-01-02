@@ -1,11 +1,11 @@
----
-name: odyxs-real-sound
-description: >-
-  Builds a full soundtrack for a code-made video from real licensed recordings: music edit to
-  picture, foley, ambience, mix, master, credits and mux. Use when a film needs music, a score or a
-  whole soundtrack, a music licence check or credits, "bande son", "musique de la vidéo". For sound
-  effects only, use the `sfx` part.
----
+> Guide of `ODYXS-Sound`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the film needs music, a score, a whole soundtrack, a music licence check, or credits, or the user says "bande son" or "musique de la vidéo".
+>
+> **Skip when** the task is sound effects only, with no music or full mix.
+>
+> **Also open** `sfx/GUIDE.md` when effects must also be placed; `ODYXS-Testing` audio before judging the mix.
+
 
 # Soundtrack
 

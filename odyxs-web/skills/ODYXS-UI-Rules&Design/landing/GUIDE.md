@@ -1,16 +1,11 @@
----
-name: odyxs-immersive-landing
-description: >
-  Design playbook for expressive, sensory showcase and client sites: full-viewport world, two
-  fonts, rhythm of dark, warm and light bands, restrained 60fps motion, real photography and copy.
-  Use when designing or redesigning a brand, product, restaurant, portfolio or storytelling landing
-  page, or for "page vitrine", "site immersif", "landing". Not for
-  dashboards, app screens, or sites in the ODYXS liquid-glass style (use ODYXS-Architecture).
-metadata:
-  author: ODYXS
-  version: "2.0"
-license: MIT
----
+> Guide of `ODYXS-UI-Rules&Design`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task designs or redesigns a brand, product, restaurant, portfolio, or storytelling page, or the user says "page vitrine", "site immersif", or "landing".
+>
+> **Skip when** the page is a dashboard, an app screen, or the ODYXS liquid-glass style. ODYXS-Architecture wins for that style.
+>
+> **Also open** `craft/GUIDE.md` for spacing, radii, and hit targets.
+
 
 # Immersive landing
 

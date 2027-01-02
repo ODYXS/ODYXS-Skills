@@ -1,12 +1,11 @@
----
-name: odyxs-real-sfx
-description: >-
-  Adds sound effects to a motion video from REAL recordings in the user's own libraries (plus uisfx
-  UI cues), never synthesized, placed on the exact frame; returns the MP4, an SFX track and a cue
-  report. Use for "add sound effects", SFX, sound design of a film, whoosh/click/typing sounds,
-  replacing synthetic or out-of-sync sounds, "ajoute des bruitages", "озвучь", "добавь звуки". Not
-  for a full soundtrack with music (the `soundtrack` part).
----
+> Guide of `ODYXS-Sound`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the film needs sound effects only: whoosh, click, typing, or "ajoute des bruitages", and it keeps its own music or voice, or it is an SFX-only film.
+>
+> **Skip when** the film needs music, a score, a full mix, a licence check, or credits. That is the soundtrack guide.
+>
+> **Also open** `ODYXS-Testing` audio before saying how the result sounds.
+
 
 # SFX: real sounds for a motion video
 

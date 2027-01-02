@@ -1,17 +1,11 @@
----
-name: odyxs-data-integrity
-description: >
-  Keeps data that comes from outside sources correct and current: provider fallback order,
-  timeouts, cache lifetimes, stale or fallback feeds, missing values shown as "not available"
-  instead of invented, and accuracy checks for AI extraction (for example reading a screenshot).
-  Use when adding or changing an external API, feed, cron, cache, import or AI parser, when data
-  looks old, wrong or missing ("pas à jour", "données obsolètes", "not available", "stale"),
-  or before deploy of a data feature.
-metadata:
-  author: ODYXS
-  version: "1.0"
-license: MIT
----
+> Guide of `ODYXS-Data`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task adds or changes an external API, feed, cron, cache, import, or AI parser, or data looks old, wrong, or missing ("pas à jour", "stale", "not available").
+>
+> **Skip when** the task is only chart layout, with no outside source.
+>
+> **Also open** `charts/GUIDE.md` when the fetched data is drawn; `ODYXS-Backend` for auth and deploy.
+
 
 # Data integrity
 

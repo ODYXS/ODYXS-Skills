@@ -1,21 +1,11 @@
----
-name: ODYXS-Coding
-description: >-
-  Vue 3 and Nuxt 3 only: Composition API, composables, Pinia, Vite config, Quasar or Capacitor apps.
-  Use when the project depends on Vue or Nuxt. Not for service workers or push in other stacks
-  (ODYXS-Backend).
-license: MIT
-metadata:
-  author: https://github.com/Jeffallan
-  company: https://synergetic.solutions
-  version: "1.1.0"
-  domain: frontend
-  triggers: Vue 3, Composition API, Nuxt, Pinia, Vue composables, reactive, ref, Vue Router, Vite Vue, Quasar, Capacitor, PWA, service worker, Fastify SSR, sourcemap, Vite config, build optimization
-  role: specialist
-  scope: implementation
-  output-format: code
-  related-skills: ODYXS-Coding
----
+> Guide of `ODYXS-Coding`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the project depends on Vue 3 or Nuxt 3: Composition API, composables, Pinia, or Vue Router.
+>
+> **Skip when** the project is not Vue or Nuxt. Service workers and push in other stacks are `ODYXS-Backend`.
+>
+> **Also open** `javascript/GUIDE.md` only for a shared JS or async problem.
+
 
 # Vue Expert
 

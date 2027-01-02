@@ -1,7 +1,11 @@
----
-name: pivot-table-builder
-description: Specifies and builds a pivot table from a flat data range, choosing rows, columns, values, and filters. Use it when you have raw tabular data and need a summary view without building it cell by cell.
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task builds a pivot table from flat data.
+>
+> **Skip when** the task is a driver-based forecast or a sensitivity table.
+>
+> **Also open** a second Excel guide only when the task names that second job.
+
 
 # Pivot Table Builder
 

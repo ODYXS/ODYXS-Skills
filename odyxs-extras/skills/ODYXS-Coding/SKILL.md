@@ -1,7 +1,7 @@
 ---
 name: ODYXS-Coding
 description: >-
-  Language and framework expert for real design problems: JavaScript/Node, TypeScript types, Python 3.11+ apps, React, Next.js, Vue/Nuxt. Use for async and module bugs, hooks and rendering, hard type errors, App Router, Composition API, Pinia. Not for routine edits that follow a project's own patterns, and not for tests (ODYXS-Testing).
+  Language or framework design help. Open only the guide for the stack in front of you: JavaScript or Node, TypeScript types, Python 3.11+, React, Next.js, or Vue and Nuxt. Skip routine edits that follow the project's own patterns, and skip tests (ODYXS-Testing). Financial Hub is React, Vite and TypeScript, not Next.js. Revision Hub is vanilla JS.
 license: MIT
 metadata:
   author: https://github.com/Jeffallan
@@ -9,16 +9,18 @@ metadata:
 
 # Coding
 
-Read only the guide for the language or framework in front of you.
+This skill is the only trigger. A guide below does not trigger on its own. Open only the guide for the language or framework in the project. Open a second guide only when the task also matches that stack.
 
-| Task | Read |
+| Open this guide only when | Read |
 |---|---|
-| Modern JavaScript, Node.js, ESM, async, performance | `javascript/GUIDE.md` |
-| Advanced TypeScript types, tRPC, compiler errors | `typescript/GUIDE.md` |
-| Python 3.11+ applications and libraries | `python/GUIDE.md` |
-| React 18+ design, hooks, rendering, state | `react/GUIDE.md` |
-| Next.js 14+ only (not Vite or plain React) | `nextjs/GUIDE.md` |
-| Vue 3 and Nuxt 3 only | `vue/GUIDE.md` |
+| The project is JavaScript or Node, and the task is a real async, module, or performance problem | `javascript/GUIDE.md` |
+| The task is a TypeScript type-design problem or a hard compiler error | `typescript/GUIDE.md` |
+| The task builds or refactors a Python 3.11+ application or library | `python/GUIDE.md` |
+| The project is React, and the task is a real hook, rendering, or state problem | `react/GUIDE.md` |
+| The project depends on Next.js, or the user asked for Next.js | `nextjs/GUIDE.md` |
+| The project depends on Vue 3 or Nuxt 3 | `vue/GUIDE.md` |
+
+Do not open `nextjs/GUIDE.md` for Financial Hub or a Vite app. Do not open `python/GUIDE.md` for Revision Hub `build_site.py` or `tests/run_all.py`. Do not open a guide for a routine edit that follows the project's own pattern.
 
 Paths inside a guide (`references/`) are relative to that guide's folder.
 

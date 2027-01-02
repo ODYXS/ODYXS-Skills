@@ -20,7 +20,7 @@ Cursor: Customize, **From GitHub Repository**. Grok Build Terminal reads the Cla
 
 Install every pack: that is the intended setup. Each skill adds its description to every session (all packs: about 3,000 to 4,000 tokens), which is the price of having the full catalog on hand.
 
-**Skills merged on 2027-01-02.** Related skills are now one skill with a guide per part; nothing was removed ([the map](docs/rename-2027-01.md#merged-on-2027-01-02)).
+**Skills merged on 2027-01-02.** Related skills are now one skill with a guide per part; nothing was removed ([the map](docs/rename-2027-01.md#merged-on-2027-01-02)). The skill description is the trigger. A guide opens only when that skill's table says the task matches it.
 
 **Names changed on 2027-01-01.** Every skill now starts with `odyxs-`: see [the map](docs/rename-2027-01.md). Coming from `skills-pack`: run `claude plugin uninstall skills-pack@odyxs-skills` first.
 

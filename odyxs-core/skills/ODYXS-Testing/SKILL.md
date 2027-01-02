@@ -1,47 +1,51 @@
 ---
 name: ODYXS-Testing
 description: >-
-  All checking: code tests, debugging (bug, crash, "ça marche pas"), safe refactors, Playwright, PR or diff review when asked, visual pages (phone/PC, Night/Day, FR/EN, colliding modals and docks), review-fix follow-up, and audio you cannot hear. Use for "test", "E2E", "refactorisation", "vérifie le site", "sur téléphone", "can't click", "did the fixes land", "écoute", LUFS. Not for producing sound (ODYXS-Sound).
+  Checking only. Open to run or write tests; fix a bug, crash, failing or flaky test; do a behavior-preserving refactor; write a Playwright Test suite; review a PR or diff only when asked; check a visible page across viewports, Night/Day and FR/EN; fix floating UI that overlaps or blocks clicks; verify that a review's fixes landed; or measure audio you cannot hear. Skip for producing sound (ODYXS-Sound), UI style numbers (ODYXS-UI-Rules&Design), and SEO or page weight (ODYXS-Launch).
 metadata:
   author: ODYXS
-  version: "4.0"
+  version: "4.1"
 license: MIT
 ---
 
 # Testing
 
-Read the guide for the task before you act; read more than one when the task spans them. A UI change needs both parts.
+This skill is the only trigger. A guide below does not trigger on its own. Open a guide only when its row matches. Open more than one guide only when the task matches more than one row. If no row matches, open none.
 
 ## Code testing
 
-| Task | Read |
+| Open this guide only when | Read |
 |---|---|
-| Run or write tests, prove a change, report a result | `code/testing/GUIDE.md` |
-| Something broken, failing or flaky: reproduce, isolate, fix, verify | `code/debugging/GUIDE.md` |
-| Review a pull request or a diff, only when asked | `code/code-review/GUIDE.md` |
-| Playwright Test suites: fixtures, reporters, flaky tests, CI | `code/playwright/GUIDE.md` |
-| Refactor, rename, move, extract, split, cleanup (read `testing` too for the runner) | `code/refactor/GUIDE.md` |
+| The task is to run tests, write or update a test, prove a change, or report a result | `code/testing/GUIDE.md` |
+| Something is broken, failing, flaky, or "ça marche pas": reproduce, isolate, fix, verify | `code/debugging/GUIDE.md` |
+| The user explicitly asked to review a pull request or a diff | `code/code-review/GUIDE.md` |
+| The task writes or fixes a Playwright Test suite (`@playwright/test`) | `code/playwright/GUIDE.md` |
+| The task is a refactor, rename, move, extract, split, or cleanup that must not change behavior | `code/refactor/GUIDE.md` |
+
+Do not open `code/code-review/GUIDE.md` because a change was made. Do not open `code/playwright/GUIDE.md` for a project's own Python browser tests or for a one-off page check. A refactor also opens `code/testing/GUIDE.md`.
 
 ## Visual testing
 
-| Task | Read |
+| Open this guide only when | Read |
 |---|---|
-| Check a page across viewports, themes and languages; phone vs PC parity; audit a live site | `visual/qa/GUIDE.md` |
-| Modals, dialogs, cookie banner, prompts, docks, sheets, sticky bars; overlap, dead clicks, trapped focus (the hit test uses the `qa` script) | `visual/overlays/GUIDE.md` |
+| A visible page must be checked across viewports, themes, or languages, or the user says "vérifie le site" or "sur téléphone" | `visual/qa/GUIDE.md` |
+| The task touches a modal, banner, dock, sheet, or sticky bar, or the complaint is overlap, a dead click, or trapped focus | `visual/overlays/GUIDE.md` |
 
-Paths inside a guide (`scripts/`, `references/`, `<this skill>`, `<skill>`) are relative to that guide's folder, not to this one.
+A visible UI change opens `visual/qa/GUIDE.md`. It opens `visual/overlays/GUIDE.md` only when floating UI is involved.
 
 ## Review follow-up
 
-| Task | Read |
+| Open this guide only when | Read |
 |---|---|
-| Check that each item of a review or fix spec landed, and lock it with a regression check | `review/GUIDE.md` |
+| A review or fix spec was applied, or the user asks whether the fixes landed | `review/GUIDE.md` |
 
 ## Audio testing
 
-| Task | Read |
+| Open this guide only when | Read |
 |---|---|
-| Listen, measure, compare or critique sound and a video's audio | `audio/GUIDE.md` |
+| The task is to measure, compare, or critique sound, or to say how audio sounds | `audio/GUIDE.md` |
+
+Paths inside a guide (`scripts/`, `references/`, `<this skill>`, `<skill>`) are relative to that guide's folder, not to this one.
 
 ## Always, even if no guide is read
 - Never claim "tests pass" without running them in this turn. Tests not run: say so.

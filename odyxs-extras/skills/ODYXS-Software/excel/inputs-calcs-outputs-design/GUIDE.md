@@ -1,7 +1,11 @@
----
-name: inputs-calcs-outputs-design
-description: Enforces the three-tab separation principle for any Excel model, producing a full design for a dedicated Inputs tab, one or more Calculations tabs, and a clean Outputs tab with a conventions checklist.
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** inputs, calculations, and outputs are mixed, or a model must be split into those tabs.
+>
+> **Skip when** the task is only cleaning pasted data or only a formula audit.
+>
+> **Also open** a second Excel guide only when the task names that second job.
+
 
 # Inputs-Calcs-Outputs Design
 

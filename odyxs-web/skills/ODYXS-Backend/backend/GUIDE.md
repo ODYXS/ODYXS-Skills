@@ -1,21 +1,15 @@
----
-name: ODYXS-Backend
-description: >
-  Backend conventions for the author's Cloudflare + Supabase projects: Revision Hub (Cloudflare
-  Pages Functions, D1 storage, Supabase Auth only) and the financial hub (Cloudflare Worker,
-  React/Vite, Supabase Postgres with RLS). Token checks, secrets, per-user data, real 404s,
-  robots and sitemap, guest-to-account merge. Use when building or changing API routes, functions,
-  auth, login, accounts, database tables, migrations, or client calls to the backend, and for
-  "connexion", "compte", "base de données", "fonction".
-metadata:
-  author: ODYXS
-  version: "2.0"
-license: MIT
----
+> Guide of `ODYXS-Backend`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task builds or changes an API route, function, auth, login, account, table, migration, RLS, D1, or a client call to the backend.
+>
+> **Skip when** the task is only a service worker, manifest, install prompt, or push notification.
+>
+> **Also open** `pwa/GUIDE.md` when the same change also touches install or notifications; `ODYXS-Security-Review` for the security checklist.
+
 
 # Cloudflare + Supabase
 
-Boundaries: secret scanning and wider security review follow `ODYXS-Security-Review`. Metadata quality follows `ODYXS-Launch` (seo); this skill owns the HTTP status and content type of robots, sitemap and 404.
+Boundaries: secret scanning and wider security review follow `ODYXS-Security-Review`. Metadata quality follows `ODYXS-Launch` (seo); this guide owns the HTTP status and content type of robots, sitemap and 404.
 
 ## First: identify the project
 | | Revision Hub (`revision-hub-source`) | Financial hub (`ODYXS/ODYXS`) |

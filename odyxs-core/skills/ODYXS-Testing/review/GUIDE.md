@@ -1,20 +1,15 @@
----
-name: ODYXS-Testing
-description: >
-  Closes the loop on a review or fix spec (.md): checks each requested item on the current build
-  (Shipped / Partial / Missing / Regressed), then turns every fixed item into a permanent
-  regression check and records it in a ledger. Use after applying a review, when asked "did the
-  fixes land", "check the new build", "verify the review", "make sure it doesn't come back",
-  "vérifie les corrections", or when the same issue appears in several review rounds.
-metadata:
-  author: ODYXS
-  version: "1.0"
-license: MIT
----
+> Guide of `ODYXS-Testing`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** a review or fix spec was applied and the task is to check that each item landed, or the user asks "did the fixes land", "vérifie les corrections", or to stop a regression from returning.
+>
+> **Skip when** this is the first review of a diff. That is `code/code-review/GUIDE.md`, and only when asked.
+>
+> **Also open** the guide that owns the check: testing, qa, overlays, or debugging.
+
 
 # Review loop
 
-Boundaries: `ODYXS-Testing` runs the browser checks, `ODYXS-Testing` (overlays) fixes floating UI, `ODYXS-Testing` runs the project's suites, `ODYXS-Testing` finds root causes. This skill decides what to check and records the result.
+Boundaries: `visual/qa/GUIDE.md` runs the browser checks, `visual/overlays/GUIDE.md` fixes floating UI, `code/testing/GUIDE.md` runs the project's suites, `code/debugging/GUIDE.md` finds root causes. This guide decides what to check and records the result.
 
 For a 3D or engineering review the verdicts and ledger work the same way; the guards are the engineering check scripts (`check_pipes.py`, `check_clash.py`, see `odyxs-engineering:ODYXS-Mechanical`).
 

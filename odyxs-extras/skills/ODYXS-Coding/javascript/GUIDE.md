@@ -1,21 +1,11 @@
----
-name: ODYXS-Coding
-description: >-
-  Modern JavaScript work: ES2023+ features, async patterns, ESM modules, Node.js APIs, Web Workers,
-  performance. Use to build or refactor a JavaScript or Node application, or debug async and module
-  problems. Not for routine edits that follow the project's own patterns (such as Revision Hub's
-  vanilla JS).
-license: MIT
-metadata:
-  author: https://github.com/Jeffallan
-  company: https://synergetic.solutions
-  version: "1.1.0"
-  domain: language
-  triggers: JavaScript, ES2023, async await, Node.js, vanilla JavaScript, Web Workers, Fetch API, browser API, module system
-  role: specialist
-  scope: implementation
-  output-format: code
----
+> Guide of `ODYXS-Coding`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task is a real JavaScript or Node design problem: async, ESM, modules, workers, or performance, and the project is not asking for a routine edit in its own pattern.
+>
+> **Skip when** the edit follows the project's existing pattern, including Revision Hub vanilla JS, or the task is a test run.
+>
+> **Also open** the framework guide only when the project is React, Next.js, or Vue.
+
 
 # JavaScript Pro
 

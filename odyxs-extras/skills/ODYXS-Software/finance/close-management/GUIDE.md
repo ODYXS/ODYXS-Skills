@@ -1,8 +1,11 @@
----
-name: close-management
-description: Manage the month-end close process with task sequencing, dependencies, and status tracking. Use when planning the close calendar, tracking close progress, identifying blockers, or sequencing close activities by day.
-user-invocable: false
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task is a month-end close calendar or checklist.
+>
+> **Skip when** the task is one reconciliation or one journal entry.
+>
+> **Review** a qualified person reviews the output. This guide is not accounting advice.
+
 
 # Close Management
 

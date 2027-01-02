@@ -1,20 +1,11 @@
----
-name: ODYXS-Coding
-description: >-
-  Python 3.11+ application work: type hints and mypy, async, error handling, packaging, pytest
-  suites. Use to build or refactor a Python application or library. Not for build scripts or a
-  project's own test runner (such as Revision Hub's build_site.py and tests/run_all.py).
-license: MIT
-metadata:
-  author: https://github.com/Jeffallan
-  company: https://synergetic.solutions
-  version: "1.1.0"
-  domain: language
-  triggers: Python development, type hints, async Python, pytest, mypy, dataclasses, Python best practices, Pythonic code
-  role: specialist
-  scope: implementation
-  output-format: code
----
+> Guide of `ODYXS-Coding`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task builds or refactors a Python 3.11+ application or library: typing, async, packaging, or error handling.
+>
+> **Skip when** the task is a project build script or its own test runner, including Revision Hub `build_site.py` and `tests/run_all.py`.
+>
+> **Also open** `ODYXS-Testing` when the Python change must be proven by tests.
+
 
 # Python Pro
 

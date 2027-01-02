@@ -1,8 +1,11 @@
----
-name: odyxs-refactor-safety
-description: Use for any refactor, rename, move, extract, split or cleanup that must not change behavior. Keywords: refactor, rename, move file, extract function, restructure, cleanup, dedupe, change signature. Requires tests before and after, small steps, a grep of all usages before renaming, and no behavior change.
-license: MIT
----
+> Guide of `ODYXS-Testing`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task is a refactor, rename, move, extract, split, or cleanup that must not change behavior.
+>
+> **Skip when** behavior must change. That is a feature or a bugfix, not a refactor.
+>
+> **Also open** `code/testing/GUIDE.md` for the baseline and the after run.
+
 
 # Refactor safety
 

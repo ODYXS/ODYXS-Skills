@@ -1,7 +1,11 @@
----
-name: revenue-build
-description: Builds a driver-based revenue forecast .xlsx with live formulas across separate drivers, build, and output tabs plus checks, rolling a customer or units schedule (beginning, adds, churn, ending) into revenue with Base/Bull/Bear scenario toggles. Use when someone needs a bottom-up revenue model, an ARR build, or a driver-based forecast for planning or a board deck. Do not trigger for editing an existing workbook through the Claude for Excel add-in.
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** revenue must be built bottom-up from drivers: customers, churn, volume, or price.
+>
+> **Skip when** the task is unit economics, a scenario switch, or a one-line growth rate with no drivers.
+>
+> **Also open** a second Excel guide only when the task names that second job.
+
 
 # Revenue Build (Driver-Based Forecast)
 

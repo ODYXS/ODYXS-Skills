@@ -1,20 +1,11 @@
----
-name: ODYXS-Coding
-description: >-
-  Advanced TypeScript: generics, conditional and mapped types, type guards, branded types,
-  discriminated unions, tRPC and monorepo typing. Use for a type-design problem or hard compiler
-  error. Not for routine .ts edits that follow the project's patterns.
-license: MIT
-metadata:
-  author: https://github.com/Jeffallan
-  company: https://synergetic.solutions
-  version: "1.1.0"
-  domain: language
-  triggers: TypeScript, generics, type safety, conditional types, mapped types, tRPC, tsconfig, type guards, discriminated unions
-  role: specialist
-  scope: implementation
-  output-format: code
----
+> Guide of `ODYXS-Coding`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task is a TypeScript type-design problem or a hard compiler error: generics, unions, guards, tRPC, or monorepo typing.
+>
+> **Skip when** the edit is a routine `.ts` change that follows the project's patterns.
+>
+> **Also open** `react/GUIDE.md` when the type problem is inside a React component API.
+
 
 # TypeScript Pro
 

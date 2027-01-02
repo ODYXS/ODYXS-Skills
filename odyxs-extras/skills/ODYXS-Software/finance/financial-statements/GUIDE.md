@@ -1,8 +1,11 @@
----
-name: financial-statements
-description: Generate financial statements (income statement, balance sheet, cash flow) with period-over-period comparison and variance analysis. Use when preparing a monthly or quarterly P&L, closing the books and need to flag material variances, comparing actuals to budget, building a financial summary for leadership review, or looking up GAAP presentation requirements and period-end adjustments.
-argument-hint: "<frequency> <period>"
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task prepares an income statement, balance sheet, or cash-flow statement, with flux analysis.
+>
+> **Skip when** the task is a bank reconciliation or a SOX sample.
+>
+> **Review** a qualified person reviews the output. This guide is not accounting advice.
+
 
 # /financial-statements
 

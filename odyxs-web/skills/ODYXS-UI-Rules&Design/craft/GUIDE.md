@@ -1,18 +1,11 @@
----
-name: ODYXS-UI-Rules&Design
-description: >
-  Numeric, code-checkable UI craft rules for alignment rails, optical vs
-  geometric centering, 4/8px spacing rhythm, concentric radii, hairline borders,
-  CSS subgrid, tabular-nums, text-wrap, 45-75ch measure and hit-target sizes
-  (24px WCAG AA, 44px Apple, 48dp Material). Use whenever you build or style UI,
-  write CSS, fix layout or alignment, review or audit frontend code, or when the
-  task mentions spacing, radius, polish, craft or AI-generated look. Also for
-  animations, transitions, motion, 60 FPS, jank, lag or "animation pas fluide".
-metadata:
-  author: ODYXS
-  version: "1.0"
-license: MIT
----
+> Guide of `ODYXS-UI-Rules&Design`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task builds, styles, or audits UI or CSS: spacing, rails, radii, hit targets, AI-looking UI, motion, or jank.
+>
+> **Skip when** the only task is a showcase landing concept with no layout numbers yet. Open landing first, then return here for the numbers.
+>
+> **Also open** `landing/GUIDE.md` only for a brand, portfolio, or storytelling page; `ODYXS-Testing` qa when the styled page must be checked.
+
 
 # UI Craft
 

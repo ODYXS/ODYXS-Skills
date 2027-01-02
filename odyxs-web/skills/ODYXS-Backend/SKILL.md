@@ -1,21 +1,23 @@
 ---
 name: ODYXS-Backend
 description: >-
-  Cloudflare + Supabase backend conventions and PWA/Web Push: API routes, auth, database, migrations, RLS, D1, service worker, manifest, notifications. Use for "connexion", "compte", "base de données", "fonction", "notifications", "installer l'app", "hors ligne", login or sw.js work. Not for wider security review (ODYXS-Security-Review) or data accuracy (ODYXS-Data).
+  Cloudflare and Supabase backend, plus PWA and Web Push. Open for API routes, auth, accounts, tables, migrations, RLS or D1; or for a service worker, manifest, install prompt, or notifications. Skip for a wider security review (ODYXS-Security-Review) and for chart or feed accuracy (ODYXS-Data).
 metadata:
   author: ODYXS
-  version: "3.0"
+  version: "3.1"
 license: MIT
 ---
 
 # Cloudflare, Supabase and PWA
 
-Read the guide for the task before you act; read more than one when the task spans them.
+This skill is the only trigger. A guide below does not trigger on its own. Open a guide only when its row matches. Open both only when the task matches both rows.
 
-| Task | Read |
+| Open this guide only when | Read |
 |---|---|
-| API routes, functions, auth, accounts, tables, migrations, client calls to the backend | `backend/GUIDE.md` |
-| Service worker, manifest, icons, install prompt, permission, push subscriptions and broadcasts | `pwa/GUIDE.md` |
+| The task builds or changes an API route, function, auth, login, account, table, migration, or client call to the backend | `backend/GUIDE.md` |
+| The task edits a service worker, manifest, icons, install prompt, notification permission, push subscription, or broadcast | `pwa/GUIDE.md` |
+
+Do not open `pwa/GUIDE.md` for a login or database change. Do not open `backend/GUIDE.md` for an install prompt that needs no API route.
 
 Paths inside a guide (`scripts/`, `references/`, `<this skill>`, `<skill>`) are relative to that part folder, not to this one.
 

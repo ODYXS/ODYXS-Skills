@@ -1,17 +1,19 @@
 ---
 name: ODYXS-Sound
 description: >-
-  Sound for videos from real recordings, never synthesized: sound effects placed on the exact frame, or a full licensed soundtrack with music, mix, master and credits. Use for "add sound effects", SFX, whoosh/click/typing sounds, sound design, music, score, licence check, "ajoute des bruitages", "bande son", "musique de la vidéo", "озвучь", "добавь звуки". Not for only judging audio (ODYXS-Testing).
+  Producing sound for a video from real recordings. Open sfx when the film needs sound effects only. Open soundtrack when the film needs music, a full mix, a licence check, or credits. Skip for only judging existing audio (ODYXS-Testing).
 ---
 
 # Sound
 
-Read the guide for the task before you act; read more than one when the task spans them.
+This skill is the only trigger. A guide below does not trigger on its own. Open a guide only when its row matches. Open both only when the film needs both effects and a full soundtrack.
 
-| Task | Read |
+| Open this guide only when | Read |
 |---|---|
-| Sound effects only, on a film that keeps its own music or voice, or an SFX-only film | `sfx/GUIDE.md` |
-| A whole soundtrack: music, foley, ambience, mix, master, music licence check, credits | `soundtrack/GUIDE.md` |
+| The film needs sound effects only, and keeps its own music or voice, or is an SFX-only film | `sfx/GUIDE.md` |
+| The film needs music, a score, a whole soundtrack, a music licence check, or credits | `soundtrack/GUIDE.md` |
+
+"Sound design" with no music opens `sfx/GUIDE.md`. "Bande son" or "musique de la vidéo" opens `soundtrack/GUIDE.md`.
 
 Paths inside a guide (`scripts/`, `references/`, `<this skill>`, `<skill>`) are relative to that part folder, not to this one.
 
