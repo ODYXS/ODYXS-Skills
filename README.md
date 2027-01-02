@@ -24,7 +24,7 @@ Install every pack: that is the intended setup. Each skill adds its description 
 
 **Names changed on 2027-01-01.** Every skill now starts with `odyxs-`: see [the map](docs/rename-2027-01.md). Coming from `skills-pack`: run `claude plugin uninstall skills-pack@odyxs-skills` first.
 
-`debugging-wizard`, `security-reviewer` and `test-master` overlapped `ODYXS-Security-Review` and `ODYXS-Testing`, and `revision-hub-design` duplicated `ODYXS-Architecture`. `ODYXS-Spec-Miner` and `ODYXS-Legacy-Modernizer` were archived as unused. All are kept in `archive/` and no pack loads them.
+`debugging-wizard`, `security-reviewer` and `test-master` overlapped `ODYXS-Security-Review` and `ODYXS-Testing`, and `revision-hub-design` duplicated `ODYXS-Architecture`. `ODYXS-Spec-Miner` and `ODYXS-Legacy-Modernizer` were archived as unused. They have been removed; git history keeps them.
 
 Some protocols (`ODYXS-Code-Style`, `ODYXS-Security-Review`, `ODYXS-Testing`) name conventions from one project; adapt them to yours.
 
