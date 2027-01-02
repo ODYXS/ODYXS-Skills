@@ -124,7 +124,7 @@ Loading a skill means the Skill tool in Claude Code, and reading its `SKILL.md` 
 **prompt-refiner**
 | Skill | Route when the request is about |
 |---|---|
-| `prompt-refiner:ODYXS-Prompt-Engineer` | designing prompts or system prompts for an LLM feature (Ask AI, grading), not for refining the author's own prompt |
+| `prompt-refiner:ODYXS-Prompt-Engineer` | brainstorming a new or vague idea before building ("brainstorm", "j'ai une idée");  designing prompts or system prompts for an LLM feature (Ask AI, grading), not for refining the author's own prompt |
 
 **odyxs-media**
 | Skill | Route when the request is about |

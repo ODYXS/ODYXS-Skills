@@ -68,3 +68,10 @@ The full width matrix belongs to `ODYXS-Testing`: run it before calling UI work 
 ## Done when
 - [ ] The edit matches the surrounding file's quotes, indent and naming.
 - [ ] Source edited, not build output. Build run if the project has one.
+
+## Before and during a change
+<!-- From karpathy-guidelines, MIT License; see NOTICE.md. -->
+- [ ] State your assumptions. Several readings of the request: present them, do not pick silently.
+- [ ] A simpler approach exists: say so before building the asked one.
+- [ ] Every changed line traces to the request. Unrelated dead code: mention it, do not delete it. Remove only the orphans your change created.
+- [ ] Turn the task into a check you can run, and loop until it passes.

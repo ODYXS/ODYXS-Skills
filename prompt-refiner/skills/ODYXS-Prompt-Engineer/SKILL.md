@@ -1,16 +1,17 @@
 ---
 name: ODYXS-Prompt-Engineer
 description: >-
-  Prompts, both kinds. Refine: rewrite the user's rough request (French, franglais, typos) into a precise English prompt and route it to skills, without doing the task; used by /refine and the prompt-refiner mod. Feature: write and evaluate prompts an application sends to a model (system prompts, structured output, few-shot, evals). Use for "/refine", "rewrite my prompt", "system prompt", "prompt engineering".
+  Prompts and ideas. Brainstorm: before building something new or vague, draw out what the user wants, compare approaches, get approval. Refine: rewrite a rough request into a precise English prompt without doing the task (/refine, prompt-refiner mod). Feature: write and test prompts an app sends to a model. Use for "brainstorm", "I have an idea", "j'ai une idée", "/refine", "system prompt".
 license: MIT
 metadata:
   author: ODYXS; feature guide by https://github.com/Jeffallan
 ---
 
-# Prompt engineering
+# Prompt engineering and brainstorming
 
 | Task | Read |
 |---|---|
+| Something new or vague to build: explore it before doing it | `brainstorm/GUIDE.md` |
 | Refine the user's own request into a better prompt (`/refine`) | `refine/GUIDE.md` |
 | Design, improve or test a prompt that an application sends to a model | `feature/GUIDE.md` |
 

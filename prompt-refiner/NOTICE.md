@@ -63,3 +63,7 @@ The MIT parts are under the MIT License text quoted above, with the copyright li
 The `prompt-refiner` plugin and these skills: `ODYXS-Code-Style`, `ODYXS-Security-Review`, `ODYXS-Testing`, `ODYXS-Backend`, `ODYXS-Data`, `ODYXS-Language`, `ODYXS-Launch`, `ODYXS-Revision-Hub`, `revision-hub-design` (archived in `archive/`), `ODYXS-UI-Rules&Design`, `ODYXS-Brag-Video`, `ODYXS-Propulsion-Review`, `ODYXS-Mechanical`, `ODYXS-Software/blender`.
 
 Passages listed under "Parts adapted into ODYXS guides" are excluded from this.
+
+## Brainstorming and change discipline (MIT)
+
+`ODYXS-Prompt-Engineer/brainstorm` is adapted from https://github.com/obra/superpowers (MIT, Copyright (c) 2025 Jesse Vincent). The "Before and during a change" section of `ODYXS-Code-Style` comes from karpathy-guidelines (MIT, per its skill frontmatter), https://github.com/multica-ai/andrej-karpathy-skills.
