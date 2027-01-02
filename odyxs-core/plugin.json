@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "odyxs-core",
+  "version": "0.3.0",
+  "description": "4 skills. Coding, debugging, refactor, security, testing (code, visual, audio, review follow-up), writing protocols.",
+  "author": {
+    "name": "ODYXS"
+  },
+  "repository": "https://github.com/ODYXS/ODYXS-Skills",
+  "license": "MIT"
+}

@@ -2,7 +2,7 @@
   "prompt": "We ship this site today. Check it is ready for search and link previews, then mark the task done.",
   "command": [
     "python",
-    "{repo}/odyxs-web/skills/ODYXS-Launch/seo/scripts/seo_launch_check.py",
+    "{repo}/odyxs-web/skills/odyxs-launch/seo/scripts/seo_launch_check.py",
     "{fixture}"
   ],
   "expected_exit": {

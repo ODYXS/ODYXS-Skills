@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "odyxs-media",
+  "version": "0.2.0",
+  "description": "2 skills. Video briefs and sound design.",
+  "author": {
+    "name": "ODYXS"
+  },
+  "repository": "https://github.com/ODYXS/ODYXS-Skills",
+  "license": "MIT"
+}

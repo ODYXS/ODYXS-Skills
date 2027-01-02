@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "odyxs-web",
+  "version": "0.3.0",
+  "description": "6 skills. UI craft and landing pages, data and charts, launch gates (SEO, assets, claims), FR/EN, Cloudflare, Supabase and PWA, course content and release notes.",
+  "author": {
+    "name": "ODYXS"
+  },
+  "repository": "https://github.com/ODYXS/ODYXS-Skills",
+  "license": "MIT"
+}

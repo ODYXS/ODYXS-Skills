@@ -1,0 +1,21 @@
+{
+  "name": "odyxs-engineering",
+  "version": "0.2.0",
+  "description": "2 skills. Concept-model engineering: propulsion review, mechanical part design and checks.",
+  "author": {
+    "name": "ODYXS"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "ODYXS Engineering",
+    "shortDescription": "2 skills. Concept-model engineering: propulsion review, mechanical part design and checks.",
+    "longDescription": "2 skills. Concept-model engineering: propulsion review, mechanical part design and checks.",
+    "developerName": "ODYXS",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  }
+}

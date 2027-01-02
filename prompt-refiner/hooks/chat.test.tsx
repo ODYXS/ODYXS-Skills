@@ -24,8 +24,8 @@ const stub = (on: On, setup: Setup = {}) => {
   const kv = new Map<string, unknown>()
   let now = 1_800_000_000_000
   const files: Record<string, string> = {
-    '/p/skills/ODYXS-Prompt-Engineer/refine/GUIDE.md': '---\nname: refine\n---\nBODY',
-    '/p/skills/ODYXS-Prompt-Engineer/refine/reference/glossary.md': 'GLOSSARY',
+    '/p/skills/odyxs-prompt-engineer/refine/GUIDE.md': '---\nname: refine\n---\nBODY',
+    '/p/skills/odyxs-prompt-engineer/refine/reference/glossary.md': 'GLOSSARY',
     ...setup.files,
   }
   for (const path of setup.missing ?? []) delete files[path]
@@ -176,7 +176,7 @@ for (const [name, answer, reason] of [
 }
 
 test('a missing skill file falls back to the original', async ($, on) => {
-  const { seen } = stub(on, { missing: ['/p/skills/ODYXS-Prompt-Engineer/refine/GUIDE.md'] })
+  const { seen } = stub(on, { missing: ['/p/skills/odyxs-prompt-engineer/refine/GUIDE.md'] })
   await submit($, ROUGH)
   expect(seen.landed).toEqual([ROUGH])
   expect(seen.requests.length).toBe(0)
@@ -368,7 +368,7 @@ test('every refine attempt is logged in stats, with the usage', async ($, on) =>
 })
 
 test('the engineering glossary is sent only for engineering prompts', async ($, on) => {
-  const { seen } = stub(on, { files: { '/p/skills/ODYXS-Prompt-Engineer/refine/reference/glossary-engineering.md': 'ENGINEERING' } })
+  const { seen } = stub(on, { files: { '/p/skills/odyxs-prompt-engineer/refine/reference/glossary-engineering.md': 'ENGINEERING' } })
   await submit($, PLAIN)
   await submit($, 'les tuyaux se chevauchent près de la turbopompe')
   expect(seen.requests[0]!.blocks.map(b => b.text)).not.toContain('ENGINEERING')

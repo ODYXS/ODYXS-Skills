@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "odyxs-extras",
+  "version": "0.2.0",
+  "description": "5 skills. Language and framework coding, software work (Excel, finance, Blender), MCP, graphify and ponytail.",
+  "author": {
+    "name": "ODYXS"
+  },
+  "repository": "https://github.com/ODYXS/ODYXS-Skills",
+  "license": "MIT"
+}
