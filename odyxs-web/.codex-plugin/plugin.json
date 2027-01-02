@@ -1,0 +1,21 @@
+{
+  "name": "odyxs-web",
+  "version": "0.3.0",
+  "description": "6 skills. UI craft and landing pages, data and charts, launch gates (SEO, assets, claims), FR/EN, Cloudflare, Supabase and PWA, course content and release notes.",
+  "author": {
+    "name": "ODYXS"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "ODYXS Web",
+    "shortDescription": "6 skills. UI craft and landing pages, data and charts, launch gates (SEO, assets, claims), FR/EN, Cloudflare, Supabase and PWA, course",
+    "longDescription": "6 skills. UI craft and landing pages, data and charts, launch gates (SEO, assets, claims), FR/EN, Cloudflare, Supabase and PWA, course content and release notes.",
+    "developerName": "ODYXS",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  }
+}

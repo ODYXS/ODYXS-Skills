@@ -1,0 +1,21 @@
+{
+  "name": "odyxs-media",
+  "version": "0.2.0",
+  "description": "2 skills. Video briefs and sound design.",
+  "author": {
+    "name": "ODYXS"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "ODYXS Media",
+    "shortDescription": "2 skills. Video briefs and sound design.",
+    "longDescription": "2 skills. Video briefs and sound design.",
+    "developerName": "ODYXS",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  }
+}

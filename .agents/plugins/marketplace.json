@@ -1,0 +1,80 @@
+{
+  "name": "odyxs-skills",
+  "interface": {
+    "displayName": "ODYXS Skills"
+  },
+  "plugins": [
+    {
+      "name": "odyxs-core",
+      "source": {
+        "source": "local",
+        "path": "./odyxs-core"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "odyxs-web",
+      "source": {
+        "source": "local",
+        "path": "./odyxs-web"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "odyxs-media",
+      "source": {
+        "source": "local",
+        "path": "./odyxs-media"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "odyxs-extras",
+      "source": {
+        "source": "local",
+        "path": "./odyxs-extras"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "odyxs-engineering",
+      "source": {
+        "source": "local",
+        "path": "./odyxs-engineering"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "prompt-refiner",
+      "source": {
+        "source": "local",
+        "path": "./prompt-refiner"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "odyxs-engineering",
+  "version": "0.2.0",
+  "description": "2 skills. Concept-model engineering: propulsion review, mechanical part design and checks.",
+  "author": {
+    "name": "ODYXS"
+  },
+  "repository": "https://github.com/ODYXS/ODYXS-Skills",
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "prompt-refiner",
+  "version": "0.4.0",
+  "description": "Rewrites each rough prompt into a precise one with a fast model call before the chat sees it, with an on/off switch and history.",
+  "author": {
+    "name": "ODYXS"
+  },
+  "repository": "https://github.com/ODYXS/ODYXS-Skills",
+  "license": "MIT"
+}

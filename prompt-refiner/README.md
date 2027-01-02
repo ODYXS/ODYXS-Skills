@@ -40,18 +40,18 @@ Context the model receives besides your prompt:
 /refine --for cursor <rough prompt>
 ```
 
-Unchanged. Returns the refined prompt in one code block and asks at most 3 questions if something essential is missing. `--for cursor|grok` gives a plain task prompt for that tool.
+Unchanged. Returns the refined prompt in one code block and asks at most 3 questions if something essential is missing. `--for cursor|grok|codex` gives a plain task prompt for that tool.
 
 ## Customize
 
-- Vocabulary: edit `skills/ODYXS-Prompt-Engineer/refine/reference/glossary.md` (term mappings from casual wording to expert terms). Engineering, 3D and render terms live in `glossary-engineering.md`, sent only when the prompt names that kind of work.
-- Design rule: `skills/ODYXS-Prompt-Engineer/refine/reference/odyxs-architecture.md` is a pointer to the ODYXS-Architecture skill, not a copy. Edit it to change which files and rules the refiner names.
-- Behavior: `skills/ODYXS-Prompt-Engineer/refine/GUIDE.md`. The mod uses it as the system prompt.
+- Vocabulary: edit `skills/odyxs-prompt-engineer/refine/reference/glossary.md` (term mappings from casual wording to expert terms). Engineering, 3D and render terms live in `glossary-engineering.md`, sent only when the prompt names that kind of work.
+- Design rule: `skills/odyxs-prompt-engineer/refine/reference/odyxs-architecture.md` is a pointer to the ODYXS-Architecture skill, not a copy. Edit it to change which files and rules the refiner names.
+- Behavior: `skills/odyxs-prompt-engineer/refine/GUIDE.md`. The mod uses it as the system prompt.
 
 ## Examples
 
-`skills/ODYXS-Prompt-Engineer/refine/reference/examples.md` holds the before and after pairs. They are checked by `node evals/check-examples.mjs` (add `--json` for machine output).
+`skills/odyxs-prompt-engineer/refine/reference/examples.md` holds the before and after pairs. They are checked by `node evals/check-examples.mjs` (add `--json` for machine output).
 
-## Cursor and Grok Build
+## Cursor, Grok Build and Codex
 
-Only the `ODYXS-Prompt-Engineer` skill runs there: `/ODYXS-Prompt-Engineer --for cursor <prompt>` or `--for grok`. The hook, the chip, model routing and `/refiner` are Claude Code only.
+Only the `odyxs-prompt-engineer` skill runs there: `/odyxs-prompt-engineer --for cursor <prompt>`, `--for grok`, or `--for codex`. In Codex, mention the skill as `$odyxs-prompt-engineer`. The hook, the chip, model routing and `/refiner` are Claude Code only.

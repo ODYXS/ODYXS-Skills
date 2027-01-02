@@ -1,0 +1,21 @@
+{
+  "name": "odyxs-extras",
+  "version": "0.2.0",
+  "description": "5 skills. Language and framework coding, software work (Excel, finance, Blender), MCP, graphify and ponytail.",
+  "author": {
+    "name": "ODYXS"
+  },
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "ODYXS Extras",
+    "shortDescription": "5 skills. Language and framework coding, software work (Excel, finance, Blender), MCP, graphify and ponytail.",
+    "longDescription": "5 skills. Language and framework coding, software work (Excel, finance, Blender), MCP, graphify and ponytail.",
+    "developerName": "ODYXS",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ]
+  }
+}
