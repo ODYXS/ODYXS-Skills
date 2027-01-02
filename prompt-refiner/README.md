@@ -22,7 +22,7 @@ A mod runs the refiner on every prompt you send.
 - Bypass: start with `raw:` (the prefix is removed, the rest is sent as is), or with `skip:` (sent as is, the prefix is kept on purpose so a project rule that reads `skip:` still works). Slash commands and prompts under 25 characters also bypass it.
 - On failure, or if it takes more than 60 s, your original prompt goes through unchanged.
 - Commands:
-  - `/refiner on` / `/refiner off`: enable or disable the mod.
+  - `/refiner on` / `/refiner off`: enable or disable the mod. A `/ODYXS` command also turns it on.
   - `/refiner last`: show the last refinement.
   - `/refiner original`: put the last original prompt back in the composer.
   - `/refiner copy`: copy the last refined prompt.

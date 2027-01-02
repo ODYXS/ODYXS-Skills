@@ -1,7 +1,7 @@
 ---
 name: ODYXS-Mechanical
 description: >-
-  Mechanical concept models: parts that are logical and assemblable, and script checks that pipes meet ports with no clashes. Use for "engineering-grade modelling", "flight-grade parts", "pièces détaillées", "qualité ingénierie", flanges, welds, bill of materials, "tuyaux qui ne sont pas connectés", "clash detection", "pièces qui flottent", gimbal range. Not for materials or renders (ODYXS-Blender) or web UI.
+  Mechanical concept models: parts that are logical and assemblable, and script checks that pipes meet ports with no clashes. Use for "engineering-grade modelling", "flight-grade parts", "pièces détaillées", "qualité ingénierie", flanges, welds, bill of materials, "tuyaux qui ne sont pas connectés", "clash detection", "pièces qui flottent", gimbal range. Not for materials or renders (ODYXS-Software) or web UI.
 metadata:
   author: ODYXS
   version: "2.0"

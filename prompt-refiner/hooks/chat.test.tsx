@@ -120,6 +120,14 @@ for (const [name, text, extra] of [
   })
 }
 
+test('/ODYXS turns the refiner back on', async ($, on) => {
+  const { seen } = stub(on)
+  await command($, 'off')
+  await submit($, '/ODYXS', { command: { name: 'ODYXS' } })
+  await submit($, ROUGH)
+  expect(seen.requests.length).toBe(1)
+})
+
 test('raw: is stripped and sent without a model call', async ($, on) => {
   const { seen } = stub(on)
   await submit($, `raw: ${ROUGH}`)

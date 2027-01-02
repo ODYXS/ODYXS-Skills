@@ -333,6 +333,8 @@ export const register: Register = on => {
 
   on('prompt.submit', async ($, e, next) => {
     const isUserTyped = e.origin.kind === 'composer' || e.origin.kind === 'bridge'
+    // /ODYXS loads the author's setup, which includes the refiner
+    if (isUserTyped && e.command?.name === 'ODYXS') await $.store.set('enabled', true)
     if (e.command || e.isMeta || !isUserTyped || !(await isOn($))) return next(e)
     const text = e.text.trim()
     if (/^raw:/i.test(text)) {
