@@ -5,7 +5,7 @@ description: >
   the specs, a plausible manufacturing method, joints that could exist, assemblable, with a spec
   card. Use for "engineering-grade modelling", "make the parts realistic / flight-grade", "pièces
   détaillées", "qualité ingénierie", "chaque pièce doit être logique", weldability, flanges, spec
-  cards, bill of materials, assembly order. Not for materials look and lighting (ODYXS-Blender, render),
+  cards, bill of materials, assembly order. Not for materials look and lighting (`ODYXS-Software`, `blender/render`),
   not for web UI.
 metadata:
   author: ODYXS
