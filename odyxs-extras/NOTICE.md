@@ -38,6 +38,10 @@ Copyright remains with the respective authors.
 
 `ODYXS-Software/excel` holds skills from https://github.com/andreworia/claude-excel-skills, MIT License; the licence text is in `excel/LICENSE`.
 
+## Finance guides (Apache-2.0)
+
+`ODYXS-Software/finance` holds skills from Anthropic's finance plugin, https://github.com/anthropics/knowledge-work-plugins, Apache License 2.0; see `finance/LICENSE` and `finance/CHANGES.md`.
+
 ## Work by ODYXS (MIT, see `LICENSE`)
 
-The `prompt-refiner` plugin and these skills: `ODYXS-Code-Style`, `ODYXS-Security-Review`, `ODYXS-Testing`, `ODYXS-Backend`, `ODYXS-Data`, `ODYXS-Language`, `ODYXS-Launch`, `ODYXS-Revision-Hub`, `revision-hub-design` (archived in `archive/`), `ODYXS-UI-Rules&Design`, `ODYXS-Brag-Video`, `ODYXS-Propulsion-Review`, `ODYXS-Mechanical`, `ODYXS-Blender`.
+The `prompt-refiner` plugin and these skills: `ODYXS-Code-Style`, `ODYXS-Security-Review`, `ODYXS-Testing`, `ODYXS-Backend`, `ODYXS-Data`, `ODYXS-Language`, `ODYXS-Launch`, `ODYXS-Revision-Hub`, `revision-hub-design` (archived in `archive/`), `ODYXS-UI-Rules&Design`, `ODYXS-Brag-Video`, `ODYXS-Propulsion-Review`, `ODYXS-Mechanical`, `ODYXS-Software/blender`.

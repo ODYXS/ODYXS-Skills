@@ -14,7 +14,7 @@ license: MIT
 
 # Blender engineering build
 
-Gates, build order, rigs and ignition controller: `references/gates.md`. Terms: `../../../references/engineering-glossary.md`. Read `../../../references/lessons.md` before step 1.
+Gates, build order, rigs and ignition controller: `references/gates.md`. Terms: `../shared/engineering-glossary.md`. Read `../shared/lessons.md` before step 1.
 
 ## Start
 1. Drive Blender through Blender MCP if installed, else `blender --background --python <script>`. Target 4.2 LTS or newer and run the scripts on that version before claiming it. Say which instance holds the model and open the saved file. If the app redirects `%APPDATA%`, load add-ons by script from the project folder.

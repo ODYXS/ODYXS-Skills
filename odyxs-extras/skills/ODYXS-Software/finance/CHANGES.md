@@ -1,0 +1,1 @@
+Copied from the `finance` plugin of https://github.com/anthropics/knowledge-work-plugins (Apache-2.0). Changes: each `SKILL.md` renamed to `GUIDE.md`, and the link to `CONNECTORS.md` adjusted to the new layout.

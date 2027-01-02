@@ -1,13 +1,34 @@
 ---
 name: ODYXS-Software
 description: >-
-  Working in desktop software files, starting with Excel: plan and structure financial models, revenue builds, unit economics, assumptions, scenarios, sensitivity and tornado, pivot tables, data cleaning, formula audit, summary tabs. Use for "Excel", ".xlsx", "financial model", "modèle financier", "tableau croisé", "scénarios", "sensibilité". Not for web charts (ODYXS-Data).
+  Work in desktop software: Excel financial models (revenue, unit economics, scenarios, sensitivity, pivots, data cleaning, formula audit), finance and accounting close work (statements, variance, reconciliation, journal entries, audit, SOX), and Blender 3D rebuild and photoreal renders. Use for "Excel", "modèle financier", "clôture", "rapprochement", "reconstruis dans Blender", "rendu réaliste". Not for web charts (ODYXS-Data).
 license: MIT
 metadata:
   author: ODYXS; Excel guides by https://github.com/andreworia/claude-excel-skills
 ---
 
 # Software
+
+Paths inside a guide are relative to that guide's folder.
+
+## Blender
+
+Read `blender/GUIDE.md`: it routes to the build and render guides. Geometry checks come from `ODYXS-Mechanical` (`odyxs-engineering` pack).
+
+## Finance and accounting
+
+| Task | Read |
+|---|---|
+| Income statement, balance sheet, cash flow, with flux analysis | `finance/financial-statements/GUIDE.md` |
+| Explain budget or period variances, waterfalls | `finance/variance-analysis/GUIDE.md` |
+| Reconcile accounts: GL to bank or subledger | `finance/reconciliation/GUIDE.md` |
+| Prepare a journal entry | `finance/journal-entry/GUIDE.md` |
+| Journal entries with support and review checks | `finance/journal-entry-prep/GUIDE.md` |
+| Month-end close calendar and checklist | `finance/close-management/GUIDE.md` |
+| Audit testing, samples, workpapers | `finance/audit-support/GUIDE.md` |
+| SOX control testing | `finance/sox-testing/GUIDE.md` |
+
+Apache-2.0, from Anthropic's finance plugin: see `finance/LICENSE` and `finance/CHANGES.md`. Not professional accounting advice: a qualified person reviews the output.
 
 ## Excel
 

@@ -1,6 +1,6 @@
 # ODYXS-Skills
 
-20 agent skills in five packs, for Claude Code, Cursor and Grok Build. The agent loads a skill by itself when its description matches the task. With `ODYXS-Prompt-Engineer` (in the `prompt-refiner` plugin) and `ODYXS-Architecture` (installed separately), that makes 22 usable skills. 6 more are archived.
+19 agent skills in five packs, for Claude Code, Cursor and Grok Build. The agent loads a skill by itself when its description matches the task. With `ODYXS-Prompt-Engineer` (in the `prompt-refiner` plugin) and `ODYXS-Architecture` (installed separately), that makes 21 usable skills. 6 more are archived.
 
 ## Install
 
@@ -63,9 +63,9 @@ Some protocols (`ODYXS-Code-Style`, `ODYXS-Security-Review`, `ODYXS-Testing`) na
 | `ODYXS-Coding` | MIT | JavaScript, TypeScript, Python, React, Next.js and Vue, one guide each. |
 | `ODYXS-MCP` | MIT | Use when building, debugging, or extending MCP servers or clients that connect AI systems with external tools and data sources. |
 | `ODYXS-Ponytail` | MIT | Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. |
-| `ODYXS-Software` | MIT | Excel financial models: structure, revenue, scenarios, sensitivity, pivots, cleaning, formula audit. |
+| `ODYXS-Software` | MIT, Apache-2.0 | Excel financial models, finance and accounting close work, Blender rebuild and renders. |
 
-## Engineering: `odyxs-engineering` (3)
+## Engineering: `odyxs-engineering` (2)
 
 For concept models built for visualisation (engines, mechanical assemblies). Nothing here is a design to build or fire. Install it only where you model.
 
@@ -73,7 +73,6 @@ For concept models built for visualisation (engines, mechanical assemblies). Not
 |---|---|---|
 | `ODYXS-Propulsion-Review` | MIT | Specs from the built model, physics checks with calculations shown, P&ID and sequences. |
 | `ODYXS-Mechanical` | MIT | Logical, assemblable parts with spec cards, and scripts that check ports, pipes, clashes, clearance, gimbal range and floating parts. |
-| `ODYXS-Blender` | MIT | Gated parametric rebuild in Blender, hardware materials, lighting, methalox ignition and proof shots. |
 
 ## Licenses
 

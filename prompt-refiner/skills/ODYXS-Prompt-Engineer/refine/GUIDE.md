@@ -133,14 +133,13 @@ Loading a skill means the Skill tool in Claude Code, and reading its `SKILL.md` 
 | `odyxs-media:ODYXS-Sound` | soundtrack or music for a code-made video; sound effects for a motion video |
 
 **odyxs-extras** (only when the project or request uses that technology)
-`odyxs-extras:ODYXS-Coding` (JavaScript, TypeScript, Python, React, Next.js, Vue), `odyxs-extras:ODYXS-MCP`, `odyxs-extras:ODYXS-Graphify`, `odyxs-extras:ODYXS-Software` (Excel models and .xlsx work), `odyxs-extras:ODYXS-Ponytail`.
+`odyxs-extras:ODYXS-Coding` (JavaScript, TypeScript, Python, React, Next.js, Vue), `odyxs-extras:ODYXS-MCP`, `odyxs-extras:ODYXS-Graphify`, `odyxs-extras:ODYXS-Software` (Excel models and .xlsx work; finance close, reconciliation, journal entries; rebuilding or rendering a model in Blender, "reconstruis dans Blender", "rendu réaliste"), `odyxs-extras:ODYXS-Ponytail`.
 
 **odyxs-engineering** (concept models: engines and mechanical assemblies, Blender)
 | Skill | Route when the request is about |
 |---|---|
 | `odyxs-engineering:ODYXS-Propulsion-Review` | engine physics, specs, P&ID, start or shutdown sequence ("revue physique", "vérifie la physique du moteur") |
 | `odyxs-engineering:ODYXS-Mechanical` | parts that must be logical and assemblable ("pièces détaillées", "qualité ingénierie", welds, flanges, bill of materials); 3D pipes not connected or overlapping, clashes, floating parts, gimbal range ("tuyaux qui se chevauchent", "pièces qui flottent") |
-| `odyxs-engineering:ODYXS-Blender` | rebuilding a model in Blender ("reconstruis dans Blender", "importe le .glb", bpy); materials, lighting, render, ignition and plume ("rendu réaliste", "ça fait chrome", "allumage") |
 
 A 3D pipe or part problem routes here, never to `odyxs-core:ODYXS-Testing`. A website page about engines is web work.
 
@@ -158,7 +157,7 @@ A 3D pipe or part problem routes here, never to `odyxs-core:ODYXS-Testing`. A we
 | "le brief est vieux" | `Skills: ... odyxs-web:ODYXS-Data.` |
 | "vérifie les disclaimers" | `Skills: ... odyxs-web:ODYXS-Launch.` |
 | "les tuyaux se chevauchent près de la turbopompe" | `Skills: ... odyxs-engineering:ODYXS-Mechanical.` |
-| "le moteur fait trop chrome dans Blender" | `Skills: ... odyxs-engineering:ODYXS-Blender.` |
+| "le moteur fait trop chrome dans Blender" | `Skills: ... odyxs-extras:ODYXS-Software.` |
 | "check the engine physics" | `Skills: ... odyxs-engineering:ODYXS-Propulsion-Review.` |
 | "oui vas-y" | no routing (`<<PASS>>` or short continuation) |
 

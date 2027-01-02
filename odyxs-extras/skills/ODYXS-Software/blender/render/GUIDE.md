@@ -32,7 +32,7 @@ Report the score with the render.
 ## References
 - Materials, welds, fasteners, markings, lighting, camera: `references/hardware-realism.md`.
 - Ignition, plume, animation, compositing: `references/ignition.md`.
-- Terms: `../../../references/engineering-glossary.md`. Traps: `../../../references/lessons.md`.
+- Terms: `../shared/engineering-glossary.md`. Traps: `../shared/lessons.md`.
 
 ## Rules
 - Suspect geometry before textures when something looks like a sticker or floats.

@@ -23,12 +23,12 @@
     {
       "name": "odyxs-extras",
       "source": "./odyxs-extras",
-      "description": "5 skills. Language and framework coding, Excel software, MCP, graphify and ponytail."
+      "description": "5 skills. Language and framework coding, software work (Excel, finance, Blender), MCP, graphify and ponytail."
     },
     {
       "name": "odyxs-engineering",
       "source": "./odyxs-engineering",
-      "description": "3 skills. Concept-model engineering: propulsion review, mechanical part design and checks, Blender build and render."
+      "description": "2 skills. Concept-model engineering: propulsion review, mechanical part design and checks."
     },
     {
       "name": "prompt-refiner",

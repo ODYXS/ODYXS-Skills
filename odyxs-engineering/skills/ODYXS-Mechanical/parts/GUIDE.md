@@ -37,7 +37,7 @@ Read `../../../references/engineering-glossary.md` for terms and `../../../refer
 `sizing.md` updates, spec cards, bill of materials, assembly order, list of illogical parts fixed.
 
 ## Defers to
-`ODYXS-Propulsion-Review` (specs and sizing inputs), `ODYXS-Blender` (build: how to model it). If one is not installed, continue and say what was not checked.
+`ODYXS-Propulsion-Review` (specs and sizing inputs), `ODYXS-Software` (`blender/`) (build: how to model it). If one is not installed, continue and say what was not checked.
 
 ## Does not redo
 Physics balance, clash checks, materials look.

@@ -55,7 +55,7 @@ Both exit 1 on failure. Conventions the model must follow:
 Limits: clearance is measured from mesh vertices (keep lines and nearby parts finely subdivided); enclosed or flush penetrations are caught only on closed meshes and only by check_clash.py; NURBS splines are rejected. Check close-up renders too.
 
 ## Report
-`pipe | start port | end port | diameter | fluid | length | min clearance | pass/fail`, then the clash list with both names, location, depth where measurable, and fix. Close-up renders of key joints go to `ODYXS-Blender` (render), which checks the shot shows the joint.
+`pipe | start port | end port | diameter | fluid | length | min clearance | pass/fail`, then the clash list with both names, location, depth where measurable, and fix. Close-up renders of key joints go to `ODYXS-Software` (`blender/`) (render), which checks the shot shows the joint.
 
 ## Defers to
 `ODYXS-Propulsion-Review` (the P&ID). `odyxs-core:ODYXS-Testing` for a defect that survives two fixes.
