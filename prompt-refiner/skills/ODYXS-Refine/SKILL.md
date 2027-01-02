@@ -131,7 +131,7 @@ Loading a skill means the Skill tool in Claude Code, and reading its `SKILL.md` 
 | `odyxs-media:ODYXS-Sound` | soundtrack or music for a code-made video; sound effects for a motion video |
 
 **odyxs-extras** (only when the project or request uses that technology)
-`odyxs-extras:ODYXS-Code-Review`, `odyxs-extras:ODYXS-Coding` (JavaScript, TypeScript, Python, React, Next.js, Vue), `odyxs-extras:ODYXS-MCP`, `odyxs-extras:ODYXS-Spec-Miner`, `odyxs-extras:ODYXS-Legacy-Modernizer`, `odyxs-extras:ODYXS-Graphify`, `odyxs-extras:ODYXS-Ponytail`.
+`odyxs-extras:ODYXS-Code-Review`, `odyxs-extras:ODYXS-Coding` (JavaScript, TypeScript, Python, React, Next.js, Vue), `odyxs-extras:ODYXS-MCP`, `odyxs-extras:ODYXS-Graphify`, `odyxs-extras:ODYXS-Ponytail`.
 
 **odyxs-engineering** (concept models: engines and mechanical assemblies, Blender)
 | Skill | Route when the request is about |

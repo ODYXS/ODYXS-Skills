@@ -1,6 +1,6 @@
 # ODYXS-Skills
 
-25 agent skills in five packs, for Claude Code, Cursor and Grok Build. The agent loads a skill by itself when its description matches the task. With `ODYXS-Refine` (in the `prompt-refiner` plugin) and `ODYXS-Architecture` (installed separately), that makes 27 usable skills. 4 more are archived.
+23 agent skills in five packs, for Claude Code, Cursor and Grok Build. The agent loads a skill by itself when its description matches the task. With `ODYXS-Refine` (in the `prompt-refiner` plugin) and `ODYXS-Architecture` (installed separately), that makes 25 usable skills. 6 more are archived.
 
 ## Install
 
@@ -24,7 +24,7 @@ Install every pack: that is the intended setup. Each skill adds its description 
 
 **Names changed on 2027-01-01.** Every skill now starts with `odyxs-`: see [the map](docs/rename-2027-01.md). Coming from `skills-pack`: run `claude plugin uninstall skills-pack@odyxs-skills` first.
 
-`debugging-wizard`, `security-reviewer` and `test-master` overlapped `ODYXS-Debugging`, `ODYXS-Security-Review` and `ODYXS-Testing`, and `revision-hub-design` duplicated `ODYXS-Architecture`. All four are kept in `archive/` and no pack loads them.
+`debugging-wizard`, `security-reviewer` and `test-master` overlapped `ODYXS-Debugging`, `ODYXS-Security-Review` and `ODYXS-Testing`, and `revision-hub-design` duplicated `ODYXS-Architecture`. `ODYXS-Spec-Miner` and `ODYXS-Legacy-Modernizer` were archived as unused. All are kept in `archive/` and no pack loads them.
 
 Some protocols (`ODYXS-Code-Style`, `ODYXS-Debugging`, `ODYXS-Security-Review`, `ODYXS-Testing`) name conventions from one project; adapt them to yours.
 
@@ -58,17 +58,15 @@ Some protocols (`ODYXS-Code-Style`, `ODYXS-Debugging`, `ODYXS-Security-Review`, 
 | `ODYXS-Brag-Video` | MIT | Writes a 15-30 second shot list for a product launch video (hook, live UI, feature, call to action) with timestamps, on-screen text... |
 | `ODYXS-Sound` | not stated | Sound for videos from real licensed recordings, never synthesized: effects placed on the exact frame, or a full soundtrack with mix, master and credits. |
 
-## Extras: `odyxs-extras` (7)
+## Extras: `odyxs-extras` (5)
 
 | Skill | License | What it is for |
 |---|---|---|
 | `ODYXS-Code-Review` | MIT | Use only when asked to review a pull request or a diff. |
 | `ODYXS-Graphify` | not stated | Use when asked to map, graph or explore a codebase, or when graphify-out/ exists and the question is about structure. |
 | `ODYXS-Coding` | MIT | JavaScript, TypeScript, Python, React, Next.js and Vue, one guide each. |
-| `ODYXS-Legacy-Modernizer` | MIT | Designs incremental migration strategies, identifies service boundaries, produces dependency maps and migration roadmaps, and generates... |
 | `ODYXS-MCP` | MIT | Use when building, debugging, or extending MCP servers or clients that connect AI systems with external tools and data sources. |
 | `ODYXS-Ponytail` | MIT | Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. |
-| `ODYXS-Spec-Miner` | MIT | Reverse-engineering specialist that extracts specifications from existing codebases. |
 
 ## Engineering: `odyxs-engineering` (3)
 
