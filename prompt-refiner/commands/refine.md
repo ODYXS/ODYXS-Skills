@@ -3,7 +3,7 @@ description: Rewrite a rough prompt into a precise professional English prompt, 
 argument-hint: "[--for cursor|grok] <rough prompt>"
 ---
 
-Use the `ODYXS-Prompt-Engineer` skill (`refine/GUIDE.md`) in MANUAL mode on this input:
+Use the `odyxs-prompt-engineer` skill (`refine/GUIDE.md`) in MANUAL mode on this input:
 
 $ARGUMENTS
 
