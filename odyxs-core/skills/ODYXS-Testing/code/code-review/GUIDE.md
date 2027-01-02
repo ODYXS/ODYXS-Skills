@@ -1,19 +1,11 @@
----
-name: ODYXS-Testing
-description: Use only when asked to review a pull request or a diff. Finds bugs, security vulnerabilities (SQL injection, XSS, insecure deserialization), code smells, N+1 queries, naming issues and architectural concerns, then gives a prioritized review report. Security findings follow `ODYXS-Security-Review`.
-license: MIT
-allowed-tools: Read Grep Glob
-metadata:
-  author: https://github.com/Jeffallan
-  company: https://synergetic.solutions
-  version: "1.1.0"
-  domain: quality
-  triggers: code review, PR review, pull request, review diff
-  role: specialist
-  scope: review
-  output-format: report
-  related-skills: ODYXS-Security-Review, ODYXS-Testing
----
+> Guide of `ODYXS-Testing`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the user explicitly asked to review a pull request or a diff.
+>
+> **Skip when** nobody asked for a review. Do not open this guide because a change was made.
+>
+> **Also open** `ODYXS-Security-Review` when the diff touches auth, secrets, input, or an endpoint.
+
 
 # Code Reviewer
 

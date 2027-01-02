@@ -1,8 +1,11 @@
----
-name: variance-analysis
-description: Decompose financial variances into drivers with narrative explanations and waterfall analysis. Use when analyzing budget vs. actual, period-over-period changes, revenue or expense variances, or preparing variance commentary for leadership.
-argument-hint: "<line item> <period> vs <comparison>"
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task explains a budget or period variance, including a waterfall.
+>
+> **Skip when** the task is producing the statements themselves.
+>
+> **Review** a qualified person reviews the output. This guide is not accounting advice.
+
 
 # Variance Analysis
 

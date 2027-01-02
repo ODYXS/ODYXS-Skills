@@ -1,8 +1,11 @@
----
-name: ODYXS-Testing
-description: Use when something is broken, failing, throwing, flaky or behaving differently than expected: bug, error, stack trace, failing test, regression, "does not work", crash. Enforces reproduce, isolate, fix, verify, and requires a failing test or repro before any fix.
-license: MIT
----
+> Guide of `ODYXS-Testing`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** something is broken, failing, throwing, flaky, crashing, or behaving differently than expected, including "ça marche pas".
+>
+> **Skip when** the task is a planned refactor, a review nobody asked for, or a new feature with no failure.
+>
+> **Also open** `code/testing/GUIDE.md` before claiming the fix is verified.
+
 
 # Debugging protocol
 

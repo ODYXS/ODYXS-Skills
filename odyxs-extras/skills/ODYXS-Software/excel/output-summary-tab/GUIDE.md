@@ -1,7 +1,11 @@
----
-name: output-summary-tab
-description: Designs the executive summary tab of an Excel model with KPI tiles, a narrative block, a sensitivity summary, and an assumption log, formatted for print or screenshot use in a board pack.
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** a finished model needs an executive summary tab with KPI tiles.
+>
+> **Skip when** the model is not yet built.
+>
+> **Also open** a second Excel guide only when the task names that second job.
+
 
 # Output Summary Tab
 

@@ -1,21 +1,23 @@
 ---
 name: ODYXS-UI-Rules&Design
 description: >-
-  UI craft and showcase landing pages: spacing, alignment, radii, hit targets, motion, AI-looking UI, brand or portfolio pages. Use when building, styling, auditing or polishing UI and CSS, or for "polish", "animation pas fluide", "jank", "page vitrine", "site immersif", "landing". Landing part is not for dashboards, app screens or the ODYXS liquid-glass style (ODYXS-Architecture).
+  UI craft numbers, and showcase landing pages. Open craft when building, styling, or auditing UI or CSS, including spacing, radii, hit targets, and motion. Open landing only for a brand, product, restaurant, portfolio, or storytelling page. Skip landing for dashboards, app screens, and the ODYXS liquid-glass style.
 metadata:
   author: ODYXS
-  version: "3.0"
+  version: "3.1"
 license: MIT
 ---
 
 # UI craft
 
-Read the guide for the task before you act; read more than one when the task spans them.
+This skill is the only trigger. A guide below does not trigger on its own. Open a guide only when its row matches.
 
-| Task | Read |
+| Open this guide only when | Read |
 |---|---|
-| Build, style or audit any UI: spacing, rails, radii, hit targets, AI slop, motion and jank | `craft/GUIDE.md` |
-| Design or redesign a brand, product, restaurant, portfolio or storytelling page (then `craft` for the numbers) | `landing/GUIDE.md` |
+| The task builds, styles, or audits UI or CSS: spacing, rails, radii, hit targets, AI-looking UI, motion, or jank | `craft/GUIDE.md` |
+| The task designs or redesigns a brand, product, restaurant, portfolio, or storytelling page | `landing/GUIDE.md` |
+
+A landing page also opens `craft/GUIDE.md` for the numbers. A dashboard or app screen opens `craft/GUIDE.md` only, never `landing/GUIDE.md`. If the request says "in the ODYXS style", "with my design", or "Revision Hub style", ODYXS-Architecture wins and `landing/GUIDE.md` stays closed.
 
 Paths inside a guide (`scripts/`, `references/`, `<this skill>`, `<skill>`) are relative to that part folder, not to this one.
 

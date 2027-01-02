@@ -1,11 +1,11 @@
----
-name: ODYXS-Testing
-description: >-
-  Listens, measures and compares audio you cannot hear: pick a sound from candidates, find the
-  cleanest moment, check real vs synthesized, review a mix or a video's audio (timing, sync,
-  loudness), A/B a change. Use before saying how audio sounds, and for "écoute", "compare these
-  sounds", LUFS, true peak. Not for producing a soundtrack (ODYXS-Sound).
----
+> Guide of `ODYXS-Testing`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task is to listen, measure, compare, or critique sound or a video's audio, including LUFS, true peak, "écoute", or before saying how audio sounds.
+>
+> **Skip when** the task is to produce sound effects or a soundtrack. That is `ODYXS-Sound`.
+>
+> **Also open** `ODYXS-Sound` when the measured audio must then be rebuilt.
+
 
 # earshot: ears for an agent
 

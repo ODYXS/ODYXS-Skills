@@ -1,21 +1,11 @@
----
-name: ODYXS-Testing
-description: >-
-  Playwright Test suites (@playwright/test): fixtures, page objects, reporters, API mocking, visual
-  regression, flaky tests, CI. Use to write or fix an E2E suite. Not for a project's own Python
-  browser tests, and not for viewport QA of a page (ODYXS-Testing).
-license: MIT
-metadata:
-  author: https://github.com/Jeffallan
-  company: https://synergetic.solutions
-  version: "1.1.0"
-  domain: quality
-  triggers: Playwright, E2E test, end-to-end, browser testing, automation, UI testing, visual testing
-  role: specialist
-  scope: testing
-  output-format: code
-  related-skills: ODYXS-Testing, ODYXS-Coding
----
+> Guide of `ODYXS-Testing`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task is to write, fix, or run a Playwright Test suite (`@playwright/test`): fixtures, reporters, flaky E2E tests, or CI.
+>
+> **Skip when** the project uses its own Python browser tests, or the task is a one-off viewport check of a page.
+>
+> **Also open** `visual/qa/GUIDE.md` when the page itself must be checked across viewports.
+
 
 # Playwright Expert
 

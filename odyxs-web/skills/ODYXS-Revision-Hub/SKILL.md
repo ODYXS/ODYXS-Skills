@@ -1,7 +1,7 @@
 ---
 name: ODYXS-Revision-Hub
 description: >-
-  Content and releases: turns course notes or PDFs into Revision Hub chapters, MCQs and cheat sheets, and writes release notes from git history for Revision Hub or the Financial Hub /updates page. Use for "ajoute un chapitre", "nouveau cours", "QCM", "fiche", "patch notes", "notes de version", "changelog", "What's new".
+  Revision Hub course content, or release notes for Revision Hub or the Financial Hub updates page. Open for a chapter, MCQ, fiche, or course built from notes; or for patch notes written from git history. Skip for UI styling and for tests.
 license: MIT
 metadata:
   author: ODYXS
@@ -9,10 +9,12 @@ metadata:
 
 # Revision Hub
 
-| Task | Read |
+This skill is the only trigger. A guide below does not trigger on its own. Open a guide only when its row matches.
+
+| Open this guide only when | Read |
 |---|---|
-| Add or update a course, chapter, session, question bank or cheat sheet | `study-content/GUIDE.md` |
-| Release notes, changelog, Updates page (Revision Hub and Financial Hub) | `patch-notes/GUIDE.md` |
+| The task adds or updates a course, chapter, session, question bank, or cheat sheet | `study-content/GUIDE.md` |
+| The task writes release notes, a changelog, or the Updates page | `patch-notes/GUIDE.md` |
 
 Paths inside a guide are relative to that guide's folder.
 

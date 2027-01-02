@@ -1,19 +1,15 @@
----
-name: odyxs-overlay-guard
-description: >-
-  Rules and a hit-test script so floating UI never collides, traps focus, blocks clicks or hides
-  content. Use for modals, toasts, cookie banner, prompts, docks, drawers, sheets, panels, sticky
-  bars, or "can't click", "behind the dock", "ça passe derrière", "ça décale", "ça cache",
-  "superposé". Not for 3D model geometry.
-metadata:
-  author: ODYXS
-  version: "3.0"
-license: MIT
----
+> Guide of `ODYXS-Testing`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task touches a modal, dialog, toast, cookie banner, prompt, dock, drawer, sheet, panel, or sticky bar, or the complaint is overlap, a dead click, trapped focus, "can't click", "behind the dock", or "ça cache".
+>
+> **Skip when** the task is 3D geometry clash, or a page with no floating UI.
+>
+> **Also open** `visual/qa/GUIDE.md` when the collision must be checked across viewports.
+
 
 # Overlay guard
 
-Boundaries: `../qa/GUIDE.md` detects collisions across viewports; this skill decides the fix. Visual styling of glass surfaces follows ODYXS-Architecture.
+Boundaries: `../qa/GUIDE.md` detects collisions across viewports; this guide decides the fix. Visual styling of glass surfaces follows ODYXS-Architecture.
 
 ## The real z-index scale (use it, do not invent one)
 From ODYXS-Architecture `assets/kit/tokens.css`:

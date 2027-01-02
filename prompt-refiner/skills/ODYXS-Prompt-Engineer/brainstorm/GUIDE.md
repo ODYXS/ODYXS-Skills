@@ -1,5 +1,13 @@
 <!-- Adapted and shortened from the brainstorming skill of obra/superpowers, MIT License, Copyright (c) 2025 Jesse Vincent. See NOTICE.md. -->
 
+> Guide of `ODYXS-Prompt-Engineer`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the user wants something new or vague built, and the request does not already say what to make.
+>
+> **Skip when** the user already asked for a defined task, asked for `/refine`, or asked for a prompt an app sends to a model.
+>
+> **If they skip** the questions, state the choices you are making, then do the work.
+
 # Brainstorm
 
 Find out what the author wants, and why, before anything gets built.

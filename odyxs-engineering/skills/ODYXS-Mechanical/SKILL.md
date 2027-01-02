@@ -1,21 +1,23 @@
 ---
 name: ODYXS-Mechanical
 description: >-
-  Mechanical concept models: parts that are logical and assemblable, and script checks that pipes meet ports with no clashes. Use for "engineering-grade modelling", "flight-grade parts", "pièces détaillées", "qualité ingénierie", flanges, welds, bill of materials, "tuyaux qui ne sont pas connectés", "clash detection", "pièces qui flottent", gimbal range. Not for materials or renders (ODYXS-Software) or web UI.
+  Mechanical concept models. Open parts when designing or fixing parts, joints, assembly, or a bill of materials. Open checks when proving by script that pipes meet ports, parts do not clash, nothing floats, or the gimbal range is clear. Skip materials and renders (ODYXS-Software).
 metadata:
   author: ODYXS
-  version: "2.0"
+  version: "2.1"
 license: MIT
 ---
 
 # Mechanical design and checks
 
-Read the guide for the task before you act; read more than one when the task spans them.
+This skill is the only trigger. A guide below does not trigger on its own. Open a guide only when its row matches. A parts change also opens the checks guide before the model is called done.
 
-| Task | Read |
+| Open this guide only when | Read |
 |---|---|
-| Design or fix parts: function, sizing, manufacturing, joints, assembly, spec cards | `parts/GUIDE.md` |
-| Prove by script that the model holds together: ports, overlaps, clearance, loose parts, gimbal range | `checks/GUIDE.md` |
+| The task designs or fixes parts: function, sizing, manufacturing, joints, assembly, or spec cards | `parts/GUIDE.md` |
+| The task must prove by script that the model holds together: ports, overlaps, clearance, loose parts, or gimbal range | `checks/GUIDE.md` |
+
+Do not open `checks/GUIDE.md` for web UI overlap. That is `ODYXS-Testing`.
 
 Paths inside a guide (`scripts/`, `references/`, `<this skill>`, `<skill>`) are relative to that part folder, not to this one.
 

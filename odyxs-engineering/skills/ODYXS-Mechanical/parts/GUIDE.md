@@ -1,17 +1,11 @@
----
-name: odyxs-part-design
-description: >
-  Makes every part of a mechanical concept model physically logical: a real function, sized from
-  the specs, a plausible manufacturing method, joints that could exist, assemblable, with a spec
-  card. Use for "engineering-grade modelling", "make the parts realistic / flight-grade", "pièces
-  détaillées", "qualité ingénierie", "chaque pièce doit être logique", weldability, flanges, spec
-  cards, bill of materials, assembly order. Not for materials look and lighting (`ODYXS-Software`, `blender/render`),
-  not for web UI.
-metadata:
-  author: ODYXS
-  version: "1.0"
-license: MIT
----
+> Guide of `ODYXS-Mechanical`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task designs or fixes mechanical concept parts: function, sizing, manufacturing method, joints, assembly, spec cards, or a bill of materials.
+>
+> **Skip when** the task is only a script check of an existing model, or materials and lighting.
+>
+> **Also open** `checks/GUIDE.md` after the parts change, before calling the model done.
+
 
 # Engineering part design
 

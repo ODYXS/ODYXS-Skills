@@ -1,8 +1,11 @@
----
-name: journal-entry-prep
-description: Prepare journal entries with proper debits, credits, and supporting documentation for month-end close. Use when booking accruals, prepaid amortization, fixed asset depreciation, payroll entries, revenue recognition, or any manual journal entry.
-user-invocable: false
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task needs the month-end entry types, documentation, and review checks for journal entries.
+>
+> **Skip when** the user asked only to draft one named entry. That is journal-entry.
+>
+> **Review** a qualified person reviews the output. This guide is not accounting advice.
+
 
 # Journal Entry Preparation
 

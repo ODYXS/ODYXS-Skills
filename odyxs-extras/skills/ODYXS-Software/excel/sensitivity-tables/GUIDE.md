@@ -1,7 +1,11 @@
----
-name: sensitivity-tables
-description: Builds one- and two-variable sensitivity (Data Table) analysis on a model output in a .xlsx with live formulas and a recalc check, then delivers the workbook. Use when someone wants to see how an output (NPV, IRR, EPS, margin) moves as one or two inputs change. Do not trigger for editing an existing workbook through the Claude for Excel add-in.
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task builds a one-variable or two-variable data table.
+>
+> **Skip when** the task is ranking drivers in a tornado chart.
+>
+> **Also open** a second Excel guide only when the task names that second job.
+
 
 # Sensitivity Tables (One- and Two-Variable)
 

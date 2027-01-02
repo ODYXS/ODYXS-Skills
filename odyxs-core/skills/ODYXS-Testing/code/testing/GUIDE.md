@@ -1,8 +1,11 @@
----
-name: ODYXS-Testing
-description: Use when adding or changing behavior, fixing a bug, or before saying a task is done. Keywords: test, tests, run tests, pytest, playwright, node test, run_all, coverage, regression, acceptance check, verify, ALL GREEN. Tells how to run and write tests in the author's projects (revision-hub-source) and how to detect the runner elsewhere.
-license: MIT
----
+> Guide of `ODYXS-Testing`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task is to run tests, write or update a test, prove a behavior change, or report a test result.
+>
+> **Skip when** the only job is a visual page check, a Playwright suite design, or a review you were not asked to run.
+>
+> **Also open** `code/debugging/GUIDE.md` when a test is failing; `code/refactor/GUIDE.md` when the change is a behavior-preserving refactor.
+
 
 # Testing
 

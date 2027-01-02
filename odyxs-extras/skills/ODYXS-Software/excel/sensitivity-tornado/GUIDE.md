@@ -1,7 +1,11 @@
----
-name: sensitivity-tornado
-description: Ranks variable sensitivities to a key output and builds a tornado chart by swinging each input over a defined range, computing output impact, and producing a horizontal bar chart data structure.
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** sensitivities must be ranked in a tornado chart.
+>
+> **Skip when** the task is building the data table itself.
+>
+> **Also open** a second Excel guide only when the task names that second job.
+
 
 # Sensitivity Tornado
 

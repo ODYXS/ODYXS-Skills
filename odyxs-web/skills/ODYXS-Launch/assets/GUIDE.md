@@ -1,15 +1,11 @@
----
-name: odyxs-asset-diet
-description: >
-  Page weight budget: large inline base64, image formats and dimensions, lazy loading, HTML size,
-  unused fonts and scripts, measured before and after. Use when adding images, fonts, audio or
-  scripts, when a page is slow, before shipping, and for "trop lourd", "lent", "poids",
-  "performance", "optimise les images".
-metadata:
-  author: ODYXS
-  version: "2.0"
-license: MIT
----
+> Guide of `ODYXS-Launch`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** images, fonts, audio, or scripts are being added, the page is heavy or slow, or the user says "trop lourd", "lent", or "optimise les images".
+>
+> **Skip when** the task is only SEO metadata, or only disclaimer wording.
+>
+> **Also open** `seo/GUIDE.md` when the same change is a public page about to ship.
+
 
 # Asset diet
 

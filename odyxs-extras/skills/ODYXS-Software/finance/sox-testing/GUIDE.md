@@ -1,8 +1,11 @@
----
-name: sox-testing
-description: Generate SOX sample selections, testing workpapers, and control assessments. Use when planning quarterly or annual SOX 404 testing, pulling a sample for a control (revenue, P2P, ITGC, close), building a testing workpaper template, or evaluating and classifying a control deficiency.
-argument-hint: "<control area> [period]"
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task plans or documents SOX 404 control testing, a control sample, or a deficiency.
+>
+> **Skip when** the task is a general audit workpaper with no SOX control.
+>
+> **Review** a qualified person reviews the output. This guide is not accounting advice.
+
 
 # SOX Compliance Testing
 

@@ -1,7 +1,11 @@
----
-name: formula-audit-checker
-description: Provides a systematic audit checklist for Excel model formula logic, hardcoded values, circular references, and error handling, with step-by-step instructions for using Excel's native auditing tools.
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** formulas must be audited for hardcodes, circular references, or errors before the model is shared or used.
+>
+> **Skip when** the task is starting a new empty model.
+>
+> **Also open** a second Excel guide only when the task names that second job.
+
 
 # Formula Audit Checker
 

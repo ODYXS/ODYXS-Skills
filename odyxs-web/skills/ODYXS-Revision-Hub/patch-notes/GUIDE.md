@@ -1,16 +1,11 @@
----
-name: ODYXS-Revision-Hub
-description: >
-  Writes release notes from git history and diffs in the project's own format: the Revision Hub
-  ODYXS-Revision-Hub tree in English and French, or the ODYXS "What's new" page (/updates). Big updates
-  x.y or N.0 and small patches x.y.z or N.x. Use when releasing, writing a changelog, updating
-  patch notes or the Updates page, and for "patch notes", "notes de version", "mise à jour",
-  "Updates", "What's new".
-metadata:
-  author: ODYXS
-  version: "2.0"
-license: MIT
----
+> Guide of `ODYXS-Revision-Hub`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task writes release notes, a changelog, patch notes, or the Updates / What's new page for Revision Hub or the Financial Hub.
+>
+> **Skip when** the task is course content, or a code change with no release-note request.
+>
+> **Also open** state only what git history and the diffs show.
+
 
 # Patch notes
 

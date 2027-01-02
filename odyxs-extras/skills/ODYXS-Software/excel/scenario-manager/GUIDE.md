@@ -1,7 +1,11 @@
----
-name: scenario-manager
-description: Builds a Base/Bull/Bear scenario switching layer for a model in a .xlsx with a live selector, CHOOSE or INDEX assumption links, a side-by-side output comparison, and a recalc check, then delivers the workbook. Use when someone wants an auditable scenario toggle instead of Excel's hidden Scenario Manager. Do not trigger for editing an existing workbook through the Claude for Excel add-in.
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the model needs a Base, Bull, and Bear switch.
+>
+> **Skip when** the task is a one-variable data table or a tornado chart.
+>
+> **Also open** a second Excel guide only when the task names that second job.
+
 
 # Scenario Manager (Base / Bull / Bear)
 

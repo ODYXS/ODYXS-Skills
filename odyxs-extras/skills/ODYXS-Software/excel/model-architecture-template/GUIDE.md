@@ -1,7 +1,11 @@
----
-name: model-architecture-template
-description: Defines the master tab structure, naming conventions, color codes, number formats, and print area setup for any new strategy or finance Excel model, serving as the structural template before any content is added.
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** a new Excel model needs its tab set, naming, colours, number formats, and print setup before formulas are written.
+>
+> **Skip when** the model already has that structure and the task is a forecast, a pivot, or an audit.
+>
+> **Also open** a second Excel guide only when the task names that second job.
+
 
 # Model Architecture Template
 

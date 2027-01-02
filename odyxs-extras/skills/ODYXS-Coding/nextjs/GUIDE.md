@@ -1,21 +1,11 @@
----
-name: ODYXS-Coding
-description: >-
-  Next.js 14+ only: App Router, server components and actions, route handlers, middleware,
-  streaming, metadata, deployment. Use when the project depends on Next.js or the user asks for it.
-  Not for Vite or plain React apps.
-license: MIT
-metadata:
-  author: https://github.com/Jeffallan
-  company: https://synergetic.solutions
-  version: "1.1.0"
-  domain: frontend
-  triggers: Next.js, Next.js 14, App Router, Server Components, Server Actions, React Server Components, Next.js deployment, Vercel, Next.js performance
-  role: specialist
-  scope: implementation
-  output-format: code
-  related-skills: ODYXS-Coding
----
+> Guide of `ODYXS-Coding`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the project depends on Next.js, or the user asked for Next.js: App Router, server components, route handlers, middleware, or metadata.
+>
+> **Skip when** the app is Vite, plain React, or Financial Hub. Do not introduce Next.js there.
+>
+> **Also open** `react/GUIDE.md` for component and hook design inside the Next.js app.
+
 
 # Next.js Developer
 

@@ -1,14 +1,11 @@
----
-name: odyxs-pwa-push
-description: >
-  Service worker, installable app manifest and safe Web Push for the author's sites. Use when
-  editing sw.js, manifest.webmanifest, icons, install prompts, notification permission, push
-  subscriptions or broadcasts, and for "notifications", "installer l'app", "hors ligne".
-metadata:
-  author: ODYXS
-  version: "2.0"
-license: MIT
----
+> Guide of `ODYXS-Backend`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task edits `sw.js`, the manifest, icons, an install prompt, notification permission, push subscriptions, or a broadcast, or the user says "notifications", "installer l'app", or "hors ligne".
+>
+> **Skip when** the task is only login, a table, or an API route with no service worker or push.
+>
+> **Also open** `backend/GUIDE.md` when push or install also needs an API route or stored subscription.
+
 
 # PWA and push
 

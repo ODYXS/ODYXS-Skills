@@ -1,7 +1,11 @@
----
-name: unit-economics
-description: Builds a unit-economics and cohort .xlsx with live formulas across separate assumptions, cohort, and output tabs plus checks, computing CAC, LTV, LTV/CAC, and CAC payback from a monthly cohort retention grid. Use when someone needs unit economics, an LTV/CAC analysis, a payback model, or a cohort retention build. Do not trigger for editing an existing workbook through the Claude for Excel add-in.
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task is unit economics or cohorts.
+>
+> **Skip when** the task is a company revenue forecast or a pivot.
+>
+> **Also open** a second Excel guide only when the task names that second job.
+
 
 # Unit Economics (LTV/CAC and Cohorts)
 

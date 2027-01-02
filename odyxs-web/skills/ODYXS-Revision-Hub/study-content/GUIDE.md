@@ -1,15 +1,11 @@
----
-name: ODYXS-Revision-Hub
-description: >
-  Turns course notes, slides or PDFs into Revision Hub course content: chapters, Learn
-  sections, MCQs with explanations, French lines, cheat sheets, faithful to the sources. Use when
-  adding or updating a course, chapter, session, question bank or fiche, and for "ajoute un
-  chapitre", "nouveau cours", "QCM", "fiche de révision", "sessions".
-metadata:
-  author: ODYXS
-  version: "2.0"
-license: MIT
----
+> Guide of `ODYXS-Revision-Hub`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task adds or updates a Revision Hub course, chapter, session, question bank, MCQ, or cheat sheet from notes, slides, or a PDF.
+>
+> **Skip when** the task is release notes, or a UI change with no course content.
+>
+> **Also open** stay faithful to the sources. Do not publish the source files.
+
 
 # Study content pipeline
 

@@ -1,8 +1,11 @@
----
-name: journal-entry
-description: Prepare journal entries with proper debits, credits, and supporting detail. Use when booking month-end accruals (AP, payroll, prepaid), recording depreciation or amortization, posting revenue recognition or deferred revenue adjustments, or documenting an entry for audit review.
-argument-hint: "<entry type> [period]"
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** the task prepares a journal entry for a named type and period, with debits, credits, and support.
+>
+> **Skip when** the task is the close checklist or the review workflow around entries. That is journal-entry-prep.
+>
+> **Review** a qualified person reviews the output. This guide is not accounting advice.
+
 
 # Journal Entry Preparation
 

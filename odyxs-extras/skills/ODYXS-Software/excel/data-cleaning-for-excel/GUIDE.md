@@ -1,7 +1,11 @@
----
-name: data-cleaning-for-excel
-description: Turns pasted or exported data with mixed formats, blank rows, or duplicates into a clean, consistently formatted range ready for analysis. Use it right after pasting raw data into a worksheet.
----
+> Guide of `ODYXS-Software`. This file is not a skill and does not trigger on its own.
+>
+> **Open when** pasted or exported data has mixed formats, blanks, or duplicates and must be cleaned before modelling.
+>
+> **Skip when** the data is already clean and the task is the model structure.
+>
+> **Also open** a second Excel guide only when the task names that second job.
+
 
 # Data Cleaning for Excel
 
