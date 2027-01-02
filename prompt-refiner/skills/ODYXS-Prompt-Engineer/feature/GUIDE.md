@@ -3,7 +3,7 @@ name: ODYXS-Prompt-Engineer
 description: >-
   Writes and evaluates prompts for LLM features: templates, system prompts, structured output
   schemas, few-shot sets, rubrics and test suites. Use when designing or improving a prompt an
-  application sends to a model. Not for refining the user's own request (ODYXS-Refine).
+  application sends to a model. Not for refining the user's own request (ODYXS-Prompt-Engineer).
 license: MIT
 metadata:
   author: https://github.com/Jeffallan

@@ -4,9 +4,9 @@ This repository bundles skills from different sources. Each skill keeps its own 
 
 ## MIT-licensed skills by Jeffallan (https://github.com/Jeffallan)
 
-Located in `odyxs-extras/skills/`, `odyxs-core/skills/ODYXS-Prompt-Engineer`, `odyxs-core/skills/ODYXS-Testing/code/playwright` and `archive/`.
+Located in `odyxs-extras/skills/`, `prompt-refiner/skills/ODYXS-Prompt-Engineer/feature`, `odyxs-core/skills/ODYXS-Testing/code/playwright` and `archive/`.
 
-`ODYXS-Testing/code/code-review`, `ODYXS-Coding` (all its language guides), `ODYXS-Testing/code/playwright`, `debugging-wizard`, `ODYXS-Legacy-Modernizer`, `ODYXS-MCP`, `ODYXS-Prompt-Engineer`, `security-reviewer`, `ODYXS-Spec-Miner`, `test-master`
+`ODYXS-Testing/code/code-review`, `ODYXS-Coding` (all its language guides), `ODYXS-Testing/code/playwright`, `debugging-wizard`, `ODYXS-Legacy-Modernizer`, `ODYXS-MCP`, `ODYXS-Prompt-Engineer/feature`, `security-reviewer`, `ODYXS-Spec-Miner`, `test-master`
 
 Their `SKILL.md` files declare `license: MIT` and name the author above. The MIT License applies to them:
 

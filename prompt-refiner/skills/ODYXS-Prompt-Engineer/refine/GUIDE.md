@@ -1,5 +1,5 @@
 ---
-name: ODYXS-Refine
+name: ODYXS-Prompt-Engineer
 description: Rewrite a rough prompt (casual French, franglais, typos, missing design or frontend vocabulary) into a precise professional English prompt for an AI coding agent, and route it to the ODYXS skills that fit the request, without doing the task. Use for the /refine command and for the always-on prompt-refiner mod.
 argument-hint: "[--for cursor|grok] <rough prompt>"
 ---
@@ -120,7 +120,11 @@ Loading a skill means the Skill tool in Claude Code, and reading its `SKILL.md` 
 | `odyxs-core:ODYXS-Security-Review` | security, secrets, exposed data, vulnerabilities |
 | `odyxs-core:ODYXS-Code-Style` | project conventions, naming, file layout (only when asked about style) |
 | `odyxs-core:ODYXS-Unslop-Writing` | writing or editing user-visible text (UI copy, pages, posts, emails), "sounds like AI"; not code, commits, technical docs or chat replies |
-| `odyxs-core:ODYXS-Prompt-Engineer` | designing prompts or system prompts for an LLM feature (Ask AI, grading), not for refining the author's own prompt |
+
+**prompt-refiner**
+| Skill | Route when the request is about |
+|---|---|
+| `prompt-refiner:ODYXS-Prompt-Engineer` | designing prompts or system prompts for an LLM feature (Ask AI, grading), not for refining the author's own prompt |
 
 **odyxs-media**
 | Skill | Route when the request is about |

@@ -68,7 +68,7 @@ The engineering skills also read two shared files (`../../references/` from a sk
 
 ## prompt-refiner on Cursor and Grok Build
 
-Only the `ODYXS-Refine` skill works there. Use `/ODYXS-Refine --for cursor <prompt>` or `--for grok`. The always-on rewrite hook, the chip, the Haiku/Sonnet routing and `/refiner` are Claude Code only.
+Only the `ODYXS-Prompt-Engineer` skill works there. Use `/ODYXS-Prompt-Engineer --for cursor <prompt>` or `--for grok`. The always-on rewrite hook, the chip, the Haiku/Sonnet routing and `/refiner` are Claude Code only.
 
 ## Updating from the old names
 

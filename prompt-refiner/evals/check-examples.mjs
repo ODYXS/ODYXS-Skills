@@ -1,8 +1,8 @@
-// Deterministic checks for skills/ODYXS-Refine/reference/examples.md. Usage: node evals/check-examples.mjs [--json]
+// Deterministic checks for skills/ODYXS-Prompt-Engineer/refine/reference/examples.md. Usage: node evals/check-examples.mjs [--json]
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-const file = fileURLToPath(new URL('../skills/ODYXS-Refine/reference/examples.md', import.meta.url));
+const file = fileURLToPath(new URL('../skills/ODYXS-Prompt-Engineer/refine/reference/examples.md', import.meta.url));
 const text = readFileSync(file, 'utf8').replace(/\r\n/g, '\n');
 const asJson = process.argv.includes('--json');
 

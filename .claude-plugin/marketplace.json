@@ -8,7 +8,7 @@
     {
       "name": "odyxs-core",
       "source": "./odyxs-core",
-      "description": "5 skills. Coding, debugging, refactor, security, testing (code, visual, audio, review follow-up), writing and prompt protocols."
+      "description": "4 skills. Coding, debugging, refactor, security, testing (code, visual, audio, review follow-up), writing protocols."
     },
     {
       "name": "odyxs-web",

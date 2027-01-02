@@ -1,6 +1,6 @@
 # ODYXS-Skills
 
-20 agent skills in five packs, for Claude Code, Cursor and Grok Build. The agent loads a skill by itself when its description matches the task. With `ODYXS-Refine` (in the `prompt-refiner` plugin) and `ODYXS-Architecture` (installed separately), that makes 22 usable skills. 6 more are archived.
+19 agent skills in five packs, for Claude Code, Cursor and Grok Build. The agent loads a skill by itself when its description matches the task. With `ODYXS-Prompt-Engineer` (in the `prompt-refiner` plugin) and `ODYXS-Architecture` (installed separately), that makes 21 usable skills. 6 more are archived.
 
 ## Install
 
@@ -28,12 +28,11 @@ Install every pack: that is the intended setup. Each skill adds its description 
 
 Some protocols (`ODYXS-Code-Style`, `ODYXS-Security-Review`, `ODYXS-Testing`) name conventions from one project; adapt them to yours.
 
-## Core protocols: `odyxs-core` (5)
+## Core protocols: `odyxs-core` (4)
 
 | Skill | License | What it is for |
 |---|---|---|
 | `ODYXS-Code-Style` | MIT | Use before writing or editing any code, HTML, CSS, JS or Python, in a new feature, a rename, a bugfix or boilerplate. |
-| `ODYXS-Prompt-Engineer` | MIT | Writes, refactors, and evaluates prompts for LLMs — generating optimized prompt templates, structured output schemas, evaluation... |
 | `ODYXS-Security-Review` | MIT | Use when a task touches authentication, login, accounts, user input, forms, API endpoints, serverless functions, secrets, API keys,... |
 | `ODYXS-Testing` | MIT | Every check: tests, debugging, safe refactors, Playwright, code review on request, visual QA, review-fix follow-up, audio. |
 | `ODYXS-Unslop-Writing` | not stated | Cuts AI tells from text that people will read. |
