@@ -1,5 +1,5 @@
 ---
-name: ODYXS-Debugging
+name: ODYXS-Testing
 description: Use when something is broken, failing, throwing, flaky or behaving differently than expected: bug, error, stack trace, failing test, regression, "does not work", crash. Enforces reproduce, isolate, fix, verify, and requires a failing test or repro before any fix.
 license: MIT
 ---

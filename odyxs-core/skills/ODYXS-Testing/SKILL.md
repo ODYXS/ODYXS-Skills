@@ -1,7 +1,7 @@
 ---
 name: ODYXS-Testing
 description: >-
-  All checking: code tests and safe refactors, Playwright suites, visual pages (phone/PC, Night/Day, FR/EN, colliding modals and docks), review-fix follow-up, and audio you cannot hear. Use for "test", "E2E", "refactorisation", "vérifie le site", "sur téléphone", "can't click", "did the fixes land", "vérifie les corrections", "écoute", LUFS, "compare these sounds". Not for root causes (ODYXS-Debugging) or producing sound (ODYXS-Sound).
+  All checking: code tests, debugging (bug, crash, "ça marche pas"), safe refactors, Playwright, PR or diff review when asked, visual pages (phone/PC, Night/Day, FR/EN, colliding modals and docks), review-fix follow-up, and audio you cannot hear. Use for "test", "E2E", "refactorisation", "vérifie le site", "sur téléphone", "can't click", "did the fixes land", "écoute", LUFS. Not for producing sound (ODYXS-Sound).
 metadata:
   author: ODYXS
   version: "4.0"
@@ -17,6 +17,8 @@ Read the guide for the task before you act; read more than one when the task spa
 | Task | Read |
 |---|---|
 | Run or write tests, prove a change, report a result | `code/testing/GUIDE.md` |
+| Something broken, failing or flaky: reproduce, isolate, fix, verify | `code/debugging/GUIDE.md` |
+| Review a pull request or a diff, only when asked | `code/code-review/GUIDE.md` |
 | Playwright Test suites: fixtures, reporters, flaky tests, CI | `code/playwright/GUIDE.md` |
 | Refactor, rename, move, extract, split, cleanup (read `testing` too for the runner) | `code/refactor/GUIDE.md` |
 
@@ -50,3 +52,5 @@ Paths inside a guide (`scripts/`, `references/`, `<this skill>`, `<skill>`) are 
 - Stacking values come from the project z-index scale; never add literals such as `9999`.
 - Never auto-open a prompt on the login view, during a quiz or exam, or right after a failing score.
 - Never say how audio sounds without measuring it. Sending audio to an outside model needs the user's explicit consent.
+- No fix without a repro or failing test first.
+- Review a pull request or diff only when asked.

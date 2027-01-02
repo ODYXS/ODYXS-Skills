@@ -333,7 +333,7 @@ ajoute un chapitre 9 en macro à partir de ce PDF
 ```
 Goal: Add a chapter 9 to the Macroeconomics course from this PDF.
 
-Skills: before starting, load these skills with the Skill tool, in this order: odyxs-web:ODYXS-Study-Content, odyxs-web:ODYXS-Language. Follow their rules and checks. If one is not installed, continue without it.
+Skills: before starting, load these skills with the Skill tool, in this order: odyxs-web:ODYXS-Revision-Hub, odyxs-web:ODYXS-Language. Follow their rules and checks. If one is not installed, continue without it.
 ```
 
 ## 22. Routing: login bug
@@ -349,7 +349,7 @@ Goal: Fix the Google login bug.
 
 [TODO: what happens when you try to log in with Google?]
 
-Skills: before starting, load these skills with the Skill tool, in this order: odyxs-core:ODYXS-Debugging, odyxs-web:ODYXS-Backend. Follow their rules and checks. If one is not installed, continue without it.
+Skills: before starting, load these skills with the Skill tool, in this order: odyxs-core:ODYXS-Testing, odyxs-web:ODYXS-Backend. Follow their rules and checks. If one is not installed, continue without it.
 ```
 
 ## 23. Routing: release notes
@@ -363,7 +363,7 @@ Skills: before starting, load these skills with the Skill tool, in this order: o
 ```
 Goal: Write the patch notes for version 2.2.
 
-Skills: before starting, load these skills with the Skill tool, in this order: odyxs-web:ODYXS-Patch-Notes, odyxs-web:ODYXS-Language. Follow their rules and checks. If one is not installed, continue without it.
+Skills: before starting, load these skills with the Skill tool, in this order: odyxs-web:ODYXS-Revision-Hub, odyxs-web:ODYXS-Language. Follow their rules and checks. If one is not installed, continue without it.
 ```
 
 ## 24. Short continuation: no routing

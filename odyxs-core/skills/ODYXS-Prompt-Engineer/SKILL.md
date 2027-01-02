@@ -14,7 +14,7 @@ metadata:
   role: expert
   scope: design
   output-format: document
-  related-skills: ODYXS-Testing, ODYXS-Debugging
+  related-skills: ODYXS-Testing, ODYXS-Testing
 ---
 
 # Prompt Engineer

@@ -6,7 +6,7 @@ This repository bundles skills from different sources. Each skill keeps its own 
 
 Located in `odyxs-extras/skills/`, `odyxs-core/skills/ODYXS-Prompt-Engineer`, `odyxs-core/skills/ODYXS-Testing/code/playwright` and `archive/`.
 
-`ODYXS-Code-Review`, `ODYXS-Coding` (all its language guides), `ODYXS-Testing/code/playwright`, `debugging-wizard`, `ODYXS-Legacy-Modernizer`, `ODYXS-MCP`, `ODYXS-Prompt-Engineer`, `security-reviewer`, `ODYXS-Spec-Miner`, `test-master`
+`ODYXS-Testing/code/code-review`, `ODYXS-Coding` (all its language guides), `ODYXS-Testing/code/playwright`, `debugging-wizard`, `ODYXS-Legacy-Modernizer`, `ODYXS-MCP`, `ODYXS-Prompt-Engineer`, `security-reviewer`, `ODYXS-Spec-Miner`, `test-master`
 
 Their `SKILL.md` files declare `license: MIT` and name the author above. The MIT License applies to them:
 
@@ -36,4 +36,4 @@ Copyright remains with the respective authors.
 
 ## Work by ODYXS (MIT, see `LICENSE`)
 
-The `prompt-refiner` plugin and these skills: `ODYXS-Code-Style`, `ODYXS-Debugging`, `ODYXS-Security-Review`, `ODYXS-Testing`, `ODYXS-Backend`, `ODYXS-Data`, `ODYXS-Language`, `ODYXS-Launch`, `ODYXS-Patch-Notes`, `revision-hub-design` (archived in `archive/`), `ODYXS-Study-Content`, `ODYXS-UI-Rules&Design`, `ODYXS-Brag-Video`, `ODYXS-Propulsion-Review`, `ODYXS-Mechanical`, `ODYXS-Blender`.
+The `prompt-refiner` plugin and these skills: `ODYXS-Code-Style`, `ODYXS-Security-Review`, `ODYXS-Testing`, `ODYXS-Backend`, `ODYXS-Data`, `ODYXS-Language`, `ODYXS-Launch`, `ODYXS-Revision-Hub`, `revision-hub-design` (archived in `archive/`), `ODYXS-UI-Rules&Design`, `ODYXS-Brag-Video`, `ODYXS-Propulsion-Review`, `ODYXS-Mechanical`, `ODYXS-Blender`.

@@ -8,12 +8,12 @@
     {
       "name": "odyxs-core",
       "source": "./odyxs-core",
-      "description": "6 skills. Coding, debugging, refactor, security, testing (code, visual, audio, review follow-up), writing and prompt protocols."
+      "description": "5 skills. Coding, debugging, refactor, security, testing (code, visual, audio, review follow-up), writing and prompt protocols."
     },
     {
       "name": "odyxs-web",
       "source": "./odyxs-web",
-      "description": "7 skills. UI craft and landing pages, data and charts, launch gates (SEO, assets, claims), FR/EN, Cloudflare, Supabase and PWA, course content, patch notes."
+      "description": "6 skills. UI craft and landing pages, data and charts, launch gates (SEO, assets, claims), FR/EN, Cloudflare, Supabase and PWA, course content and release notes."
     },
     {
       "name": "odyxs-media",
@@ -23,7 +23,7 @@
     {
       "name": "odyxs-extras",
       "source": "./odyxs-extras",
-      "description": "5 skills. Language and framework coding, code review, MCP, graphify and ponytail."
+      "description": "4 skills. Language and framework coding, MCP, graphify and ponytail."
     },
     {
       "name": "odyxs-engineering",

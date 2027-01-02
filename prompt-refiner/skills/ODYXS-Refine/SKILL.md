@@ -111,14 +111,12 @@ Loading a skill means the Skill tool in Claude Code, and reading its `SKILL.md` 
 | `odyxs-web:ODYXS-Backend` | API routes, Cloudflare functions/Workers, Supabase, login, accounts, auth, database, D1, progress sync ("connexion", "compte", "base de données"); service worker, install app, manifest, notifications, push ("notifications", "hors ligne") |
 | `odyxs-web:ODYXS-Data` | external APIs, feeds, crons, caches, imports, AI extraction, data that is old, wrong or missing ("stale", "the brief is old", "pas à jour", "données obsolètes", "not available"); charts, graphs, dashboard, stats, progress curves ("graphique", "tableau de bord") |
 | `odyxs-web:ODYXS-Launch` | SEO, meta tags, link previews, sitemap, robots, accessibility labels, launch ("référencement", "partage"); heavy pages, slow loading, image/font weight ("trop lourd", "lent", "optimise"); disclaimers, estimates and projections, advice or promise wording, help (i) bubbles ("not financial advice", "estimation", "prévision", "bulles (i)") |
-| `odyxs-web:ODYXS-Study-Content` | adding or updating a course, chapter, session, MCQs, cheat sheets from notes or PDFs ("chapitre", "QCM", "fiche") |
-| `odyxs-web:ODYXS-Patch-Notes` | release notes, changelog, Updates page, `/updates`, "What's new" ("patch notes", "notes de version", "mise à jour") |
+| `odyxs-web:ODYXS-Revision-Hub` | adding or updating a course, chapter, session, MCQs, cheat sheets from notes or PDFs ("chapitre", "QCM", "fiche"); release notes, changelog, Updates page, `/updates`, "What's new" ("patch notes", "notes de version", "mise à jour") |
 
 **odyxs-core**
 | Skill | Route when the request is about |
 |---|---|
-| `odyxs-core:ODYXS-Debugging` | something broken, an error, a regression, "ça marche pas", "bug" |
-| `odyxs-core:ODYXS-Testing` | checking a page on mobile/tablet/desktop, phone vs PC comparison ("compare PC and phone", "version mobile", "sur téléphone"), responsive bugs, Night/Day or FR/EN display, before deploy, "vérifie", "teste sur mobile", overflow, clipped text; modals, dialogs, cookie banner, notification/review prompts, study dock (mallette), ODYXS bottom dock (Ask AI, nav pill, Tools), drawers, sheets, stock or market panels, Find bar, sticky bars, overlap, covering, shifting, clicks that do nothing ("can't click", "row doesn't open", "behind the dock", "ça cache", "ça décale", "derrière"); writing or running tests, proving a fix; refactor, rename, move, split, cleanup without behaviour change; checking that review or spec fixes landed, keeping them from coming back, "did the fixes land", "check the new build", "est-ce que les fixes sont passés", "vérifie les corrections"; judging, checking or comparing audio; E2E Playwright suites |
+| `odyxs-core:ODYXS-Testing` | something broken, an error, a regression, "ça marche pas", "bug"; checking a page on mobile/tablet/desktop, phone vs PC comparison ("compare PC and phone", "version mobile", "sur téléphone"), responsive bugs, Night/Day or FR/EN display, before deploy, "vérifie", "teste sur mobile", overflow, clipped text; modals, dialogs, cookie banner, notification/review prompts, study dock (mallette), ODYXS bottom dock (Ask AI, nav pill, Tools), drawers, sheets, stock or market panels, Find bar, sticky bars, overlap, covering, shifting, clicks that do nothing ("can't click", "row doesn't open", "behind the dock", "ça cache", "ça décale", "derrière"); writing or running tests, proving a fix; refactor, rename, move, split, cleanup without behaviour change; checking that review or spec fixes landed, keeping them from coming back, "did the fixes land", "check the new build", "est-ce que les fixes sont passés", "vérifie les corrections"; judging, checking or comparing audio; E2E Playwright suites; review a pull request or diff when asked |
 | `odyxs-core:ODYXS-Security-Review` | security, secrets, exposed data, vulnerabilities |
 | `odyxs-core:ODYXS-Code-Style` | project conventions, naming, file layout (only when asked about style) |
 | `odyxs-core:ODYXS-Unslop-Writing` | writing or editing user-visible text (UI copy, pages, posts, emails), "sounds like AI"; not code, commits, technical docs or chat replies |
@@ -131,7 +129,7 @@ Loading a skill means the Skill tool in Claude Code, and reading its `SKILL.md` 
 | `odyxs-media:ODYXS-Sound` | soundtrack or music for a code-made video; sound effects for a motion video |
 
 **odyxs-extras** (only when the project or request uses that technology)
-`odyxs-extras:ODYXS-Code-Review`, `odyxs-extras:ODYXS-Coding` (JavaScript, TypeScript, Python, React, Next.js, Vue), `odyxs-extras:ODYXS-MCP`, `odyxs-extras:ODYXS-Graphify`, `odyxs-extras:ODYXS-Ponytail`.
+`odyxs-extras:ODYXS-Coding` (JavaScript, TypeScript, Python, React, Next.js, Vue), `odyxs-extras:ODYXS-MCP`, `odyxs-extras:ODYXS-Graphify`, `odyxs-extras:ODYXS-Ponytail`.
 
 **odyxs-engineering** (concept models: engines and mechanical assemblies, Blender)
 | Skill | Route when the request is about |
@@ -148,9 +146,9 @@ A 3D pipe or part problem routes here, never to `odyxs-core:ODYXS-Testing`. A we
 | Rough prompt | Skills line |
 |---|---|
 | "la bannière cookies passe sur le bouton review sur mobile, corrige" | `Skills: ... odyxs-core:ODYXS-Testing.` |
-| "ajoute un chapitre 9 en macro à partir de ce PDF" | `Skills: ... odyxs-web:ODYXS-Study-Content, odyxs-web:ODYXS-Language.` |
-| "le login google bug" | `Skills: ... odyxs-core:ODYXS-Debugging, odyxs-web:ODYXS-Backend.` |
-| "écris les patch notes de la 2.2" | `Skills: ... odyxs-web:ODYXS-Patch-Notes, odyxs-web:ODYXS-Language.` |
+| "ajoute un chapitre 9 en macro à partir de ce PDF" | `Skills: ... odyxs-web:ODYXS-Revision-Hub, odyxs-web:ODYXS-Language.` |
+| "le login google bug" | `Skills: ... odyxs-core:ODYXS-Testing, odyxs-web:ODYXS-Backend.` |
+| "écris les patch notes de la 2.2" | `Skills: ... odyxs-web:ODYXS-Revision-Hub, odyxs-web:ODYXS-Language.` |
 | "compare PC et téléphone sur le dashboard" | `Skills: ... odyxs-core:ODYXS-Testing.` |
 | "est-ce que les fixes sont passés ?" | `Skills: ... odyxs-core:ODYXS-Testing.` |
 | "le brief est vieux" | `Skills: ... odyxs-web:ODYXS-Data.` |

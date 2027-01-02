@@ -14,7 +14,7 @@ license: MIT
 
 # Review loop
 
-Boundaries: `ODYXS-Testing` runs the browser checks, `ODYXS-Testing` (overlays) fixes floating UI, `ODYXS-Testing` runs the project's suites, `ODYXS-Debugging` finds root causes. This skill decides what to check and records the result.
+Boundaries: `ODYXS-Testing` runs the browser checks, `ODYXS-Testing` (overlays) fixes floating UI, `ODYXS-Testing` runs the project's suites, `ODYXS-Testing` finds root causes. This skill decides what to check and records the result.
 
 For a 3D or engineering review the verdicts and ledger work the same way; the guards are the engineering check scripts (`check_pipes.py`, `check_clash.py`, see `odyxs-engineering:ODYXS-Mechanical`).
 

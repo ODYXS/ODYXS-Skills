@@ -58,7 +58,7 @@ Limits: clearance is measured from mesh vertices (keep lines and nearby parts fi
 `pipe | start port | end port | diameter | fluid | length | min clearance | pass/fail`, then the clash list with both names, location, depth where measurable, and fix. Close-up renders of key joints go to `ODYXS-Blender` (render), which checks the shot shows the joint.
 
 ## Defers to
-`ODYXS-Propulsion-Review` (the P&ID). `odyxs-core:ODYXS-Debugging` for a defect that survives two fixes.
+`ODYXS-Propulsion-Review` (the P&ID). `odyxs-core:ODYXS-Testing` for a defect that survives two fixes.
 
 ## Does not redo
 Physics, part design, rendering.

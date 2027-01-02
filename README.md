@@ -1,6 +1,6 @@
 # ODYXS-Skills
 
-23 agent skills in five packs, for Claude Code, Cursor and Grok Build. The agent loads a skill by itself when its description matches the task. With `ODYXS-Refine` (in the `prompt-refiner` plugin) and `ODYXS-Architecture` (installed separately), that makes 25 usable skills. 6 more are archived.
+20 agent skills in five packs, for Claude Code, Cursor and Grok Build. The agent loads a skill by itself when its description matches the task. With `ODYXS-Refine` (in the `prompt-refiner` plugin) and `ODYXS-Architecture` (installed separately), that makes 22 usable skills. 6 more are archived.
 
 ## Install
 
@@ -24,22 +24,21 @@ Install every pack: that is the intended setup. Each skill adds its description 
 
 **Names changed on 2027-01-01.** Every skill now starts with `odyxs-`: see [the map](docs/rename-2027-01.md). Coming from `skills-pack`: run `claude plugin uninstall skills-pack@odyxs-skills` first.
 
-`debugging-wizard`, `security-reviewer` and `test-master` overlapped `ODYXS-Debugging`, `ODYXS-Security-Review` and `ODYXS-Testing`, and `revision-hub-design` duplicated `ODYXS-Architecture`. `ODYXS-Spec-Miner` and `ODYXS-Legacy-Modernizer` were archived as unused. All are kept in `archive/` and no pack loads them.
+`debugging-wizard`, `security-reviewer` and `test-master` overlapped `ODYXS-Security-Review` and `ODYXS-Testing`, and `revision-hub-design` duplicated `ODYXS-Architecture`. `ODYXS-Spec-Miner` and `ODYXS-Legacy-Modernizer` were archived as unused. All are kept in `archive/` and no pack loads them.
 
-Some protocols (`ODYXS-Code-Style`, `ODYXS-Debugging`, `ODYXS-Security-Review`, `ODYXS-Testing`) name conventions from one project; adapt them to yours.
+Some protocols (`ODYXS-Code-Style`, `ODYXS-Security-Review`, `ODYXS-Testing`) name conventions from one project; adapt them to yours.
 
-## Core protocols: `odyxs-core` (6)
+## Core protocols: `odyxs-core` (5)
 
 | Skill | License | What it is for |
 |---|---|---|
 | `ODYXS-Code-Style` | MIT | Use before writing or editing any code, HTML, CSS, JS or Python, in a new feature, a rename, a bugfix or boilerplate. |
-| `ODYXS-Debugging` | MIT | Use when something is broken, failing, throwing, flaky or behaving differently than expected: bug, error, stack trace, failing test,... |
 | `ODYXS-Prompt-Engineer` | MIT | Writes, refactors, and evaluates prompts for LLMs — generating optimized prompt templates, structured output schemas, evaluation... |
 | `ODYXS-Security-Review` | MIT | Use when a task touches authentication, login, accounts, user input, forms, API endpoints, serverless functions, secrets, API keys,... |
-| `ODYXS-Testing` | MIT | Every check: code tests, safe refactors and Playwright; visual QA and floating UI; review-fix follow-up; audio you cannot hear. |
+| `ODYXS-Testing` | MIT | Every check: tests, debugging, safe refactors, Playwright, code review on request, visual QA, review-fix follow-up, audio. |
 | `ODYXS-Unslop-Writing` | not stated | Cuts AI tells from text that people will read. |
 
-## Web: `odyxs-web` (7)
+## Web: `odyxs-web` (6)
 
 | Skill | License | What it is for |
 |---|---|---|
@@ -47,8 +46,7 @@ Some protocols (`ODYXS-Code-Style`, `ODYXS-Debugging`, `ODYXS-Security-Review`, 
 | `ODYXS-Data` | MIT | Resilient charts and dashboards, and outside data kept correct and current: fallbacks, cache lifetimes, stale feeds, missing values, AI extraction. |
 | `ODYXS-Language` | MIT | Keeps bilingual French/English sites consistent: untranslated leaks, tu/vous register, key parity, protected version numbers and code,... |
 | `ODYXS-Launch` | MIT | Pre-launch gates: SEO, link previews and basic accessibility; page weight and images; claims and disclaimers. Not legal advice. |
-| `ODYXS-Patch-Notes` | MIT | Release notes from git history and diffs, in the project's own format: patch notes in French and English, or a "What's new" page. |
-| `ODYXS-Study-Content` | MIT | Turns course notes or PDFs into structured revision content: chapters, sections, MCQs with explanations, French and English, cheat sheets. |
+| `ODYXS-Revision-Hub` | MIT | Course notes to chapters and MCQs; release notes from git history. |
 | `ODYXS-UI-Rules&Design` | MIT | Numeric, code-checkable UI craft rules (rails, rhythm, radii, motion, hit targets) and a playbook for expressive showcase landing pages. |
 
 ## Media: `odyxs-media` (2)
@@ -58,11 +56,10 @@ Some protocols (`ODYXS-Code-Style`, `ODYXS-Debugging`, `ODYXS-Security-Review`, 
 | `ODYXS-Brag-Video` | MIT | Writes a 15-30 second shot list for a product launch video (hook, live UI, feature, call to action) with timestamps, on-screen text... |
 | `ODYXS-Sound` | not stated | Sound for videos from real licensed recordings, never synthesized: effects placed on the exact frame, or a full soundtrack with mix, master and credits. |
 
-## Extras: `odyxs-extras` (5)
+## Extras: `odyxs-extras` (4)
 
 | Skill | License | What it is for |
 |---|---|---|
-| `ODYXS-Code-Review` | MIT | Use only when asked to review a pull request or a diff. |
 | `ODYXS-Graphify` | not stated | Use when asked to map, graph or explore a codebase, or when graphify-out/ exists and the question is about structure. |
 | `ODYXS-Coding` | MIT | JavaScript, TypeScript, Python, React, Next.js and Vue, one guide each. |
 | `ODYXS-MCP` | MIT | Use when building, debugging, or extending MCP servers or clients that connect AI systems with external tools and data sources. |

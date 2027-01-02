@@ -1,8 +1,8 @@
 ---
-name: ODYXS-Patch-Notes
+name: ODYXS-Revision-Hub
 description: >
   Writes release notes from git history and diffs in the project's own format: the Revision Hub
-  ODYXS-Patch-Notes tree in English and French, or the ODYXS "What's new" page (/updates). Big updates
+  ODYXS-Revision-Hub tree in English and French, or the ODYXS "What's new" page (/updates). Big updates
   x.y or N.0 and small patches x.y.z or N.x. Use when releasing, writing a changelog, updating
   patch notes or the Updates page, and for "patch notes", "notes de version", "mise à jour",
   "Updates", "What's new".

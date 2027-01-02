@@ -1,5 +1,5 @@
 ---
-name: ODYXS-Code-Review
+name: ODYXS-Testing
 description: Use only when asked to review a pull request or a diff. Finds bugs, security vulnerabilities (SQL injection, XSS, insecure deserialization), code smells, N+1 queries, naming issues and architectural concerns, then gives a prioritized review report. Security findings follow `ODYXS-Security-Review`.
 license: MIT
 allowed-tools: Read Grep Glob

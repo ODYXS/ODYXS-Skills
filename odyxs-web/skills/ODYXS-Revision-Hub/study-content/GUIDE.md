@@ -1,5 +1,5 @@
 ---
-name: ODYXS-Study-Content
+name: ODYXS-Revision-Hub
 description: >
   Turns course notes, slides or PDFs into Revision Hub course content: chapters, Learn
   sections, MCQs with explanations, French lines, cheat sheets, faithful to the sources. Use when

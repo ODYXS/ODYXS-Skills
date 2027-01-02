@@ -13,7 +13,7 @@ license: MIT
 
 # FR / EN consistency
 
-Boundaries: course content translation also follows `ODYXS-Study-Content`; release-note translation follows `ODYXS-Patch-Notes`. Both defer to this skill for language rules.
+Boundaries: course content translation also follows `ODYXS-Revision-Hub`; release-note translation follows `ODYXS-Revision-Hub`. Both defer to this skill for language rules.
 
 ## Where things live (Revision Hub)
 - Dictionary source: `i18n/fr/*.txt`, one `english||français` pair per line. Files: `10_core.txt` (hub, accounts, patch notes), `12_shared.txt` (strings shown by two areas), `20`-`60` Accounting, `70`-`73` Word/Excel, `80_macro.txt`, `85_pol.txt`.
