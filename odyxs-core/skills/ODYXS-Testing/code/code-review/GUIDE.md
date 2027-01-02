@@ -33,6 +33,11 @@ Only when the user asks for a review of a pull request or a diff.
 
 > **Disagreement handling:** If the author has left comments explaining a non-obvious choice, acknowledge their reasoning before suggesting an alternative. Never block on style preferences when a linter or formatter is configured.
 
+<!-- Next three rules adapted from obra/superpowers by Jesse Vincent, MIT: see NOTICE.md -->
+> **Read-only:** a review never changes the working tree, index, HEAD or branch. Read other revisions with `git show` and `git diff`.
+>
+> **Silence in the spec is not permission:** judge unlisted behaviour by what a reasonable user would expect. Before the verdict, list what you set aside as out of scope, one line each with the reason.
+
 ## Reference Guide
 
 Load detailed guidance based on context:

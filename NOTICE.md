@@ -42,6 +42,24 @@ Copyright remains with the respective authors.
 
 `ODYXS-Software/finance` holds skills from Anthropic's finance plugin, https://github.com/anthropics/knowledge-work-plugins, Apache License 2.0; see `finance/LICENSE` and `finance/CHANGES.md`.
 
+## Parts adapted into ODYXS guides
+
+Short passages in some guides are adapted from the sources below, shortened and reworded for this repository. Each is marked in place by a comment or a parenthesis naming its source. They are not work by ODYXS.
+
+| Source | Licence and copyright | Where |
+|---|---|---|
+| https://github.com/obra/superpowers | MIT, Copyright (c) 2025 Jesse Vincent | `ODYXS-Testing/code/debugging`, `code/testing`, `code/code-review` |
+| https://github.com/cloudflare/security-audit-skill | MIT, Copyright (c) 2025-2026 Cloudflare, Inc. | `ODYXS-Security-Review` |
+| https://github.com/hzblj/skills | MIT, Copyright (c) 2026 Jan Blazej | `ODYXS-Code-Style`, `ODYXS-UI-Rules&Design/craft` |
+| https://github.com/brightdata/brightdata-plugin | MIT, Copyright (c) 2025 Bright Data | `ODYXS-Launch/seo` |
+| https://github.com/surajshetty3416/demo-video-skill (demo-video) | MIT, Copyright (c) 2026 Suraj Shetty | `ODYXS-Brag-Video` |
+| https://github.com/pbakaus/impeccable | Apache-2.0, Copyright 2025 Paul Bakaus; changed (reworded, shortened) | `ODYXS-UI-Rules&Design/craft` |
+| https://github.com/anthropics/knowledge-work-plugins (data plugin) | Apache-2.0, Anthropic; changed (shortened) | `ODYXS-Data/charts` |
+
+The MIT parts are under the MIT License text quoted above, with the copyright lines in this table. The Apache-2.0 parts are under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0 (a full copy is in `LICENSE-APACHE-2.0` beside this file).
+
 ## Work by ODYXS (MIT, see `LICENSE`)
 
 The `prompt-refiner` plugin and these skills: `ODYXS-Code-Style`, `ODYXS-Security-Review`, `ODYXS-Testing`, `ODYXS-Backend`, `ODYXS-Data`, `ODYXS-Language`, `ODYXS-Launch`, `ODYXS-Revision-Hub`, `revision-hub-design` (archived in `archive/`), `ODYXS-UI-Rules&Design`, `ODYXS-Brag-Video`, `ODYXS-Propulsion-Review`, `ODYXS-Mechanical`, `ODYXS-Software/blender`.
+
+Passages listed under "Parts adapted into ODYXS guides" are excluded from this.

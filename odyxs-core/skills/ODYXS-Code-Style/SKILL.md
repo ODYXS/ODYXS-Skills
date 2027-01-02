@@ -55,6 +55,12 @@ The full width matrix belongs to `ODYXS-Testing`: run it before calling UI work 
 - [ ] Never copy course facts from memory. Content stays faithful to `course-material/`.
 - [ ] No emojis and no em-dashes in prose you write for the user.
 
+## Errors and dead code
+<!-- Adapted from hzblj/skills, Copyright (c) 2026 Jan Blazej, MIT: see NOTICE.md -->
+- [ ] No empty `catch`. Log, translate or rethrow; when rethrowing a new error, pass `{ cause: error }`.
+- [ ] TypeScript: a `catch` binding is `unknown`. Narrow with `instanceof`, no cast.
+- [ ] Delete dead code instead of commenting it out. No changelog or author comments: git has them.
+
 ## Static pages (momentum)
 - [ ] Reuse the Revision Hub design system block as is (tokens, liquid glass, Night/Day). Keep its numbers.
 - [ ] `<html lang="fr" class="rh">` for the French-first pages. Meta viewport always present.

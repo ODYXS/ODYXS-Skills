@@ -29,6 +29,10 @@ license: MIT
 - [ ] **MUST** Series differ by more than colour; values readable without hover (touch).
 - [ ] **MUST** Legible in Night and Day, at 360 and 390px; labels not clipped in French.
 - [ ] **SHOULD** `font-variant-numeric: tabular-nums` on figures; colours from the project's tokens.
+<!-- Next three items adapted from Anthropic's data plugin (anthropics/knowledge-work-plugins), Apache-2.0, shortened: see NOTICE.md -->
+- [ ] **MUST** No 3D charts. Panels meant to be compared share one scale; a second axis is labelled.
+- [ ] **SHOULD** Pie or donut only under 6 categories; otherwise bars sorted by value unless the order is natural (months, stages).
+- [ ] **SHOULD** A chart has a text alternative: its main finding in words, or a data table.
 
 The full width matrix belongs to `ODYXS-Testing`: run it before calling UI work done. The widths named here are the minimum for a tiny copy change.
 

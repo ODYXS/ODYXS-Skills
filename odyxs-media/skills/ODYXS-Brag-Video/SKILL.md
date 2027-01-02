@@ -28,5 +28,13 @@ Hook 2-3 s, live UI demo, one or two features or stats, CTA 2-4 s. Total 15-30 s
 - [ ] **MUST** Only true claims and real numbers from the project. No personal data, emails or account names in captures.
 - [ ] **MUST** Sound cues name the event and its time (`0:04.20 click on button`), so `ODYXS-Sound` (sfx) can place them; music mood goes to `ODYXS-Sound` (soundtrack).
 
+## Capture direction
+<!-- Adapted from the demo-video skill, Copyright (c) 2026 Suraj Shetty, MIT: see NOTICE.md -->
+Write these into the shot list when the video is a screen capture.
+- [ ] Zoom once per shot, then hold through the action. Frame a stable region; do not pan after the cursor.
+- [ ] Keep enough of the surrounding UI to read as the real app. End on a zoom out and a short hold, not a hard cut.
+- [ ] Capture one step per frame (screenshots), not real-time screen recording, so playback is a true 60fps.
+- [ ] Record against throwaway data created for the take and deleted after it.
+
 ## Then
 Hand to the video tool in use (`/brag`, HyperFrames, Remotion). Check the finished audio with `ODYXS-Testing`.

@@ -32,6 +32,12 @@ Run this on the built web root, then judge the exceptions: `python <this skill>/
 - [ ] **MUST** `/robots.txt` and `/sitemap.xml` answer 200 with the right content type, and the sitemap lists exactly the public routes.
 - [ ] **MUST** No unintended `noindex`; an unknown route answers 404. Where `ODYXS-Backend` keeps an SPA fallback by design (Financial Hub answers 200), that wins.
 
+<!-- Next four items adapted from brightdata/brightdata-plugin seo-audit, Copyright (c) 2025 Bright Data, MIT: see NOTICE.md -->
+- [ ] **MUST** `robots.txt` does not disallow `/` or any path in the sitemap, and has a `Sitemap:` line.
+- [ ] **MUST** Each canonical points to its own page, and `http` and the other host name redirect to that one address.
+- [ ] **MUST** JSON-LD, where present, parses after JS runs and has an `@type`.
+- [ ] **SHOULD** Title 50-60 characters, description 150-160.
+
 ## Check in the page
 ~~~js
 ({ h1: [...document.querySelectorAll('h1')].filter(e => e.checkVisibility()).map(e => e.textContent.trim()),

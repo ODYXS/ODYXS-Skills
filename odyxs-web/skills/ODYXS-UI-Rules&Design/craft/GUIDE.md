@@ -122,6 +122,14 @@ Run `python scripts/motion_scan.py <src>` (path from this skill's folder) before
 - [ ] **SHOULD** Tab or view switches cross-fade with opacity plus a small translate, with no jump in container height.
 - [ ] **SHOULD** Durations and easings come from the host tokens (`--dur-*`, `--ease`).
 
+### 9. States and surfaces
+<!-- Adapted from hzblj/skills (MIT, Jan Blazej) and pbakaus/impeccable (Apache-2.0, Paul Bakaus), reworded and shortened: see NOTICE.md -->
+- [ ] **MUST** Each control and data view has its hover, disabled, loading, error and empty states where they can occur.
+- [ ] **NEVER** Put a primary action or essential information behind hover only: touch has none.
+- [ ] **SHOULD** Tappable buttons give press feedback: `:active { transform: scale(0.96) }`, never below 0.95, off when disabled.
+- [ ] **SHOULD** Photos get a neutral 1px edge: `outline: 1px solid rgba(0,0,0,.1); outline-offset: -1px` (white at 10% on dark).
+- [ ] **SHOULD** Flex and grid children holding long text or French strings get `min-width: 0` and may wrap.
+
 ## Key CSS
 
 The patterns used in nearly every task. Full versions and variants are in the references.

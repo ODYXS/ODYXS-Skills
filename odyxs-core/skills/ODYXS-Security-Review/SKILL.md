@@ -50,6 +50,14 @@ Financial Hub extras:
 - [ ] CORS and headers: no wildcard origin on endpoints that carry credentials.
 - [ ] Free-tier limits (D1 writes and lists per day) are not blown by a new loop or a polling call.
 
+## Cloudflare deployment
+<!-- Adapted from cloudflare/security-audit-skill, Copyright (c) 2025-2026 Cloudflare, Inc., MIT: see NOTICE.md -->
+- [ ] `workers.dev`, `pages.dev` preview and branch URLs run the same code and are public unless Access covers them. Previews must not bind production data.
+- [ ] `_headers` and `_redirects` do not apply to Pages Functions or Worker responses: the code sets those headers.
+- [ ] A path excluded in `_routes.json` skips Functions, so `_middleware` authentication does not run on it.
+- [ ] One isolate serves many users: no request data in module-level variables. `cache.put` is keyed on the URL: never cache a per-user response.
+- [ ] A finding needs a concrete victim, resource and outcome. Code that only lets a user affect their own data is not one.
+
 ## Dependencies and assets
 - [ ] No new dependency without need. Pin versions like the existing `package.json`. Vendored libraries stay vendored, no CDN swap.
 - [ ] No third-party script added that loads at runtime from an unknown host.

@@ -50,6 +50,12 @@ node tests/fullcase_data_test.js       # after editing cases: must print ALL OK
 - [ ] Deterministic data: pass a seed (`ADAPT.start('exam', 42)`), no timing guesses without a wait.
 - [ ] Screenshots go to `tests/shots/` (ignored by git).
 
+<!-- Next four items adapted from obra/superpowers by Jesse Vincent, MIT: see NOTICE.md -->
+- [ ] Write expected values as hand-checked literals, never computed by the code under test.
+- [ ] Assert on what the real code does, not on a mock being there. No test-only method in production code.
+- [ ] A regression test counts once it has failed with the fix taken out and passed with it back.
+- [ ] A subagent's "success" is a claim: read its diff and re-run the check.
+
 ## Minimum expectation (no coverage tool in the repo, so this is behavior-based)
 - [ ] Bug fix: a failing check first, passing after. It stays as a regression check.
 - [ ] New non-trivial logic (branch, loop, parser, scoring, money, security): at least one assertion.

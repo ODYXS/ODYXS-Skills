@@ -21,6 +21,14 @@ The host design system wins over this list: ODYXS liquid glass is allowed in pro
 
 Also reject: boxing every card in a heavy border, mixed centre and left alignment in one band, uniform equal spacing everywhere, non-concentric nested radii, unaligned icons, missing `tabular-nums`, tiny hit boxes, decorative clutter. The numeric rules for these are in `GUIDE.md`.
 
+Further defaults to refuse unless the brief earns them (adapted from pbakaus/impeccable, Apache-2.0, Paul Bakaus; reworded, see NOTICE.md):
+
+- A coloured bar down one side of a rounded box.
+- An eyebrow label above each heading, or 01 / 02 / 03 markers on content that is not a sequence.
+- Gradient text. Hard offset shadows (`4px 4px 0`) outside a neobrutalist design.
+- Grey secondary text on a coloured surface: tint it from that hue.
+- A modal for a task that needs neither interruption nor protected focus.
+
 ## Second-order slop
 
 After purple is banned, models fall to the next default: oatmeal canvas, oversized serif, terracotta or sage, monospace eyebrows. That is also a default. Pick one accent, one display face with a stated reason, and an asymmetric or content-driven layout.

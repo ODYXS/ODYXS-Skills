@@ -21,6 +21,10 @@ Do the steps in order. Do not edit code before step 1 produces a repro.
 - [ ] State one hypothesis, then test it with a log or an assert. Remove temporary logging after.
 - [ ] For deep traces, read every frame and correlate logs by timestamp before guessing.
 
+- [ ] Find a similar path in the codebase that works and list every difference from the broken one.
+- [ ] Several layers (page, Cloudflare Function, Supabase): log what enters and leaves each one, run once, and see where it breaks. Print secrets and env vars as SET or UNSET, never their value.
+<!-- The two items above are adapted from obra/superpowers by Jesse Vincent, MIT: see NOTICE.md -->
+
 ## Geometry and 3D model bugs
 - [ ] Reproduce the defect as a script check (measured gap, overlap, clearance), not a screenshot alone.
 - [ ] Inspect geometry before materials or textures.
