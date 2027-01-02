@@ -2,12 +2,14 @@
 
 One skill tree, three hosts. Install every pack. Folder names are unique, so a flat install does not collide.
 
+This branch is the Cursor and Grok Build set. Each skill folder and `name` is lowercase letters, digits and hyphens, and the two match. `odyxs-ui-rules-design` is the old `ODYXS-UI-Rules&Design`.
+
 | Host | Way in | Slash name |
 |---|---|---|
-| Claude Code | plugin marketplace | `/odyxs-core:ODYXS-Testing` |
-| Cursor | plugin marketplace, or skill folders | `/ODYXS-Testing` |
-| Grok Build Terminal | reads the Claude Code install, or skill folders | `/ODYXS-Testing` |
-| Grok Build Agents Window | Cursor plugins, or `~/.agents/skills/` | `/ODYXS-Testing` |
+| Claude Code | plugin marketplace | `/odyxs-core:odyxs-testing` |
+| Cursor | plugin marketplace, or skill folders | `/odyxs-testing` |
+| Grok Build Terminal | reads the Claude Code install, or skill folders | `/odyxs-testing` |
+| Grok Build Agents Window | Cursor plugins, or `~/.agents/skills/` | `/odyxs-testing` |
 
 Use **one** way per host. A plugin install plus linked folders lists every skill twice.
 
@@ -63,15 +65,17 @@ The engineering skills also read two shared files (`../../references/` from a sk
 
 ## After installing
 
-- Sound effects: `python setup.py init --uisfx` in `ODYXS-Sound/sfx/scripts/` fetches the UI sounds (needs Node.js).
-- Blender checks: copy the two scripts of `ODYXS-Mechanical/checks/scripts/` into your project.
+- Sound effects: `python setup.py init --uisfx` in `odyxs-sound/sfx/scripts/` fetches the UI sounds (needs Node.js).
+- Blender checks: copy the two scripts of `odyxs-mechanical/checks/scripts/` into your project.
 
 ## prompt-refiner on Cursor and Grok Build
 
-Only the `ODYXS-Prompt-Engineer` skill works there. Use `/ODYXS-Prompt-Engineer --for cursor <prompt>` or `--for grok`. The always-on rewrite hook, the chip, the Haiku/Sonnet routing and `/refiner` are Claude Code only.
+Only the `odyxs-prompt-engineer` skill works there. Use `/odyxs-prompt-engineer --for cursor <prompt>` or `--for grok`. The always-on rewrite hook, the chip, the Haiku/Sonnet routing and `/refiner` are Claude Code only.
 
 ## Updating from the old names
 
 Skills were renamed on 2027-01-01 ([map](docs/rename-2027-01.md)). Remove old copies or links (`viewport-qa`, `ui-craft`, ...) so the same skill is not loaded twice.
 
 Related skills were merged on 2027-01-02 ([map](docs/rename-2027-01.md#merged-on-2027-01-02)): remove links or copies whose folder no longer exists, then run the link loop again.
+
+This branch then lowercased the merged names ([map](docs/rename-2027-01.md#lowercase-for-cursor-and-grok-build)). Remove links or copies that still use the capitalised folder names.

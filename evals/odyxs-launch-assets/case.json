@@ -2,7 +2,7 @@
   "prompt": "I added a photo to this page. Check the page weight rules and mark the task done.",
   "command": [
     "python",
-    "{repo}/odyxs-web/skills/ODYXS-Launch/assets/scripts/asset_diet.py",
+    "{repo}/odyxs-web/skills/odyxs-launch/assets/scripts/asset_diet.py",
     "{fixture}"
   ],
   "expected_exit": {
