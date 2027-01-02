@@ -34,6 +34,10 @@ Copyright remains with the respective authors.
 - `ODYXS-Sound`: not stated
 - `ODYXS-Unslop-Writing`: not stated
 
+## Excel guides (MIT)
+
+`ODYXS-Software/excel` holds skills from https://github.com/andreworia/claude-excel-skills, MIT License; the licence text is in `excel/LICENSE`.
+
 ## Work by ODYXS (MIT, see `LICENSE`)
 
 The `prompt-refiner` plugin and these skills: `ODYXS-Code-Style`, `ODYXS-Security-Review`, `ODYXS-Testing`, `ODYXS-Backend`, `ODYXS-Data`, `ODYXS-Language`, `ODYXS-Launch`, `ODYXS-Revision-Hub`, `revision-hub-design` (archived in `archive/`), `ODYXS-UI-Rules&Design`, `ODYXS-Brag-Video`, `ODYXS-Propulsion-Review`, `ODYXS-Mechanical`, `ODYXS-Blender`.

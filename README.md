@@ -1,6 +1,6 @@
 # ODYXS-Skills
 
-19 agent skills in five packs, for Claude Code, Cursor and Grok Build. The agent loads a skill by itself when its description matches the task. With `ODYXS-Prompt-Engineer` (in the `prompt-refiner` plugin) and `ODYXS-Architecture` (installed separately), that makes 21 usable skills. 6 more are archived.
+20 agent skills in five packs, for Claude Code, Cursor and Grok Build. The agent loads a skill by itself when its description matches the task. With `ODYXS-Prompt-Engineer` (in the `prompt-refiner` plugin) and `ODYXS-Architecture` (installed separately), that makes 22 usable skills. 6 more are archived.
 
 ## Install
 
@@ -55,7 +55,7 @@ Some protocols (`ODYXS-Code-Style`, `ODYXS-Security-Review`, `ODYXS-Testing`) na
 | `ODYXS-Brag-Video` | MIT | Writes a 15-30 second shot list for a product launch video (hook, live UI, feature, call to action) with timestamps, on-screen text... |
 | `ODYXS-Sound` | not stated | Sound for videos from real licensed recordings, never synthesized: effects placed on the exact frame, or a full soundtrack with mix, master and credits. |
 
-## Extras: `odyxs-extras` (4)
+## Extras: `odyxs-extras` (5)
 
 | Skill | License | What it is for |
 |---|---|---|
@@ -63,6 +63,7 @@ Some protocols (`ODYXS-Code-Style`, `ODYXS-Security-Review`, `ODYXS-Testing`) na
 | `ODYXS-Coding` | MIT | JavaScript, TypeScript, Python, React, Next.js and Vue, one guide each. |
 | `ODYXS-MCP` | MIT | Use when building, debugging, or extending MCP servers or clients that connect AI systems with external tools and data sources. |
 | `ODYXS-Ponytail` | MIT | Lazy senior dev mode: the smallest change that fully solves the task, and a reply a busy human understands in one read. |
+| `ODYXS-Software` | MIT | Excel financial models: structure, revenue, scenarios, sensitivity, pivots, cleaning, formula audit. |
 
 ## Engineering: `odyxs-engineering` (3)
 
